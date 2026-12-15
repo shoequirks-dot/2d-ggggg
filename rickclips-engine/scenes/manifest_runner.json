@@ -1,0 +1,1184 @@
+{
+ "fps": 30,
+ "totalFrames": 1029,
+ "scenes": [
+  {
+   "id": "scene_001",
+   "env": "stadium",
+   "seed": 3,
+   "light": "daylight",
+   "f0": 0,
+   "f1": 138,
+   "camera": [
+    {
+     "f0": 0,
+     "f1": 90,
+     "from": [
+      0,
+      1.5,
+      7.2
+     ],
+     "to": [
+      0,
+      1.35,
+      5.2
+     ],
+     "look": [
+      0,
+      1.15,
+      2
+     ],
+     "focus": 4.5,
+     "dof": 0.45
+    },
+    {
+     "f0": 90,
+     "f1": 150,
+     "from": [
+      1.3,
+      1.5,
+      6.6
+     ],
+     "to": [
+      1.0,
+      1.45,
+      4.8
+     ],
+     "look": [
+      0.3,
+      1.2,
+      0
+     ],
+     "follow": "lorz",
+     "focus": 6,
+     "dof": 0.5
+    }
+   ],
+   "characters": [
+    {
+     "id": "lorz",
+     "role": "runner",
+     "rotY": 0,
+     "actions": [
+      {
+       "type": "run",
+       "f0": 0,
+       "f1": 87,
+       "rate": 0.42,
+       "path": [
+        0,
+        -8,
+        0,
+        6
+       ]
+      },
+      {
+       "type": "cheer",
+       "f0": 96,
+       "f1": 138,
+       "face": "excited"
+      }
+     ]
+    }
+   ],
+   "props": []
+  },
+  {
+   "id": "scene_002",
+   "env": "street",
+   "seed": 5,
+   "light": "night",
+   "f0": 137,
+   "f1": 228,
+   "camera": [
+    {
+     "f0": 0,
+     "f1": 120,
+     "from": [
+      -7.5,
+      1.7,
+      8
+     ],
+     "to": [
+      -6.2,
+      1.6,
+      -4
+     ],
+     "look": [
+      -3.4,
+      1.15,
+      2
+     ],
+     "focus": 6,
+     "dof": 0.5
+    }
+   ],
+   "characters": [
+    {
+     "id": "lorz",
+     "role": "runner",
+     "actions": [
+      {
+       "type": "walk",
+       "f0": 0,
+       "f1": 91,
+       "rate": 0.24,
+       "path": [
+        -3.4,
+        14,
+        -3.4,
+        -10
+       ]
+      }
+     ]
+    }
+   ],
+   "props": []
+  },
+  {
+   "id": "scene_003",
+   "env": "nature",
+   "seed": 7,
+   "light": "daylight",
+   "f0": 233,
+   "f1": 340,
+   "camera": [
+    {
+     "f0": 0,
+     "f1": 60,
+     "from": [
+      4.5,
+      1.6,
+      18
+     ],
+     "to": [
+      3.6,
+      1.5,
+      9
+     ],
+     "look": [
+      0,
+      1.1,
+      8
+     ],
+     "focus": 8,
+     "dof": 0.45
+    },
+    {
+     "f0": 60,
+     "f1": 120,
+     "from": [
+      2.8,
+      1.4,
+      4.4
+     ],
+     "to": [
+      2.3,
+      1.45,
+      3.4
+     ],
+     "look": [
+      0,
+      0.85,
+      0
+     ],
+     "follow": "lorz",
+     "focus": 3.2,
+     "dof": 0.75
+    }
+   ],
+   "characters": [
+    {
+     "id": "lorz",
+     "role": "runner",
+     "actions": [
+      {
+       "type": "run",
+       "f0": 0,
+       "f1": 49,
+       "rate": 0.4,
+       "path": [
+        0,
+        14,
+        0,
+        2
+       ]
+      },
+      {
+       "type": "crash",
+       "f0": 55,
+       "f1": 107,
+       "face": "sad"
+      }
+     ]
+    }
+   ],
+   "props": []
+  },
+  {
+   "id": "scene_004",
+   "env": "nature",
+   "seed": 9,
+   "light": "daylight",
+   "f0": 340,
+   "f1": 498,
+   "camera": [
+    {
+     "f0": 0,
+     "f1": 120,
+     "from": [
+      -3.6,
+      1.7,
+      4.6
+     ],
+     "to": [
+      -2.8,
+      1.5,
+      2.4
+     ],
+     "look": [
+      0.5,
+      1.1,
+      0
+     ],
+     "follow": "car",
+     "focus": 5,
+     "dof": 0.45
+    }
+   ],
+   "characters": [
+    {
+     "id": "lorz",
+     "role": "runner",
+     "actions": [
+      {
+       "type": "wave",
+       "f0": 60,
+       "f1": 158,
+       "face": "happy"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "key": "car",
+     "color": 2572428,
+     "pos": [
+      1.6,
+      2
+     ],
+     "rotY": 3.141592653589793,
+     "drive": [
+      {
+       "f0": 0,
+       "f1": 90,
+       "from": [
+        1.6,
+        -26
+       ],
+       "to": [
+        1.6,
+        2
+       ],
+       "rotY": 3.141592653589793
+      }
+     ],
+     "passengers": [
+      "lorz"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "scene_005",
+   "env": "stadium",
+   "seed": 11,
+   "light": "daylight",
+   "f0": 503,
+   "f1": 712,
+   "camera": [
+    {
+     "f0": 0,
+     "f1": 70,
+     "from": [
+      0,
+      1.6,
+      12.5
+     ],
+     "to": [
+      0,
+      1.4,
+      9.5
+     ],
+     "look": [
+      0,
+      1.2,
+      0
+     ],
+     "follow": "lorz",
+     "focus": 7,
+     "dof": 0.5
+    },
+    {
+     "f0": 70,
+     "f1": 150,
+     "from": [
+      0,
+      2.2,
+      10.5
+     ],
+     "to": [
+      0,
+      1.6,
+      7.5
+     ],
+     "look": [
+      0,
+      1.3,
+      6
+     ],
+     "follow": "lorz",
+     "focus": 5,
+     "dof": 0.6
+    }
+   ],
+   "characters": [
+    {
+     "id": "lorz",
+     "role": "runner",
+     "actions": [
+      {
+       "type": "run",
+       "f0": 0,
+       "f1": 84,
+       "rate": 0.4,
+       "path": [
+        0,
+        -6,
+        0,
+        6
+       ]
+      },
+      {
+       "type": "cheer",
+       "f0": 61,
+       "f1": 167,
+       "face": "excited"
+      },
+      {
+       "type": "tapeBreak",
+       "f0": 58,
+       "f1": 167,
+       "at": 2
+      }
+     ]
+    }
+   ],
+   "props": []
+  },
+  {
+   "id": "scene_006",
+   "env": "street",
+   "seed": 13,
+   "light": "daylight",
+   "f0": 721,
+   "f1": 843,
+   "camera": [
+    {
+     "f0": 0,
+     "f1": 55,
+     "from": [
+      0.5,
+      1.5,
+      6.0
+     ],
+     "to": [
+      0.3,
+      1.45,
+      4.6
+     ],
+     "look": [
+      0.3,
+      1.3,
+      0.3
+     ],
+     "focus": 4.2,
+     "dof": 0.65,
+     "fov": 52
+    },
+    {
+     "f0": 55,
+     "f1": 105,
+     "from": [
+      -0.2,
+      1.55,
+      6.2
+     ],
+     "to": [
+      -0.35,
+      1.5,
+      5.2
+     ],
+     "look": [
+      -0.2,
+      1.3,
+      0.2
+     ],
+     "focus": 5,
+     "dof": 0.5,
+     "fov": 50
+    }
+   ],
+   "characters": [
+    {
+     "id": "lorz",
+     "role": "runner",
+     "pos": [
+      -0.55,
+      0.2
+     ],
+     "rotY": 0.4,
+     "actions": [
+      {
+       "type": "look-around",
+       "f0": 0,
+       "f1": 122,
+       "face": "shocked"
+      }
+     ]
+    },
+    {
+     "id": "spec1",
+     "role": "crowd",
+     "pos": [
+      0.65,
+      0.5
+     ],
+     "rotY": -0.4,
+     "actions": [
+      {
+       "type": "point",
+       "f0": 12,
+       "f1": 122,
+       "face": "angry"
+      }
+     ]
+    },
+    {
+     "id": "spec2",
+     "role": "crowd",
+     "pos": [
+      0.95,
+      -0.5
+     ],
+     "rotY": -0.2,
+     "actions": [
+      {
+       "type": "point",
+       "f0": 30,
+       "f1": 122,
+       "face": "worried"
+      }
+     ]
+    }
+   ],
+   "props": []
+  },
+  {
+   "id": "scene_007",
+   "env": "stadium",
+   "seed": 15,
+   "light": "dramatic",
+   "f0": 835,
+   "f1": 906,
+   "camera": [
+    {
+     "f0": 0,
+     "f1": 75,
+     "from": [
+      0.1,
+      1.5,
+      5.4
+     ],
+     "to": [
+      -0.05,
+      1.45,
+      4.2
+     ],
+     "look": [
+      0.05,
+      1.35,
+      0.2
+     ],
+     "focus": 3.8,
+     "dof": 0.7,
+     "fov": 52
+    }
+   ],
+   "characters": [
+    {
+     "id": "lorz",
+     "role": "runner",
+     "pos": [
+      -0.5,
+      0.2
+     ],
+     "rotY": 0.4,
+     "actions": [
+      {
+       "type": "talk",
+       "f0": 8,
+       "f1": 71,
+       "face": "worried"
+      }
+     ]
+    },
+    {
+     "id": "official1",
+     "role": "official",
+     "pos": [
+      0.65,
+      0.0
+     ],
+     "rotY": -0.5,
+     "actions": [
+      {
+       "type": "point",
+       "f0": 0,
+       "f1": 71,
+       "face": "grin"
+      }
+     ]
+    }
+   ],
+   "props": []
+  },
+  {
+   "id": "scene_008",
+   "env": "nature",
+   "seed": 17,
+   "light": "sunset",
+   "f0": 908,
+   "f1": 999,
+   "camera": [
+    {
+     "f0": 0,
+     "f1": 90,
+     "from": [
+      0,
+      1.15,
+      4.2
+     ],
+     "to": [
+      0,
+      1.32,
+      1.8
+     ],
+     "look": [
+      0,
+      1.25,
+      0
+     ],
+     "follow": "lorz",
+     "focus": 4.5,
+     "dof": 0.4
+    }
+   ],
+   "characters": [
+    {
+     "id": "lorz",
+     "role": "runner",
+     "actions": [
+      {
+       "type": "run",
+       "f0": 0,
+       "f1": 76,
+       "rate": 0.38,
+       "path": [
+        0,
+        -10,
+        0,
+        4
+       ]
+      }
+     ]
+    }
+   ],
+   "props": []
+  }
+ ],
+ "captions": {
+  "words": [
+   {
+    "text": "In",
+    "f0": 0,
+    "f1": 4
+   },
+   {
+    "text": "nineteen-oh-four",
+    "f0": 4,
+    "f1": 18
+   },
+   {
+    "text": "a",
+    "f0": 34,
+    "f1": 38
+   },
+   {
+    "text": "runner",
+    "f0": 38,
+    "f1": 43
+   },
+   {
+    "text": "won",
+    "f0": 43,
+    "f1": 52
+   },
+   {
+    "text": "the",
+    "f0": 52,
+    "f1": 56
+   },
+   {
+    "text": "Olympic",
+    "f0": 56,
+    "f1": 62
+   },
+   {
+    "text": "marathon",
+    "f0": 62,
+    "f1": 74
+   },
+   {
+    "text": "Half",
+    "f0": 93,
+    "f1": 97
+   },
+   {
+    "text": "of",
+    "f0": 97,
+    "f1": 103
+   },
+   {
+    "text": "it",
+    "f0": 103,
+    "f1": 106
+   },
+   {
+    "text": "from",
+    "f0": 113,
+    "f1": 118
+   },
+   {
+    "text": "a",
+    "f0": 118,
+    "f1": 120
+   },
+   {
+    "text": "car",
+    "f0": 120,
+    "f1": 130
+   },
+   {
+    "text": "Fred",
+    "f0": 137,
+    "f1": 142
+   },
+   {
+    "text": "Lorz",
+    "f0": 142,
+    "f1": 156
+   },
+   {
+    "text": "was",
+    "f0": 156,
+    "f1": 160
+   },
+   {
+    "text": "a",
+    "f0": 160,
+    "f1": 163
+   },
+   {
+    "text": "New",
+    "f0": 163,
+    "f1": 167
+   },
+   {
+    "text": "York",
+    "f0": 167,
+    "f1": 175
+   },
+   {
+    "text": "bricklayer",
+    "f0": 175,
+    "f1": 190
+   },
+   {
+    "text": "who",
+    "f0": 190,
+    "f1": 197
+   },
+   {
+    "text": "trained",
+    "f0": 197,
+    "f1": 205
+   },
+   {
+    "text": "at",
+    "f0": 205,
+    "f1": 213
+   },
+   {
+    "text": "night",
+    "f0": 213,
+    "f1": 220
+   },
+   {
+    "text": "At",
+    "f0": 233,
+    "f1": 235
+   },
+   {
+    "text": "mile",
+    "f0": 235,
+    "f1": 239
+   },
+   {
+    "text": "nine",
+    "f0": 239,
+    "f1": 251
+   },
+   {
+    "text": "of",
+    "f0": 251,
+    "f1": 256
+   },
+   {
+    "text": "the",
+    "f0": 256,
+    "f1": 259
+   },
+   {
+    "text": "St",
+    "f0": 259,
+    "f1": 265
+   },
+   {
+    "text": "Louis",
+    "f0": 272,
+    "f1": 277
+   },
+   {
+    "text": "marathon",
+    "f0": 277,
+    "f1": 285
+   },
+   {
+    "text": "his",
+    "f0": 305,
+    "f1": 307
+   },
+   {
+    "text": "legs",
+    "f0": 307,
+    "f1": 314
+   },
+   {
+    "text": "gave",
+    "f0": 314,
+    "f1": 323
+   },
+   {
+    "text": "out",
+    "f0": 323,
+    "f1": 332
+   },
+   {
+    "text": "A",
+    "f0": 340,
+    "f1": 342
+   },
+   {
+    "text": "passing",
+    "f0": 342,
+    "f1": 349
+   },
+   {
+    "text": "car",
+    "f0": 349,
+    "f1": 357
+   },
+   {
+    "text": "stopped",
+    "f0": 357,
+    "f1": 367
+   },
+   {
+    "text": "He",
+    "f0": 381,
+    "f1": 383
+   },
+   {
+    "text": "climbed",
+    "f0": 383,
+    "f1": 389
+   },
+   {
+    "text": "in",
+    "f0": 389,
+    "f1": 399
+   },
+   {
+    "text": "and",
+    "f0": 399,
+    "f1": 403
+   },
+   {
+    "text": "rode",
+    "f0": 403,
+    "f1": 410
+   },
+   {
+    "text": "eleven",
+    "f0": 410,
+    "f1": 419
+   },
+   {
+    "text": "miles",
+    "f0": 419,
+    "f1": 431
+   },
+   {
+    "text": "down",
+    "f0": 431,
+    "f1": 440
+   },
+   {
+    "text": "the",
+    "f0": 440,
+    "f1": 445
+   },
+   {
+    "text": "course",
+    "f0": 445,
+    "f1": 454
+   },
+   {
+    "text": "waving",
+    "f0": 466,
+    "f1": 472
+   },
+   {
+    "text": "at",
+    "f0": 472,
+    "f1": 481
+   },
+   {
+    "text": "the",
+    "f0": 481,
+    "f1": 483
+   },
+   {
+    "text": "crowd",
+    "f0": 483,
+    "f1": 490
+   },
+   {
+    "text": "When",
+    "f0": 503,
+    "f1": 505
+   },
+   {
+    "text": "the",
+    "f0": 505,
+    "f1": 508
+   },
+   {
+    "text": "car",
+    "f0": 508,
+    "f1": 514
+   },
+   {
+    "text": "broke",
+    "f0": 514,
+    "f1": 523
+   },
+   {
+    "text": "down",
+    "f0": 523,
+    "f1": 535
+   },
+   {
+    "text": "he",
+    "f0": 544,
+    "f1": 546
+   },
+   {
+    "text": "jogged",
+    "f0": 546,
+    "f1": 555
+   },
+   {
+    "text": "the",
+    "f0": 555,
+    "f1": 561
+   },
+   {
+    "text": "rest",
+    "f0": 561,
+    "f1": 566
+   },
+   {
+    "text": "He",
+    "f0": 580,
+    "f1": 583
+   },
+   {
+    "text": "broke",
+    "f0": 583,
+    "f1": 588
+   },
+   {
+    "text": "the",
+    "f0": 588,
+    "f1": 596
+   },
+   {
+    "text": "tape",
+    "f0": 596,
+    "f1": 601
+   },
+   {
+    "text": "first",
+    "f0": 601,
+    "f1": 611
+   },
+   {
+    "text": "The",
+    "f0": 628,
+    "f1": 630
+   },
+   {
+    "text": "crowd",
+    "f0": 630,
+    "f1": 636
+   },
+   {
+    "text": "roared",
+    "f0": 636,
+    "f1": 646
+   },
+   {
+    "text": "He",
+    "f0": 661,
+    "f1": 663
+   },
+   {
+    "text": "posed",
+    "f0": 663,
+    "f1": 667
+   },
+   {
+    "text": "with",
+    "f0": 667,
+    "f1": 677
+   },
+   {
+    "text": "the",
+    "f0": 677,
+    "f1": 681
+   },
+   {
+    "text": "president's",
+    "f0": 681,
+    "f1": 698
+   },
+   {
+    "text": "daughter",
+    "f0": 698,
+    "f1": 704
+   },
+   {
+    "text": "Then",
+    "f0": 721,
+    "f1": 723
+   },
+   {
+    "text": "the",
+    "f0": 723,
+    "f1": 725
+   },
+   {
+    "text": "spectators",
+    "f0": 725,
+    "f1": 734
+   },
+   {
+    "text": "spoke",
+    "f0": 734,
+    "f1": 749
+   },
+   {
+    "text": "up",
+    "f0": 749,
+    "f1": 757
+   },
+   {
+    "text": "No",
+    "f0": 766,
+    "f1": 769
+   },
+   {
+    "text": "one",
+    "f0": 769,
+    "f1": 778
+   },
+   {
+    "text": "had",
+    "f0": 778,
+    "f1": 784
+   },
+   {
+    "text": "seen",
+    "f0": 784,
+    "f1": 791
+   },
+   {
+    "text": "him",
+    "f0": 791,
+    "f1": 799
+   },
+   {
+    "text": "pass",
+    "f0": 799,
+    "f1": 806
+   },
+   {
+    "text": "the",
+    "f0": 806,
+    "f1": 815
+   },
+   {
+    "text": "halfway",
+    "f0": 815,
+    "f1": 820
+   },
+   {
+    "text": "point",
+    "f0": 820,
+    "f1": 835
+   },
+   {
+    "text": "Lorz",
+    "f0": 835,
+    "f1": 855
+   },
+   {
+    "text": "just",
+    "f0": 855,
+    "f1": 861
+   },
+   {
+    "text": "laughed",
+    "f0": 861,
+    "f1": 870
+   },
+   {
+    "text": "It",
+    "f0": 883,
+    "f1": 885
+   },
+   {
+    "text": "was",
+    "f0": 885,
+    "f1": 889
+   },
+   {
+    "text": "a",
+    "f0": 889,
+    "f1": 893
+   },
+   {
+    "text": "joke",
+    "f0": 893,
+    "f1": 898
+   },
+   {
+    "text": "The",
+    "f0": 908,
+    "f1": 910
+   },
+   {
+    "text": "next",
+    "f0": 910,
+    "f1": 913
+   },
+   {
+    "text": "year",
+    "f0": 913,
+    "f1": 924
+   },
+   {
+    "text": "he",
+    "f0": 924,
+    "f1": 934
+   },
+   {
+    "text": "won",
+    "f0": 934,
+    "f1": 938
+   },
+   {
+    "text": "the",
+    "f0": 938,
+    "f1": 942
+   },
+   {
+    "text": "Boston",
+    "f0": 942,
+    "f1": 947
+   },
+   {
+    "text": "Marathon",
+    "f0": 947,
+    "f1": 960
+   },
+   {
+    "text": "No",
+    "f0": 980,
+    "f1": 984
+   },
+   {
+    "text": "car",
+    "f0": 984,
+    "f1": 991
+   }
+  ]
+ },
+ "meta": {
+  "script": "In nineteen-oh-four, a runner won the Olympic marathon. Half of it, from a car. Fred Lorz was a New York bricklayer who trained at night. At mile nine of the St. Louis marathon, his legs gave out. A passing car stopped. He climbed in and rode eleven miles down the course, waving at the crowd. When the car broke down, he jogged the rest. He broke the tape first. The crowd roared. He posed with the president's daughter. Then the spectators spoke up. No one had seen him pass the halfway point. Lorz just laughed, \"It was a joke.\" The next year, he won the Boston Marathon. No car.",
+  "sentences": [
+   "In nineteen-oh-four, a runner won the Olympic marathon.",
+   "Half of it, from a car.",
+   "Fred Lorz was a New York bricklayer who trained at night.",
+   "At mile nine of the St. Louis marathon, his legs gave out.",
+   "A passing car stopped.",
+   "He climbed in and rode eleven miles down the course, waving at the crowd.",
+   "When the car broke down, he jogged the rest.",
+   "He broke the tape first.",
+   "The crowd roared.",
+   "He posed with the president's daughter.",
+   "Then the spectators spoke up.",
+   "No one had seen him pass the halfway point.",
+   "Lorz just laughed, \"It was a joke.\"",
+   "The next year, he won the Boston Marathon.",
+   "No car."
+  ],
+  "note": "word timings are scene-even placeholders; replace via align.py",
+  "alignment": "whisper",
+  "audio": "assets/audio/narration_runner.wav"
+ }
+}
