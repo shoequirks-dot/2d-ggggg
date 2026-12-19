@@ -1,0 +1,165 @@
+{
+  "title": "The Baker Who Baked a Hurricane",
+  "voiceover": "work/baker_voice.mp3",
+  "srt": "work/baker_voice.srt",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration_s": 29.544,
+  "total_frames": 886,
+  "beat_rule": "Visual beats every 3-5 seconds; voiceover is the master clock.",
+  "beats": [
+    {
+      "beat_id": "hook_loaf",
+      "start_s": 0.0,
+      "end_s": 3.061,
+      "narration_text": "I baked a loaf that could stop a hurricane.",
+      "scene_module": "blender/scenes/bakery_hook.py",
+      "camera_path": {
+        "start": "MCU on baker left and loaf right",
+        "end": "tight push on the loaf",
+        "easing": "smootherstep",
+        "move": "push in 8 percent with a slight downward drift"
+      },
+      "subject_action": "Baker presents the impossible loaf",
+      "prop_or_diagram_cue": "Round scored loaf on counter; green storm visible through window",
+      "shader_preset": "toon_plaster_wear",
+      "lighting_mood": "warm_dawn_key",
+      "caption_words": ["I", "baked", "a", "loaf", "that", "could", "stop", "a", "hurricane."],
+      "safe_zone_notes": "Keep baker and loaf inside the center 80 percent width; captions below y=1500; flour particles outside the face zone."
+    },
+    {
+      "beat_id": "town_green_sky",
+      "start_s": 3.061,
+      "end_s": 6.785,
+      "narration_text": "In our little seaside town, I watched the sky turn green.",
+      "scene_module": "blender/scenes/town_storm.py",
+      "camera_path": {
+        "start": "wide town establishing shot",
+        "end": "glide toward the bakery",
+        "easing": "easeOut",
+        "move": "pan right 12 percent with a 5 percent push"
+      },
+      "subject_action": "Baker looks up as the sky turns green",
+      "prop_or_diagram_cue": "Spiraling storm cloud over rooftops and sea",
+      "shader_preset": "toon_storm_cloud",
+      "lighting_mood": "green_storm_fill",
+      "caption_words": ["In", "our", "little", "seaside", "town,", "I", "watched", "the", "sky", "turn", "green."],
+      "safe_zone_notes": "Keep the horizon in the upper third; bakery sign readable; captions clear of sea waves."
+    },
+    {
+      "beat_id": "mayor_doubt",
+      "start_s": 6.785,
+      "end_s": 10.916,
+      "narration_text": "The mayor said, \"A loaf? We need a wall.\"",
+      "scene_module": "blender/scenes/town_square.py",
+      "camera_path": {
+        "start": "two-shot of baker and mayor",
+        "end": "slight push on the mayor",
+        "easing": "smootherstep",
+        "move": "push in 6 percent with a 4 percent lateral drift"
+      },
+      "subject_action": "Mayor rejects the loaf and demands a wall",
+      "prop_or_diagram_cue": "Loaf between characters; optional wall diagram icon",
+      "shader_preset": "toon_plaster_wear",
+      "lighting_mood": "cold_day_key",
+      "caption_words": ["The", "mayor", "said,", "\"A", "loaf?", "We", "need", "a", "wall.\""],
+      "safe_zone_notes": "Keep faces unobstructed; mayor hat below y=300; captions clear of the loaf."
+    },
+    {
+      "beat_id": "roof_tear",
+      "start_s": 10.916,
+      "end_s": 14.404,
+      "narration_text": "Then the wind tore off my roof, so I baked faster.",
+      "scene_module": "blender/scenes/roof_tear.py",
+      "camera_path": {
+        "start": "bakery exterior wide shot",
+        "end": "whip pan to roof then back to baker",
+        "easing": "easeInOut with a 7-frame impact shake",
+        "move": "pan up 25 percent and shake on the roof tear"
+      },
+      "subject_action": "Wind tears off the roof; baker bakes faster",
+      "prop_or_diagram_cue": "Pivoting roof, flying shingles, kneading dough",
+      "shader_preset": "toon_roof_wear",
+      "lighting_mood": "dark_storm_rim",
+      "caption_words": ["Then", "the", "wind", "tore", "off", "my", "roof,", "so", "I", "baked", "faster."],
+      "safe_zone_notes": "Keep the roof inside frame during lift; avoid foreground occlusion of the baker; captions in the lower safe zone."
+    },
+    {
+      "beat_id": "dough_rise",
+      "start_s": 14.404,
+      "end_s": 18.583,
+      "narration_text": "My dough rose past the chimney, past the church, past the mayor’s hat.",
+      "scene_module": "blender/scenes/dough_rise.py",
+      "camera_path": {
+        "start": "low angle bakery shot",
+        "end": "vertical tilt to the town skyline",
+        "easing": "smootherstep",
+        "move": "tilt up following the dough with a 10 percent zoom out"
+      },
+      "subject_action": "Dough rises past the chimney, church, and mayor’s hat",
+      "prop_or_diagram_cue": "Giant dough blob with height markers",
+      "shader_preset": "toon_dough",
+      "lighting_mood": "storm_to_dawn_blend",
+      "caption_words": ["My", "dough", "rose", "past", "the", "chimney,", "past", "the", "church,", "past", "the", "mayor’s", "hat."],
+      "safe_zone_notes": "Keep the dough silhouette clear of the church spire; mayor hat visible; no critical text in the top 180 pixels."
+    },
+    {
+      "beat_id": "cinnamon_reveal",
+      "start_s": 18.583,
+      "end_s": 23.083,
+      "narration_text": "But when I sliced it, the hurricane unwound into a giant cinnamon roll.",
+      "scene_module": "blender/scenes/cinnamon_reveal.py",
+      "camera_path": {
+        "start": "close-up of knife and loaf",
+        "end": "wide reveal of the giant cinnamon roll",
+        "easing": "easeOut with a low sting",
+        "move": "push in on the slice then pull back 30 percent"
+      },
+      "subject_action": "Slice releases the hurricane into a cinnamon roll",
+      "prop_or_diagram_cue": "Knife, spiral roll, swirling storm lines",
+      "shader_preset": "toon_cinnamon",
+      "lighting_mood": "night_blue_reveal",
+      "caption_words": ["But", "when", "I", "sliced", "it,", "the", "hurricane", "unwound", "into", "a", "giant", "cinnamon", "roll."],
+      "safe_zone_notes": "Keep the spiral centered; roll fully inside frame by beat end; captions below the roll."
+    },
+    {
+      "beat_id": "breakfast_calm",
+      "start_s": 23.083,
+      "end_s": 26.542,
+      "narration_text": "We ate it for breakfast, and the wind never came back.",
+      "scene_module": "blender/scenes/breakfast.py",
+      "camera_path": {
+        "start": "medium breakfast table shot",
+        "end": "gentle pull-back to the calm town",
+        "easing": "smootherstep",
+        "move": "pull back 10 percent with a slight rise"
+      },
+      "subject_action": "Townspeople share slices as the wind stops",
+      "prop_or_diagram_cue": "Cinnamon roll slices, steaming mugs, clearing clouds",
+      "shader_preset": "toon_golden_hour",
+      "lighting_mood": "golden_morning",
+      "caption_words": ["We", "ate", "it", "for", "breakfast,", "and", "the", "wind", "never", "came", "back."],
+      "safe_zone_notes": "Keep faces and roll visible; captions above the table edge; no birds over faces."
+    },
+    {
+      "beat_id": "doughy_payoff",
+      "start_s": 26.542,
+      "end_s": 29.544,
+      "narration_text": "It was delicious, and slightly doughy.",
+      "scene_module": "blender/scenes/payoff.py",
+      "camera_path": {
+        "start": "medium shot of baker and roll",
+        "end": "slow push-in on the baker smirk",
+        "easing": "smootherstep",
+        "move": "push in 8 percent with a tiny roll jiggle"
+      },
+      "subject_action": "Baker tastes and declares it slightly doughy",
+      "prop_or_diagram_cue": "Giant cinnamon roll with final jiggle",
+      "shader_preset": "toon_warm_bakery",
+      "lighting_mood": "warm_bakery_key",
+      "caption_words": ["It", "was", "delicious,", "and", "slightly", "doughy."],
+      "safe_zone_notes": "Keep baker face and roll in the center safe zone; final caption clear of counter; hold the last frame for 6 frames."
+    }
+  ]
+}
