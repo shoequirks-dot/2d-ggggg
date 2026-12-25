@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Mapmaker of Impossible Places</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: 'Courier New', monospace;
+        }
+        #container {
+            position: relative;
+            width: 540px;
+            height: 960px;
+            border: 2px solid #333;
+        }
+        canvas {
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+        #controls {
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            right: 10px;
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+        }
+        button {
+            background: #333;
+            color: #fff;
+            border: 1px solid #555;
+            padding: 8px 16px;
+            cursor: pointer;
+            font-family: inherit;
+        }
+        button:hover {
+            background: #555;
+        }
+        #info {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            color: #fff;
+            background: rgba(0,0,0,0.7);
+            padding: 5px 10px;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <canvas id="canvas" width="540" height="960"></canvas>
+        <div id="info">The Mapmaker of Impossible Places</div>
+        <div id="controls">
+            <button id="playBtn">▶ Play</button>
+            <button id="pauseBtn">⏸ Pause</button>
+            <button id="resetBtn">↺ Reset</button>
+        </div>
+    </div>
+
+    <script>
+        const canvas = document.getElementById('canvas');
+        const ctx = canvas.getContext('2d');
+        const W = 540;
+        const H = 960;
+        const FPS = 30;
+        const TOTAL_FRAMES = 720; // 24 seconds at 30fps
+        
+        let currentFrame = 0;
+        let isPlaying = false;
+        let animationId = null;
+        let lastTime = 0;
+        
+        // Atlas Terms translated to code parameters
+        const ATLAS = {
+            colors: {
+                ink: '#1a1a1a',
+                deepBlue: '#1a2a4a',
+                purple: '#2d1b4e',
+                warmAccent: '#d4a574',
+                paperAge: '#e8dcc0',
+                gold: '#c9a227',
+                shadow1: '#2a2a3a',
+                shadow2: '#1a1a2a'
+            },
+            safeZone: {
+                xMin: W * 0.15,
+                xMax: W * 0.85,
+                yMin: H * 0.20,
+                yMax: H * 0.75
+            },
+            captionBand: {
+                yMin: H * 0.70,
+                yMax: H * 0.95
+            }
+        };
+        
+        // Easing functions from Animation terms
+        function easeInOut(t) {
+            return t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+        }
+        function easeOut(t) {
+            return 1 - Math.pow(1 - t, 3);
+        }
+        function easeIn(t) {
+            return t * t * t;
+        }
+        
+        // Drawing helper for ink outline style
+        function inkStroke(path, width = 3) {
+            ctx.strokeStyle = ATLAS.colors.ink;
+            ctx.lineWidth = width;
+            ctx.lineCap = 'round';
+            ctx.lineJoin = 'round';
+            ctx.stroke(path);
+        }
+        
+        // Draw the study environment (Dark Academia)
+        function drawStudy(frame, progress) {
+            // Background - deep blue wall
+            ctx.fillStyle = ATLAS.colors.deepBlue;
+            ctx.fillRect(0, 0, W, H);
+            
+            // Wainscoting (lower wall panel)
+            ctx.fillStyle = ATLAS.colors.shadow1;
+            ctx.fillRect(0, H * 0.6, W, H * 0.4);
+            inkStroke(new Path2D(`M0 ${H * 0.6} L${W} ${H * 0.6}`), 2);
+            
+            // Clerestory windows (high windows)
+            const windowY = H * 0.15;
+            const windowH = H * 0.2;
+            for (let i = 0; i < 3; i++) {
+                const x = W * 0.15 + i * W * 0.25;
+                ctx.fillStyle = '#4a6fa5';
+                ctx.fillRect(x, windowY, W * 0.15, windowH);
+                inkStroke(new Path2D(`M${x} ${windowY} L${x + W * 0.15} ${windowY} L${x + W * 0.15} ${windowY + windowH} L${x} ${windowY + windowH} Z`), 2);
+                // Window cross bars
+                ctx.beginPath();
+                ctx.moveTo(x + W * 0.075, windowY);
+                ctx.lineTo(x + W * 0.075, windowY + windowH);
+                ctx.moveTo(x, windowY + windowH / 2);
+                ctx.lineTo(x + W * 0.15, windowY + windowH / 2);
+                inkStroke(ctx, 1);
+            }
+            
+            // Desk
+            const deskY = H * 0.55;
+            ctx.fillStyle = '#3d2817';
+            ctx.fillRect(W * 0.1, deskY, W * 0.8, H * 0.05);
+            inkStroke(new Path2D(`M${W * 0.1} ${deskY} L${W * 0.9} ${deskY} L${W * 0.9} ${deskY + H * 0.05} L${W * 0.1} ${deskY + H * 0.05} Z`), 3);
+            
+            // Desk legs
+            ctx.fillStyle = '#2a1a0f';
+            ctx.fillRect(W * 0.15, deskY + H * 0.05, W * 0.05, H * 0.2);
+            ctx.fillRect(W * 0.8, deskY + H * 0.05, W * 0.05, H * 0.2);
+            
+            // Old map on desk
+            const mapX = W * 0.25;
+            const mapY = deskY - H * 0.08;
+            const mapW = W * 0.5;
+            const mapH = H * 0.1;
+            ctx.fillStyle = ATLAS.colors.paperAge;
+            ctx.fillRect(mapX, mapY, mapW, mapH);
+            inkStroke(new Path2D(`M${mapX} ${mapY} L${mapX + mapW} ${mapY} L${mapX + mapW} ${mapY + mapH} L${mapX} ${mapY + mapH} Z`), 2);
+            
+            // Map lines (glowing impossible geography)
+            const glow = 0.5 + 0.5 * Math.sin(frame * 0.1);
+            ctx.strokeStyle = `rgba(201, 162, 39, ${glow})`;
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            ctx.moveTo(mapX + mapW * 0.1, mapY + mapH * 0.3);
+            ctx.bezierCurveTo(
+                mapX + mapW * 0.3, mapY + mapH * 0.1,
+                mapX + mapW * 0.5, mapY + mapH * 0.5,
+                mapX + mapW * 0.7, mapY + mapH * 0.2
+            );
+            ctx.bezierCurveTo(
+                mapX + mapW * 0.8, mapY + mapH * 0.1,
+                mapX + mapW * 0.9, mapY + mapH * 0.4,
+                mapX + mapW * 0.95, mapY + mapH * 0.3
+            );
+            ctx.stroke();
+        }
+        
+        // Draw the mapmaker character (Elias Vane)
+        function drawMapmaker(frame, x, y, scale = 1, expression = 'side-eye') {
+            ctx.save();
+            ctx.translate(x, y);
+            ctx.scale(scale, scale);
+            
+            const ink = ATLAS.colors.ink;
+            const coatColor = '#2d1b4e'; // Deep purple coat
+            const skinColor = '#e8c4a0';
+            
+            // Body - Lanky Proportions (tall, narrow)
+            ctx.fillStyle = coatColor;
+            ctx.beginPath();
+            ctx.moveTo(-15, 0);  // Left shoulder
+            ctx.lineTo(-12, 60); // Left side of coat
+            ctx.lineTo(-18, 100); // Left coat tail
+            ctx.lineTo(18, 100);  // Right coat tail
+            ctx.lineTo(12, 60);   // Right side of coat
+            ctx.lineTo(15, 0);    // Right shoulder
+            ctx.closePath();
+            ctx.fill();
+            inkStroke(ctx, 3);
+            
+            // Head - narrow oval
+            ctx.fillStyle = skinColor;
+            ctx.beginPath();
+            ctx.ellipse(0, -25, 12, 18, 0, 0, Math.PI * 2);
+            ctx.fill();
+            inkStroke(ctx, 3);
+            
+            // Hair
+            ctx.fillStyle = '#3d2817';
+            ctx.beginPath();
+            ctx.ellipse(0, -35, 13, 10, 0, Math.PI, Math.PI * 2);
+            ctx.fill();
+            inkStroke(ctx, 2);
+            
+            // Eyes based on expression
+            ctx.fillStyle = ink;
+            if (expression === 'side-eye') {
+                // Side-Eye: eyes glance to one side
+                ctx.beginPath();
+                ctx.arc(-5, -25, 2, 0, Math.PI * 2);
+                ctx.arc(5, -25, 2, 0, Math.PI * 2);
+                ctx.fill();
+                // Pupils shifted right
+                ctx.fillStyle = '#fff';
+                ctx.beginPath();
+                ctx.arc(-4, -25, 1, 0, Math.PI * 2);
+                ctx.arc(6, -25, 1, 0, Math.PI * 2);
+                ctx.fill();
+            } else if (expression === 'wide-eyed') {
+                // Wide-Eyed Surprise
+                ctx.beginPath();
+                ctx.arc(-5, -25, 3, 0, Math.PI * 2);
+                ctx.arc(5, -25, 3, 0, Math.PI * 2);
+                ctx.fill();
+            } else if (expression === 'asymmetric-smile') {
+                // Normal eyes with asymmetric smile
+                ctx.beginPath();
+                ctx.arc(-5, -25, 2, 0, Math.PI * 2);
+                ctx.arc(5, -25, 2, 0, Math.PI * 2);
+                ctx.fill();
+            }
+            
+            // Mouth based on expression
+            ctx.strokeStyle = ink;
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            if (expression === 'asymmetric-smile') {
+                // Asymmetric Smile: one corner rises
+                ctx.moveTo(-6, -15);
+                ctx.quadraticCurveTo(0, -12, 8, -18);
+            } else if (expression === 'furrowed') {
+                // Furrowed Brow / pursed lips
+                ctx.moveTo(-5, -15);
+                ctx.lineTo(5, -15);
+            } else {
+                // Neutral
+                ctx.moveTo(-4, -15);
+                ctx.lineTo(4, -15);
+            }
+            ctx.stroke();
+            
+            // Furrowed brow lines
+            if (expression === 'furrowed') {
+                ctx.beginPath();
+                ctx.moveTo(-8, -32);
+                ctx.lineTo(-3, -30);
+                ctx.moveTo(8, -32);
+                ctx.lineTo(3, -30);
+                ctx.stroke();
+            }
+            
+            // Arms
+            ctx.strokeStyle = coatColor;
+            ctx.lineWidth = 8;
+            ctx.lineCap = 'round';
+            ctx.beginPath();
+            ctx.moveTo(-15, 10);
+            ctx.lineTo(-25, 40);
+            ctx.moveTo(15, 10);
+            ctx.lineTo(25, 40);
+            ctx.stroke();
+            inkStroke(ctx, 2);
+            
+            // Hands
+            ctx.fillStyle = skinColor;
+            ctx.beginPath();
+            ctx.arc(-25, 40, 4, 0, Math.PI * 2);
+            ctx.arc(25, 40, 4, 0, Math.PI * 2);
+            ctx.fill();
+            
+            // Brass Compass (Signature Prop)
+            ctx.fillStyle = ATLAS.colors.gold;
+            ctx.beginPath();
+            ctx.arc(25, 45, 6, 0, Math.PI * 2);
+            ctx.fill();
+            inkStroke(ctx, 2);
+            // Compass needle
+            ctx.strokeStyle = '#8b0000';
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            ctx.moveTo(25, 45);
+            ctx.lineTo(28, 40);
+            ctx.stroke();
+            
+            ctx.restore();
+        }
+        
+        // Draw caption (narration in lower third)
+        function drawCaption(text, frame) {
+            const band = ATLAS.captionBand;
+            ctx.fillStyle = 'rgba(0, 0, 0, 0.7)';
+            ctx.fillRect(0, band.yMin, W, band.yMax - band.yMin);
+            
+            ctx.fillStyle = '#fff';
+            ctx.font = 'bold 24px Courier New';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            
+            // Word-by-word reveal based on frame
+            const words = text.split(' ');
+            const charsPerFrame = 2;
+            const totalChars = text.length;
+            const revealChars = Math.min(totalChars, (frame % 90) * charsPerFrame);
+            const visibleText = text.substring(0, revealChars);
+            
+            ctx.fillText(visibleText, W / 2, (band.yMin + band.yMax) / 2);
+        }
+        
+        // Draw title card
+        function drawTitle(frame) {
+            ctx.fillStyle = 'rgba(0, 0, 0, 0.8)';
+            ctx.fillRect(0, 0, W, H);
+            
+            ctx.fillStyle = ATLAS.colors.gold;
+            ctx.font = 'bold 36px Courier New';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText('The Mapmaker', W / 2, H * 0.4);
+            ctx.fillText('of Impossible Places', W / 2, H * 0.45);
+            
+            ctx.fillStyle = '#fff';
+            ctx.font = '18px Courier New';
+            ctx.fillText('A Code-Only Animated Short', W / 2, H * 0.55);
+        }
+        
+        // Main render function
+        function renderFrame(frame) {
+            ctx.clearRect(0, 0, W, H);
+            
+            // Determine which beat we're in
+            if (frame < 30) {
+                // Title card
+                drawTitle(frame);
+            } else if (frame < 120) {
+                // Beat 1: Study establishing shot
+                drawStudy(frame, (frame - 30) / 90);
+                const charX = W * 0.3 + (frame - 30) * 0.5;
+                drawMapmaker(frame, charX, H * 0.45, 1.2, 'side-eye');
+                drawCaption('In the quiet corners of forgotten atlases...', frame);
+            } else if (frame < 210) {
+                // Beat 2: Map close-up
+                drawStudy(frame, 1);
+                // Zoom into map
+                ctx.save();
+                ctx.translate(W / 2, H * 0.4);
+                ctx.scale(1.5, 1.5);
+                ctx.translate(-W / 2, -H * 0.4);
+                drawStudy(frame, 1);
+                ctx.restore();
+                drawMapmaker(frame, W * 0.7, H * 0.5, 1.2, 'wide-eyed');
+                drawCaption('...he mapped places that were never there.', frame);
+            } else if (frame < 300) {
+                // Beat 3: City emerging from map
+                drawStudy(frame, 1);
+                // Draw impossible city (Perimeter Blocks)
+                ctx.fillStyle = ATLAS.colors.purple;
+                for (let i = 0; i < 5; i++) {
+                    const bx = W * 0.2 + i * W * 0.12;
+                    const bh = H * 0.15 + Math.sin(frame * 0.05 + i) * 20;
+                    ctx.fillRect(bx, H * 0.5 - bh, W * 0.1, bh);
+                    inkStroke(new Path2D(`M${bx} ${H * 0.5 - bh} L${bx + W * 0.1} ${H * 0.5 - bh} L${bx + W * 0.1} ${H * 0.5} L${bx} ${H * 0.5} Z`), 2);
+                }
+                drawMapmaker(frame, W * 0.5, H * 0.6, 1.2, 'furrowed');
+                drawCaption('A city built on a creation myth...', frame);
+            } else if (frame < 390) {
+                // Beat 4: Infinite street loop
+                drawStudy(frame, 1);
+                // Gridiron plan streets
+                ctx.strokeStyle = ATLAS.colors.ink;
+                ctx.lineWidth = 3;
+                for (let i = 0; i < 4; i++) {
+                    ctx.beginPath();
+                    ctx.moveTo(0, H * 0.3 + i * H * 0.1);
+                    ctx.lineTo(W, H * 0.3 + i * H * 0.1);
+                    ctx.stroke();
+                    ctx.beginPath();
+                    ctx.moveTo(W * 0.2 + i * W * 0.15, H * 0.2);
+                    ctx.lineTo(W * 0.2 + i * W * 0.15, H * 0.8);
+                    ctx.stroke();
+                }
+                drawMapmaker(frame, W * 0.5, H * 0.55, 1.2, 'side-eye');
+                drawCaption('Streets that loop back on themselves...', frame);
+            } else if (frame < 480) {
+                // Beat 5: Impossible landscape
+                // Sky gradient (Warm Palette sunset)
+                const gradient = ctx.createLinearGradient(0, 0, 0, H * 0.6);
+                gradient.addColorStop(0, '#2d1b4e');
+                gradient.addColorStop(0.5, '#d4a574');
+                gradient.addColorStop(1, '#e8dcc0');
+                ctx.fillStyle = gradient;
+                ctx.fillRect(0, 0, W, H * 0.6);
+                
+                // U-Shaped Valley mountains
+                ctx.fillStyle = ATLAS.colors.shadow2;
+                ctx.beginPath();
+                ctx.moveTo(0, H * 0.6);
+                ctx.lineTo(W * 0.2, H * 0.3);
+                ctx.lineTo(W * 0.4, H * 0.5);
+                ctx.lineTo(W * 0.6, H * 0.25);
+                ctx.lineTo(W * 0.8, H * 0.45);
+                ctx.lineTo(W, H * 0.35);
+                ctx.lineTo(W, H * 0.6);
+                ctx.closePath();
+                ctx.fill();
+                inkStroke(ctx, 3);
+                
+                drawMapmaker(frame, W * 0.5, H * 0.7, 1.2, 'wide-eyed');
+                drawCaption('And a horizon that shouldn\'t exist.', frame);
+            } else if (frame < 570) {
+                // Beat 6: Close-up, direct address
+                drawStudy(frame, 1);
+                // Warmer lighting
+                ctx.fillStyle = 'rgba(212, 165, 116, 0.2)';
+                ctx.fillRect(0, 0, W, H);
+                drawMapmaker(frame, W * 0.5, H * 0.45, 1.5, 'asymmetric-smile');
+                drawCaption('The mapmaker knew: some places...', frame);
+            } else if (frame < 660) {
+                // Beat 7: Compass reveal
+                drawStudy(frame, 1);
+                // Magical glow from compass
+                const glowRadius = 50 + Math.sin(frame * 0.2) * 10;
+                const glowGradient = ctx.createRadialGradient(W * 0.7, H * 0.5, 0, W * 0.7, H * 0.5, glowRadius);
+                glowGradient.addColorStop(0, 'rgba(201, 162, 39, 0.6)');
+                glowGradient.addColorStop(1, 'rgba(201, 162, 39, 0)');
+                ctx.fillStyle = glowGradient;
+                ctx.fillRect(0, 0, W, H);
+                drawMapmaker(frame, W * 0.5, H * 0.5, 1.3, 'side-eye');
+                drawCaption('...are real, if you know where to look.', frame);
+            } else {
+                // Beat 8: Title reveal
+                drawStudy(frame, 1);
+                drawMapmaker(frame, W * 0.3, H * 0.5, 1.2, 'asymmetric-smile');
+                
+                // Title text
+                ctx.fillStyle = ATLAS.colors.gold;
+                ctx.font = 'bold 28px Courier New';
+                ctx.textAlign = 'center';
+                ctx.fillText('The Mapmaker', W / 2, H * 0.25);
+                ctx.fillText('of Impossible Places', W / 2, H * 0.3);
+                drawCaption('The Mapmaker of Impossible Places.', frame);
+            }
+            
+            // Frame counter (debug)
+            ctx.fillStyle = 'rgba(255, 255, 255, 0.5)';
+            ctx.font = '12px monospace';
+            ctx.textAlign = 'left';
+            ctx.fillText(`Frame: ${frame}/${TOTAL_FRAMES}`, 10, H - 10);
+        }
+        
+        // Animation loop
+        function animate(timestamp) {
+            if (!isPlaying) return;
+            
+            if (!lastTime) lastTime = timestamp;
+            const delta = timestamp - lastTime;
+            
+            if (delta >= 1000 / FPS) {
+                currentFrame = (currentFrame + 1) % TOTAL_FRAMES;
+                renderFrame(currentFrame);
+                lastTime = timestamp;
+            }
+            
+            animationId = requestAnimationFrame(animate);
+        }
+        
+        // Controls
+        document.getElementById('playBtn').addEventListener('click', () => {
+            if (!isPlaying) {
+                isPlaying = true;
+                lastTime = 0;
+                animationId = requestAnimationFrame(animate);
+            }
+        });
+        
+        document.getElementById('pauseBtn').addEventListener('click', () => {
+            isPlaying = false;
+            if (animationId) cancelAnimationFrame(animationId);
+        });
+        
+        document.getElementById('resetBtn').addEventListener('click', () => {
+            isPlaying = false;
+            if (animationId) cancelAnimationFrame(animationId);
+            currentFrame = 0;
+            renderFrame(0);
+        });
+        
+        // Initial render
+        renderFrame(0);
+    </script>
+</body>
+</html>
