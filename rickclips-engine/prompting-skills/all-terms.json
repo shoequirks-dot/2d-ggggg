@@ -1,0 +1,2743 @@
+{
+  "metadata": {
+    "source": "https://promptingatlas.com/",
+    "extracted": "2026-12-25",
+    "total_fields": 19,
+    "description": "Consolidated PromptingAtlas terms for video character and environment generation"
+  },
+  "fields": {
+    "character-design": {
+      "name": "Character Design",
+      "total_terms": 121,
+      "categories": {
+        "Silhouette & Build": [
+          {
+            "name": "Shape Language",
+            "definition": "Repeated geometric forms suggest personality before facial details appear.",
+            "example_prompt": "Give a friendly baker round shape language with circular glasses, puffed sleeves and a domed hat.",
+            "subcategory": "Silhouette & Build"
+          },
+          {
+            "name": "Silhouette Readability",
+            "definition": "The outer contour communicates who a character is and what they are doing.",
+            "example_prompt": "Make a birdwatcher's black silhouette readable with binoculars raised clear of the face and an angled hat brim.",
+            "subcategory": "Silhouette & Build"
+          },
+          {
+            "name": "Chibi",
+            "definition": "Extreme head-to-body proportions and simplified limbs create a compact expressive figure.",
+            "subcategory": "Silhouette & Build"
+          },
+          {
+            "name": "Exaggerated Proportions",
+            "definition": "Selected body parts are enlarged or reduced to emphasize a character trait.",
+            "subcategory": "Silhouette & Build"
+          },
+          {
+            "name": "Asymmetric Design",
+            "definition": "Unequal features on opposite sides make a character more distinctive.",
+            "subcategory": "Silhouette & Build"
+          },
+          {
+            "name": "Stocky Build",
+            "definition": "A deliberately compressed build emphasizes mass and stability.",
+            "subcategory": "Silhouette & Build"
+          },
+          {
+            "name": "Pear-Shaped Silhouette",
+            "definition": "A narrow upper body widens into a fuller lower half, creating a pear-like outline.",
+            "subcategory": "Silhouette & Build"
+          },
+          {
+            "name": "Lanky Proportions",
+            "definition": "Long slender limbs and a narrow build make a character appear stretched and tall.",
+            "subcategory": "Silhouette & Build"
+          },
+          {
+            "name": "Broad-Shouldered Silhouette",
+            "definition": "The shoulder line extends well beyond the waist, creating a wide upper outline.",
+            "subcategory": "Silhouette & Build"
+          },
+          {
+            "name": "Tapered Torso",
+            "definition": "The trunk narrows gradually from the chest toward the waist.",
+            "subcategory": "Silhouette & Build"
+          }
+        ],
+        "Personality & Role": [
+          {
+            "name": "Character Archetype",
+            "definition": "A familiar narrative role provides recognizable design cues.",
+            "example_prompt": "Turn an ordinary traveler into a wise mentor archetype with a silver beard, walking stick and patient gaze.",
+            "subcategory": "Personality & Role"
+          },
+          {
+            "name": "Anthropomorphism",
+            "definition": "Human traits, clothing or behavior are assigned to a nonhuman subject.",
+            "subcategory": "Personality & Role"
+          },
+          {
+            "name": "Character Foil",
+            "definition": "A contrasting companion makes another character's traits more apparent.",
+            "subcategory": "Personality & Role"
+          },
+          {
+            "name": "Antihero",
+            "definition": "A central character pursues a goal without the moral certainty or ideals of a conventional hero.",
+            "subcategory": "Personality & Role"
+          },
+          {
+            "name": "Trickster",
+            "definition": "A character uses wit, deception or mischief to upset expectations and challenge authority.",
+            "subcategory": "Personality & Role"
+          },
+          {
+            "name": "Reluctant Hero",
+            "definition": "A protagonist resists taking responsibility before stepping into a dangerous or difficult role.",
+            "subcategory": "Personality & Role"
+          },
+          {
+            "name": "Mentor Figure",
+            "definition": "An experienced character helps another develop skill, judgment or courage.",
+            "subcategory": "Personality & Role"
+          },
+          {
+            "name": "Comic Relief",
+            "definition": "A character or action briefly eases tension through humor.",
+            "subcategory": "Personality & Role"
+          }
+        ],
+        "Costume & Props": [
+          {
+            "name": "Costume Silhouette",
+            "definition": "The outline of clothing establishes identity and social role at a distance.",
+            "subcategory": "Costume & Props"
+          },
+          {
+            "name": "Signature Prop",
+            "definition": "A recurring object ties a character to an occupation, habit or history.",
+            "subcategory": "Costume & Props"
+          },
+          {
+            "name": "Oversized Accessory",
+            "definition": "One accessory exceeds its expected proportions and becomes a focal point of the silhouette.",
+            "subcategory": "Costume & Props"
+          },
+          {
+            "name": "Costume Layering",
+            "definition": "Overlapping garments build depth and reveal how an outfit is assembled.",
+            "subcategory": "Costume & Props"
+          },
+          {
+            "name": "Costume Weathering",
+            "definition": "Scuffs, repairs and fading suggest a history of use.",
+            "subcategory": "Costume & Props"
+          },
+          {
+            "name": "Utility Belt",
+            "definition": "A waist belt carries equipment in fitted pouches, loops or clips.",
+            "subcategory": "Costume & Props"
+          },
+          {
+            "name": "Modular Armor",
+            "definition": "Interchangeable protective pieces attach to a common base garment or frame.",
+            "subcategory": "Costume & Props"
+          },
+          {
+            "name": "Heirloom Prop",
+            "definition": "A personal object passed between generations connects a character's appearance to family history.",
+            "subcategory": "Costume & Props"
+          },
+          {
+            "name": "Faction Insignia",
+            "definition": "A shared emblem identifies members of a group across different uniforms or equipment.",
+            "subcategory": "Costume & Props"
+          }
+        ],
+        "Expression & Face": [
+          {
+            "name": "Expression Sheet",
+            "definition": "Several faces show how one character conveys different emotions.",
+            "subcategory": "Expression & Face"
+          },
+          {
+            "name": "Resting Expression",
+            "definition": "A character's habitual face when no deliberate emotion or reaction is being performed.",
+            "subcategory": "Expression & Face"
+          },
+          {
+            "name": "Asymmetric Smile",
+            "definition": "One corner of the mouth rises more than the other.",
+            "subcategory": "Expression & Face"
+          },
+          {
+            "name": "Furrowed Brow",
+            "definition": "Eyebrows draw inward and downward, creating vertical creases above the nose.",
+            "subcategory": "Expression & Face"
+          },
+          {
+            "name": "Pursed Lips",
+            "definition": "The lips press together and project slightly into a small rounded shape.",
+            "subcategory": "Expression & Face"
+          },
+          {
+            "name": "Side-Eye",
+            "definition": "The eyes glance sideways while the head stays mostly forward, often suggesting skepticism.",
+            "subcategory": "Expression & Face"
+          },
+          {
+            "name": "Nose Wrinkle",
+            "definition": "A lifted upper lip and compressed bridge produce short creases across the nose.",
+            "subcategory": "Expression & Face"
+          },
+          {
+            "name": "Squint",
+            "definition": "Partly closed eyelids narrow the visible opening of the eye.",
+            "subcategory": "Expression & Face"
+          },
+          {
+            "name": "Wide-Eyed Surprise",
+            "definition": "Raised upper lids and lifted eyebrows expose more of the eyes in a startled reaction.",
+            "subcategory": "Expression & Face"
+          }
+        ],
+        "Reference Sheets": [
+          {
+            "name": "Model Sheet",
+            "definition": "A reference page records repeatable character proportions, details and construction.",
+            "subcategory": "Reference Sheets"
+          },
+          {
+            "name": "Pose Sheet",
+            "definition": "Multiple full-body poses explore the physical personality of one design.",
+            "subcategory": "Reference Sheets"
+          },
+          {
+            "name": "Character Lineup",
+            "definition": "Several designs stand on a common baseline to compare height and proportions.",
+            "subcategory": "Reference Sheets"
+          },
+          {
+            "name": "Costume Sheet",
+            "definition": "A design sheet presents clothing options for the same character.",
+            "subcategory": "Reference Sheets"
+          },
+          {
+            "name": "Scale Chart",
+            "definition": "A shared baseline and scale show how tall characters are relative to one another.",
+            "subcategory": "Reference Sheets"
+          },
+          {
+            "name": "Hand Pose Sheet",
+            "definition": "A reference page shows a character's hands in several expressive or functional poses.",
+            "subcategory": "Reference Sheets"
+          },
+          {
+            "name": "Prop Callout Sheet",
+            "definition": "A design page isolates an object and enlarges details needed to draw or build it consistently.",
+            "subcategory": "Reference Sheets"
+          }
+        ],
+        "Construction": [
+          {
+            "name": "Shape Breakdown",
+            "definition": "Simple underlying volumes explain how to reconstruct a character.",
+            "subcategory": "Construction"
+          },
+          {
+            "name": "Appeal",
+            "definition": "Clear, engaging features make a design enjoyable to look at and easy to recognize.",
+            "subcategory": "Construction"
+          },
+          {
+            "name": "Character Color Coding",
+            "definition": "Distinct recurring hues help viewers identify individuals in a group.",
+            "subcategory": "Construction"
+          },
+          {
+            "name": "Color Variants",
+            "definition": "Repeated copies of a design show alternative palette choices while preserving its forms.",
+            "subcategory": "Construction"
+          },
+          {
+            "name": "Anthropomorphic Object",
+            "definition": "An everyday object gains a character identity through expressive features or posture.",
+            "subcategory": "Construction"
+          }
+        ]
+      }
+    },
+    "worldbuilding": {
+      "name": "Worldbuilding",
+      "total_terms": 175,
+      "categories": {
+        "Customs & Beliefs": [
+          {
+            "name": "Creation Myth",
+            "definition": "A traditional story explains how a world, a people or some part of nature first came to be.",
+            "example_prompt": "Invent a creation myth in which the first islands grew from a seamstress's work. Give sailors a custom that recalls it.",
+            "subcategory": "Customs & Beliefs"
+          },
+          {
+            "name": "Rite of Passage",
+            "definition": "A ceremony marks someone's move from one recognized social role to another.",
+            "subcategory": "Customs & Beliefs"
+          },
+          {
+            "name": "Ancestor Worship",
+            "definition": "Living people honor deceased relatives as a continuing presence in family or community life.",
+            "subcategory": "Customs & Beliefs"
+          },
+          {
+            "name": "Pilgrimage",
+            "definition": "A journey to a sacred place serves a spiritual purpose for the traveler.",
+            "subcategory": "Customs & Beliefs"
+          },
+          {
+            "name": "Sacred Calendar",
+            "definition": "A cycle of observances tells a community when to celebrate, abstain or perform rituals.",
+            "subcategory": "Customs & Beliefs"
+          },
+          {
+            "name": "Naming Tradition",
+            "definition": "A community's rules for giving or changing names reveal what it values about identity.",
+            "subcategory": "Customs & Beliefs"
+          },
+          {
+            "name": "Hospitality Code",
+            "definition": "A society's rules of welcome establish what hosts and visitors owe each other.",
+            "subcategory": "Customs & Beliefs"
+          },
+          {
+            "name": "Funerary Rite",
+            "definition": "A customary act honors the dead and helps survivors process loss.",
+            "subcategory": "Customs & Beliefs"
+          },
+          {
+            "name": "Harvest Festival",
+            "definition": "A communal celebration marks the gathering of a crop and the end of a season's labor.",
+            "subcategory": "Customs & Beliefs"
+          },
+          {
+            "name": "Dietary Taboo",
+            "definition": "A cultural prohibition sets certain foods or ways of eating outside acceptable practice.",
+            "subcategory": "Customs & Beliefs"
+          }
+        ],
+        "History & Lore": [
+          {
+            "name": "Founding Legend",
+            "definition": "A community tells a story about its beginnings that helps explain its present identity.",
+            "subcategory": "History & Lore"
+          },
+          {
+            "name": "Lost Civilization",
+            "definition": "A society has disappeared or become unreachable, leaving material traces of how it once lived.",
+            "example_prompt": "Imply a lost civilization through one functioning machine in an empty valley.",
+            "subcategory": "History & Lore"
+          },
+          {
+            "name": "Golden Age",
+            "definition": "A later generation remembers an earlier period as unusually prosperous, creative or peaceful.",
+            "subcategory": "History & Lore"
+          },
+          {
+            "name": "Cataclysm",
+            "definition": "A disaster changes the physical or social order so profoundly that history divides around it.",
+            "subcategory": "History & Lore"
+          },
+          {
+            "name": "Diaspora",
+            "definition": "A people dispersed beyond a homeland maintain ties across the places where they now live.",
+            "subcategory": "History & Lore"
+          },
+          {
+            "name": "Oral Tradition",
+            "definition": "A community passes knowledge between generations through speech, song or performance.",
+            "subcategory": "History & Lore"
+          },
+          {
+            "name": "Forbidden History",
+            "definition": "A power or custom prevents people from openly recording, studying or teaching part of the past.",
+            "subcategory": "History & Lore"
+          },
+          {
+            "name": "Unreliable Chronicle",
+            "definition": "A written record offers a version of events that bias, error or deliberate invention makes doubtful.",
+            "subcategory": "History & Lore"
+          },
+          {
+            "name": "Prophecy",
+            "definition": "A prediction presented as a revelation that shapes what people expect to happen.",
+            "subcategory": "History & Lore"
+          }
+        ],
+        "Magic Systems": [
+          {
+            "name": "Hard Magic System",
+            "definition": "The story makes the rules and limits of magic clear enough for readers to predict what a spell can do.",
+            "subcategory": "Magic Systems"
+          },
+          {
+            "name": "Soft Magic System",
+            "definition": "The story leaves much of magical ability or its mechanics unexplained, preserving mystery.",
+            "subcategory": "Magic Systems"
+          },
+          {
+            "name": "Magic Cost",
+            "definition": "A price paid for using magic makes casting a spell a consequential choice.",
+            "subcategory": "Magic Systems"
+          },
+          {
+            "name": "Spell Component",
+            "definition": "An ingredient, object or other preparatory element makes a particular spell possible.",
+            "subcategory": "Magic Systems"
+          },
+          {
+            "name": "Ritual Magic",
+            "definition": "A spell requires a prescribed sequence of acts, words or offerings.",
+            "subcategory": "Magic Systems"
+          },
+          {
+            "name": "Sympathetic Magic",
+            "definition": "A spell works through a likeness or contact between the caster and the target.",
+            "subcategory": "Magic Systems"
+          },
+          {
+            "name": "Innate Magic",
+            "definition": "Some people are born with magical ability rather than learning it.",
+            "subcategory": "Magic Systems"
+          },
+          {
+            "name": "Magic Taboo",
+            "definition": "A community forbids certain magical practices as dangerous or sacred.",
+            "subcategory": "Magic Systems"
+          },
+          {
+            "name": "Antimagic Zone",
+            "definition": "A bounded area suppresses or cancels magical effects.",
+            "subcategory": "Magic Systems"
+          },
+          {
+            "name": "Magical Contract",
+            "definition": "A binding agreement with a supernatural entity defines what magic can and cannot do.",
+            "subcategory": "Magic Systems"
+          }
+        ],
+        "Political Systems": [
+          {
+            "name": "City-State",
+            "definition": "A self-governing city and its surrounding territory form an independent political unit.",
+            "subcategory": "Political Systems"
+          },
+          {
+            "name": "Merchant Guild",
+            "definition": "An association of merchants holds political and economic power in a settlement.",
+            "subcategory": "Political Systems"
+          },
+          {
+            "name": "Theocracy",
+            "definition": "Religious authorities govern in the name of a deity or sacred law.",
+            "subcategory": "Political Systems"
+          },
+          {
+            "name": "Hereditary Monarchy",
+            "definition": "A royal family passes the throne down through bloodline.",
+            "subcategory": "Political Systems"
+          },
+          {
+            "name": "Elective Monarchy",
+            "definition": "A ruler is chosen by nobles, elders or a electoral college.",
+            "subcategory": "Political Systems"
+          },
+          {
+            "name": "Tribal Confederation",
+            "definition": "Separate tribes cooperate through a loose alliance with shared councils.",
+            "subcategory": "Political Systems"
+          },
+          {
+            "name": "Vassal State",
+            "definition": "A subordinate polity owes allegiance and tribute to a stronger power.",
+            "subcategory": "Political Systems"
+          },
+          {
+            "name": "Regency",
+            "definition": "Someone rules on behalf of a monarch who is absent, underage or incapacitated.",
+            "subcategory": "Political Systems"
+          },
+          {
+            "name": "Secret Society",
+            "definition": "A hidden organization influences events from behind the scenes.",
+            "subcategory": "Political Systems"
+          },
+          {
+            "name": "Succession Crisis",
+            "definition": "Competing claims to power create instability after a ruler's death.",
+            "subcategory": "Political Systems"
+          }
+        ],
+        "Economics": [
+          {
+            "name": "Resource Monopoly",
+            "definition": "One supplier controls the availability of a critical material.",
+            "subcategory": "Economics"
+          },
+          {
+            "name": "Trade Route",
+            "definition": "A recurring path links markets, ports or settlements for exchange.",
+            "subcategory": "Economics"
+          },
+          {
+            "name": "Barter Economy",
+            "definition": "Goods and services are exchanged directly without standardized currency.",
+            "subcategory": "Economics"
+          },
+          {
+            "name": "Commodity Money",
+            "definition": "A widely valued material such as salt, grain or metal serves as currency.",
+            "subcategory": "Economics"
+          },
+          {
+            "name": "Guild Charter",
+            "definition": "A formal grant gives a group exclusive rights to produce or sell something.",
+            "subcategory": "Economics"
+          },
+          {
+            "name": "Smuggling Network",
+            "definition": "A hidden system moves goods past legal restrictions or tariffs.",
+            "subcategory": "Economics"
+          },
+          {
+            "name": "Trade Embargo",
+            "definition": "An authority prohibits specified trade with another place or group.",
+            "subcategory": "Economics"
+          },
+          {
+            "name": "Tribute System",
+            "definition": "Subordinate communities owe regular payments or goods to a superior power.",
+            "subcategory": "Economics"
+          },
+          {
+            "name": "Contested Border",
+            "definition": "Two or more powers claim incompatible rights over the same territory.",
+            "subcategory": "Economics"
+          }
+        ]
+      }
+    },
+    "animation": {
+      "name": "Animation",
+      "total_terms": 60,
+      "categories": {
+        "Principles of Motion": [
+          {
+            "name": "Squash and Stretch",
+            "definition": "Changing a shape's proportions to show impact, speed or elasticity."
+          },
+          {
+            "name": "Anticipation",
+            "definition": "A preparatory movement that helps viewers predict the main action."
+          },
+          {
+            "name": "Follow Through",
+            "definition": "Parts of a moving object continue beyond the point where its main mass stops."
+          },
+          {
+            "name": "Overlapping Action",
+            "definition": "Different parts of an action start or finish at slightly different times."
+          },
+          {
+            "name": "Arcs",
+            "definition": "Curved motion paths that often make movement feel more natural."
+          },
+          {
+            "name": "Staging",
+            "definition": "Arranging motion, contrast and placement to make the main action unmistakable."
+          }
+        ],
+        "Timing & Easing": [
+          {
+            "name": "Easing",
+            "definition": "Varying the rate of change between two animation states."
+          },
+          {
+            "name": "Ease In",
+            "definition": "Motion starts slowly and picks up speed."
+          },
+          {
+            "name": "Ease Out",
+            "definition": "Motion starts quickly and decelerates toward its destination."
+          },
+          {
+            "name": "Ease In and Out",
+            "definition": "A move gradually accelerates away from the start and decelerates toward the finish."
+          },
+          {
+            "name": "Overshoot",
+            "definition": "A movement that passes its target and then returns to settle on it."
+          },
+          {
+            "name": "Staggered Timing",
+            "definition": "Starting similar motions at different times to produce a sequence."
+          },
+          {
+            "name": "Linear Interpolation",
+            "definition": "A value changes by equal amounts in equal time intervals between keys."
+          }
+        ],
+        "Paths & Loops": [
+          {
+            "name": "Path Animation",
+            "definition": "An object follows a defined spatial curve."
+          },
+          {
+            "name": "Looping Cycle",
+            "definition": "The final movement flows back into the starting pose."
+          },
+          {
+            "name": "Ping-Pong Loop",
+            "definition": "A motion plays forward and then reverses to return to its start."
+          },
+          {
+            "name": "Orbit Motion",
+            "definition": "A subject travels around a fixed center in a repeating circular or elliptical path."
+          },
+          {
+            "name": "Pendulum Motion",
+            "definition": "A subject swings around a point above it, slowing near the extremes and speeding through the bottom."
+          },
+          {
+            "name": "Spiral Path",
+            "definition": "A moving subject turns around a center while its distance from that center changes."
+          },
+          {
+            "name": "Figure-Eight Path",
+            "definition": "A looping path crosses its center to form two connected lobes."
+          }
+        ],
+        "Motion Effects": [
+          {
+            "name": "Motion Trail",
+            "definition": "Fading marks show where an object has just been."
+          },
+          {
+            "name": "Smear Frame",
+            "definition": "A fleeting stretched drawing connects distant poses in a fast action."
+          },
+          {
+            "name": "Stretch Blur",
+            "definition": "A moving form elongates and softens along its direction of travel."
+          },
+          {
+            "name": "Animated Motion Lines",
+            "definition": "Streaks appearing behind a moving object emphasize direction and speed."
+          },
+          {
+            "name": "Multiple Exposure Smear",
+            "definition": "Several positions of a moving subject appear in one frame to bridge a rapid action."
+          },
+          {
+            "name": "Camera Shake",
+            "definition": "Brief irregular shifts of the entire view suggest a jolt to the camera."
+          }
+        ],
+        "Acting & Facial Motion": [
+          {
+            "name": "Hold",
+            "definition": "A pose stays unchanged for a deliberate interval."
+          },
+          {
+            "name": "Moving Hold",
+            "definition": "Small continued movements keep a sustained pose from looking frozen."
+          },
+          {
+            "name": "Eye Dart",
+            "definition": "A quick change of gaze redirects attention while the head stays nearly still."
+          },
+          {
+            "name": "Delayed Blink",
+            "definition": "A blink follows a reaction a few frames later, adding a separate acting beat."
+          },
+          {
+            "name": "Lip Sync",
+            "definition": "Mouth shapes are timed to speech sounds or a planned vocal rhythm."
+          },
+          {
+            "name": "Jaw Drop",
+            "definition": "A sudden downward opening of the jaw signals surprise or disbelief."
+          },
+          {
+            "name": "Double Take",
+            "definition": "A character looks away after a first glance, then snaps back when the meaning registers."
+          },
+          {
+            "name": "Head Turn",
+            "definition": "A head rotates toward a new direction through intermediate facial angles."
+          },
+          {
+            "name": "Breathing Cycle",
+            "definition": "A repeating rise and fall of the chest and shoulders suggests inhaling and exhaling."
+          },
+          {
+            "name": "Shoulder Shrug",
+            "definition": "Both shoulders lift toward the ears and settle, often expressing uncertainty."
+          }
+        ],
+        "Character Locomotion": [
+          {
+            "name": "Straight Ahead Action",
+            "definition": "The animator builds a movement drawing by drawing from the preceding pose."
+          },
+          {
+            "name": "Pose to Pose",
+            "definition": "The animator establishes key poses first and fills the gaps with intermediate drawings."
+          },
+          {
+            "name": "Animation on Twos",
+            "definition": "Each drawing lasts two frames, often giving twelve distinct poses per second at 24 frames per second."
+          },
+          {
+            "name": "Stepped Interpolation",
+            "definition": "Holding each keyed value until the next one arrives, producing discrete jumps."
+          },
+          {
+            "name": "Secondary Action",
+            "definition": "A supporting action that reinforces the main movement without taking over."
+          }
+        ]
+      }
+    },
+    "architecture": {
+      "name": "Architecture",
+      "total_terms": 90,
+      "categories": {
+        "Structure & Massing": [
+          {
+            "name": "Brutalism",
+            "definition": "A form of modern architecture known for bold masses, exposed structure and materials such as raw concrete."
+          },
+          {
+            "name": "Cantilever",
+            "definition": "A projecting element supported at one end and free at the other."
+          },
+          {
+            "name": "Pilotis",
+            "definition": "Columns that elevate a building above the ground and leave space open below."
+          },
+          {
+            "name": "Buttress",
+            "definition": "A projecting support that braces a wall."
+          },
+          {
+            "name": "Flying Buttress",
+            "definition": "An external arch carries lateral thrust from a wall or roof to a distant pier."
+          },
+          {
+            "name": "Corbel",
+            "definition": "A block or bracket that projects from a wall to carry a load above."
+          }
+        ],
+        "Roofs & Openings": [
+          {
+            "name": "Clerestory",
+            "definition": "A band of high windows that admits daylight above eye level."
+          },
+          {
+            "name": "Gable Roof",
+            "definition": "Two sloping roof planes meet at a ridge and form triangular end walls."
+          },
+          {
+            "name": "Sawtooth Roof",
+            "definition": "Repeating asymmetric roof sections form a serrated profile."
+          },
+          {
+            "name": "Barrel Vault",
+            "definition": "A continuous curved ceiling shaped like an arch extended along a path."
+          },
+          {
+            "name": "Barrel Roof",
+            "definition": "A continuous curved roof with a cylindrical profile."
+          },
+          {
+            "name": "Dormer",
+            "definition": "A roof projection containing a vertical window."
+          },
+          {
+            "name": "Oculus",
+            "definition": "A round opening in a wall or roof, often at the crown of a dome."
+          }
+        ],
+        "Walkways & Courtyards": [
+          {
+            "name": "Arcade",
+            "definition": "A succession of arches supported by columns or piers."
+          },
+          {
+            "name": "Atrium",
+            "definition": "A central open space inside a building, often extending through several floors."
+          },
+          {
+            "name": "Courtyard",
+            "definition": "An outdoor space enclosed by surrounding walls or buildings."
+          },
+          {
+            "name": "Colonnade",
+            "definition": "A row of columns supporting a horizontal structure."
+          },
+          {
+            "name": "Portico",
+            "definition": "A roofed entrance supported by columns."
+          },
+          {
+            "name": "Pergola",
+            "definition": "Posts support an open overhead framework."
+          }
+        ],
+        "Facades & Cladding": [
+          {
+            "name": "Brise-Soleil",
+            "definition": "An exterior shading system that intercepts sunlight before it reaches the glazing."
+          },
+          {
+            "name": "Balustrade",
+            "definition": "A railing supported by a row of short posts."
+          },
+          {
+            "name": "Bay Window",
+            "definition": "A window projects outward to form an interior recess."
+          }
+        ]
+      }
+    },
+    "illustration": {
+      "name": "Illustration",
+      "total_terms": 121,
+      "categories": {
+        "Paint & Pigment": [
+          {
+            "name": "Watercolor",
+            "definition": "A painting technique that uses water to spread pigment in translucent washes."
+          },
+          {
+            "name": "Gouache",
+            "definition": "A water-based painting medium prized for its opaque color and matte finish."
+          },
+          {
+            "name": "Soft Pastel",
+            "definition": "A dry medium that deposits loose, richly colored pigment on a textured surface."
+          },
+          {
+            "name": "Charcoal Drawing",
+            "definition": "Drawing with carbon-rich sticks or pencils that can make both dense darks and soft smudges."
+          },
+          {
+            "name": "Dry Brush",
+            "definition": "A technique that drags a lightly loaded brush across a surface so the stroke breaks into visible streaks."
+          }
+        ],
+        "Lines & Strokes": [
+          {
+            "name": "Line Art",
+            "definition": "A drawing style that describes forms primarily through outlines and strokes."
+          },
+          {
+            "name": "Continuous Line",
+            "definition": "A drawing made with a single unbroken stroke that travels around and through the subject."
+          },
+          {
+            "name": "Gesture Drawing",
+            "definition": "A loose drawing that captures a pose's energy, balance and direction."
+          }
+        ],
+        "Hatching & Shading": [
+          {
+            "name": "Stippling",
+            "definition": "A technique that builds tone and texture from clusters of small dots."
+          },
+          {
+            "name": "Hatching",
+            "definition": "Shading with groups of roughly parallel lines."
+          },
+          {
+            "name": "Cross-Hatching",
+            "definition": "Building darker tones by layering sets of lines at different angles."
+          }
+        ],
+        "Printmaking & Paper": [
+          {
+            "name": "Linocut",
+            "definition": "A relief print made by cutting a design into linoleum and inking the raised areas."
+          },
+          {
+            "name": "Halftone",
+            "definition": "A printing technique that uses dots of varying size to create tonal images."
+          }
+        ]
+      }
+    },
+    "color-theory": {
+      "name": "Color Theory",
+      "total_terms": 74,
+      "categories": {
+        "Color Harmonies": [
+          {
+            "name": "Analogous Colors",
+            "definition": "Neighboring hues on a color wheel create a closely related palette."
+          },
+          {
+            "name": "Triadic Harmony",
+            "definition": "Three hues spaced equally around a color wheel create a balanced contrast."
+          },
+          {
+            "name": "Split Complementary",
+            "definition": "One base color pairs with the two neighbors of its opposite."
+          },
+          {
+            "name": "Tetradic Harmony",
+            "definition": "Two complementary pairs form a four-hue palette."
+          },
+          {
+            "name": "Square Harmony",
+            "definition": "Four hues sit at quarter turns around the color wheel."
+          },
+          {
+            "name": "Monochromatic Palette",
+            "definition": "One hue varies in lightness and saturation to create a family of colors."
+          },
+          {
+            "name": "Achromatic Palette",
+            "definition": "Black, white and neutral grays carry the design without hue."
+          }
+        ],
+        "Hue, Value & Mixing": [
+          {
+            "name": "Hue Shift",
+            "definition": "A color moves toward a different position around the color wheel."
+          },
+          {
+            "name": "Saturation",
+            "definition": "Saturation describes how colorful a hue looks relative to its brightness."
+          },
+          {
+            "name": "Color Value",
+            "definition": "Value describes how light or dark a color appears."
+          },
+          {
+            "name": "Tint",
+            "definition": "Adding white to a base color creates a lighter version."
+          },
+          {
+            "name": "Shade",
+            "definition": "Adding black to a base color produces a darker variation."
+          },
+          {
+            "name": "Tone",
+            "definition": "Mixing gray into a hue moderates its intensity."
+          }
+        ],
+        "Seasonal & Themed Palettes": [
+          {
+            "name": "Warm Palette",
+            "definition": "Reds, oranges and yellows dominate a scheme associated with warmth."
+          },
+          {
+            "name": "Cool Palette",
+            "definition": "Blues, greens and violets dominate a scheme associated with coolness."
+          }
+        ]
+      }
+    },
+    "fashion-design": {
+      "name": "Fashion Design",
+      "total_terms": 95,
+      "categories": {
+        "Cut & Silhouette": [
+          {
+            "name": "A-Line Silhouette",
+            "definition": "An outline that fits closely at the top and widens gradually toward the hem."
+          },
+          {
+            "name": "Empire Waist",
+            "definition": "A high waist seam sits just below the bust."
+          },
+          {
+            "name": "Peplum",
+            "definition": "A short flared section attached at the waist of a top or jacket."
+          },
+          {
+            "name": "Bias Cut",
+            "definition": "Fabric cut diagonally across the grain for fluid drape."
+          }
+        ],
+        "Sleeves & Details": [
+          {
+            "name": "Raglan Sleeve",
+            "definition": "A sleeve extending up to the neckline with a diagonal seam from the underarm."
+          },
+          {
+            "name": "Bell Sleeve",
+            "definition": "A sleeve flares toward the wrist."
+          },
+          {
+            "name": "Accordion Pleats",
+            "definition": "A sequence of narrow alternating folds that opens like a fan."
+          }
+        ],
+        "Fabric & Pattern": [
+          {
+            "name": "Draping",
+            "definition": "Shaping fabric directly on a body or dress form to explore how it hangs."
+          },
+          {
+            "name": "Smocking",
+            "definition": "Decorative stitching that secures fine gathers in cloth, often allowing the panel to stretch."
+          },
+          {
+            "name": "Piping",
+            "definition": "A narrow strip of fabric, often wrapped around cord, sewn into a seam as a raised trim."
+          },
+          {
+            "name": "Ombr\u00e9",
+            "definition": "A gradual transition from one color or tone to another across a garment."
+          },
+          {
+            "name": "Brocade",
+            "definition": "A patterned woven fabric with designs that appear raised against the ground."
+          },
+          {
+            "name": "Appliqu\u00e9",
+            "definition": "Fabric shapes attached to the surface of another textile to form a design."
+          }
+        ],
+        "Necklines & Collars": [
+          {
+            "name": "Peter Pan Collar",
+            "definition": "A flat collar with rounded front ends."
+          },
+          {
+            "name": "Cowl Neck",
+            "definition": "Loose fabric falls in folds around the neckline."
+          }
+        ]
+      }
+    },
+    "interior-design": {
+      "name": "Interior Design",
+      "total_terms": 100,
+      "categories": {
+        "Style & Atmosphere": [
+          {
+            "name": "Japandi",
+            "definition": "An interior style blending Japanese restraint and Scandinavian warmth."
+          },
+          {
+            "name": "Wabi-Sabi",
+            "definition": "A Japanese aesthetic that finds beauty in imperfection, simplicity and change over time."
+          },
+          {
+            "name": "Biophilic Design",
+            "definition": "A design approach that builds connections to nature through light, living elements, materials and views."
+          },
+          {
+            "name": "Scandinavian Interior",
+            "definition": "Scandinavian interiors favor functional furnishings, pale woods and soft natural light."
+          },
+          {
+            "name": "Mid-Century Modern",
+            "definition": "Mid-century modern interiors pair clean silhouettes with organic curves, warm wood and slender supports."
+          },
+          {
+            "name": "Industrial Interior",
+            "definition": "An industrial interior leaves structural elements and building services visible as part of the design."
+          }
+        ],
+        "Furniture & Layout": [
+          {
+            "name": "Banquette Seating",
+            "definition": "A built-in bench, often upholstered and fitted against a wall or corner."
+          },
+          {
+            "name": "Space Zoning",
+            "definition": "Defining areas for different activities within a larger room."
+          },
+          {
+            "name": "Bunk Bed",
+            "definition": "Two sleeping platforms are stacked vertically."
+          },
+          {
+            "name": "Floating Vanity",
+            "definition": "A wall-mounted bathroom cabinet leaves open floor beneath."
+          },
+          {
+            "name": "Runner Rug",
+            "definition": "A long narrow rug follows a circulation path."
+          },
+          {
+            "name": "Room Divider",
+            "definition": "A freestanding or fixed partition separates activities."
+          },
+          {
+            "name": "Conversation Pit",
+            "definition": "A sunken seating area brings a group of people together below the surrounding floor level."
+          },
+          {
+            "name": "Built-In Shelving",
+            "definition": "Shelves integrate into a wall or recess as part of the room's architecture."
+          },
+          {
+            "name": "Sectional Sofa",
+            "definition": "Connected upholstered sections form a larger sofa, often in an L or U shape."
+          },
+          {
+            "name": "Open-Plan Layout",
+            "definition": "Several activities share a continuous space with few full-height divisions."
+          }
+        ],
+        "Surfaces & Details": [
+          {
+            "name": "Accent Wall",
+            "definition": "One wall given a distinct color, finish or pattern to draw attention."
+          },
+          {
+            "name": "Terrazzo",
+            "definition": "A finish made from chips of stone, glass or other materials embedded in a binder and ground smooth."
+          },
+          {
+            "name": "Wainscoting",
+            "definition": "Paneling that covers the lower portion of an interior wall."
+          },
+          {
+            "name": "Texture Layering",
+            "definition": "Combining surfaces with different tactile qualities to add depth to a room."
+          },
+          {
+            "name": "Picture Rail",
+            "definition": "A narrow horizontal molding supports hanging artwork."
+          },
+          {
+            "name": "Gallery Wall",
+            "definition": "A cluster of artworks forms a single arrangement."
+          },
+          {
+            "name": "Wall Niche",
+            "definition": "A recessed pocket creates display space."
+          },
+          {
+            "name": "Exposed Beams",
+            "definition": "Structural members remain visible beneath a ceiling."
+          },
+          {
+            "name": "Color Drenching",
+            "definition": "One hue extends across multiple room surfaces."
+          },
+          {
+            "name": "Coffered Ceiling",
+            "definition": "A coffered ceiling has a repeating grid of recessed panels framed by deeper beams."
+          },
+          {
+            "name": "Fluted Paneling",
+            "definition": "A series of parallel channels gives a panel rhythmic relief."
+          },
+          {
+            "name": "Crown Molding",
+            "definition": "A profiled trim covers the joint between wall and ceiling."
+          }
+        ],
+        "Room Lighting": [
+          {
+            "name": "Ambient Lighting",
+            "definition": "The overall illumination that establishes a room's base light level."
+          },
+          {
+            "name": "Cove Lighting",
+            "definition": "A concealed source washes light onto an adjacent surface."
+          }
+        ]
+      }
+    },
+    "urban-design": {
+      "name": "Urban Design",
+      "total_terms": 50,
+      "categories": {
+        "Blocks & Frontages": [
+          {
+            "name": "Perimeter Block",
+            "definition": "Buildings follow the outer edges of a city block around a shared interior."
+          },
+          {
+            "name": "Active Frontage",
+            "definition": "Doors, windows and occupied ground floors connect indoor activity to the sidewalk."
+          },
+          {
+            "name": "Street Wall",
+            "definition": "Aligned building faces form a continuous edge to the street."
+          },
+          {
+            "name": "Building Setback",
+            "definition": "A building sits a measured distance behind a site boundary or street edge."
+          },
+          {
+            "name": "Podium Tower",
+            "definition": "A slender high-rise stands on a broader low-rise base."
+          },
+          {
+            "name": "Infill Development",
+            "definition": "New construction fills a gap in an established neighborhood."
+          },
+          {
+            "name": "Mixed-Use Block",
+            "definition": "Different activities share a block or building at different floors or addresses."
+          },
+          {
+            "name": "Fine-Grained Urban Fabric",
+            "definition": "Small plots, short frontages and frequent routes break a district into many pieces."
+          },
+          {
+            "name": "Corner Building",
+            "definition": "A building at an intersection addresses two meeting streets."
+          },
+          {
+            "name": "Mid-Block Passage",
+            "definition": "A public route cuts through a block between surrounding streets."
+          }
+        ],
+        "Public Spaces": [
+          {
+            "name": "Civic Plaza",
+            "definition": "An open square in front of a public building accommodates gatherings."
+          },
+          {
+            "name": "Pocket Park",
+            "definition": "A small public garden occupies a compact urban site."
+          },
+          {
+            "name": "Linear Park",
+            "definition": "A long narrow public park follows a continuous route."
+          },
+          {
+            "name": "Waterfront Promenade",
+            "definition": "A broad path for strolling follows the edge of a body of water."
+          },
+          {
+            "name": "Market Square",
+            "definition": "A public square accommodates groups of outdoor market stalls."
+          },
+          {
+            "name": "Pedestrian Mall",
+            "definition": "A retail street gives its full width to pedestrians."
+          },
+          {
+            "name": "Urban Greenway",
+            "definition": "A continuous planted corridor links neighborhoods and destinations."
+          },
+          {
+            "name": "Play Street",
+            "definition": "A street temporarily or permanently gives road space to play."
+          },
+          {
+            "name": "Public Steps",
+            "definition": "Broad outdoor steps serve as circulation and informal public seating."
+          },
+          {
+            "name": "Parklet",
+            "definition": "A small platform takes over curbside parking space for public use."
+          }
+        ],
+        "Street Networks": [
+          {
+            "name": "Gridiron Plan",
+            "definition": "Two sets of roughly perpendicular streets create repeated rectangular blocks."
+          },
+          {
+            "name": "Radial Street Plan",
+            "definition": "Major routes spread outward from a shared center."
+          },
+          {
+            "name": "Superblock",
+            "definition": "Several ordinary blocks form a larger unit with through traffic concentrated on its perimeter."
+          },
+          {
+            "name": "Cul-de-Sac",
+            "definition": "A street ends without a continuing motor route and often has a turning area."
+          },
+          {
+            "name": "Shared Street",
+            "definition": "A shared surface brings walkers and slow vehicles into the same space."
+          },
+          {
+            "name": "Pedestrian Street",
+            "definition": "A street reserves its route primarily for people on foot."
+          },
+          {
+            "name": "One-Way Pair",
+            "definition": "Two parallel streets carry traffic in opposite single directions."
+          },
+          {
+            "name": "Ring Road",
+            "definition": "A circumferential road links approaches around a district or city."
+          },
+          {
+            "name": "Service Alley",
+            "definition": "A secondary lane gives access to the rear of buildings."
+          },
+          {
+            "name": "Filtered Permeability",
+            "definition": "Some travelers can continue through a connection that others cannot use."
+          }
+        ]
+      }
+    },
+    "geology": {
+      "name": "Geology",
+      "total_terms": 50,
+      "categories": {
+        "Rocks & Volcanoes": [
+          {
+            "name": "Columnar Basalt",
+            "definition": "Basalt divided into polygonal columns by fractures that form as lava cools and contracts."
+          },
+          {
+            "name": "Geode",
+            "definition": "A rock cavity lined with minerals, often forming a hollow shell of inward-facing crystals."
+          },
+          {
+            "name": "Obsidian",
+            "definition": "Volcanic glass formed when lava cools too rapidly for substantial crystal growth."
+          },
+          {
+            "name": "Talus",
+            "definition": "Loose angular rock accumulates below a steep slope."
+          },
+          {
+            "name": "Caldera",
+            "definition": "A large volcanic depression commonly formed by collapse."
+          },
+          {
+            "name": "Basalt Flow",
+            "definition": "Cooling basaltic lava can form a dark continuous rock sheet."
+          },
+          {
+            "name": "Natural Arch",
+            "definition": "An opening passes through a body of rock."
+          },
+          {
+            "name": "Hoodoo",
+            "definition": "A tall irregular rock spire remains when softer material around it erodes away."
+          }
+        ],
+        "Rivers & Sediments": [
+          {
+            "name": "Sedimentary Strata",
+            "definition": "Distinct layers of sediment or sedimentary rock representing successive deposits."
+          },
+          {
+            "name": "Rock Folds",
+            "definition": "Bends in originally flatter rock layers formed by deformation."
+          },
+          {
+            "name": "Alluvial Fan",
+            "definition": "A fan-shaped deposit of sediment where a stream spreads out onto flatter ground."
+          },
+          {
+            "name": "River Delta",
+            "definition": "A sediment deposit formed where a river enters a lake or sea and slows down."
+          },
+          {
+            "name": "Meander",
+            "definition": "A sweeping bend in a river channel."
+          },
+          {
+            "name": "Oxbow Lake",
+            "definition": "A former river bend becomes an isolated curved lake."
+          },
+          {
+            "name": "Ripple Marks",
+            "definition": "Small sediment ridges record moving water or wind."
+          },
+          {
+            "name": "Mud Cracks",
+            "definition": "Shrinking wet sediment develops a polygonal fracture pattern as it dries."
+          }
+        ],
+        "Erosion & Caves": [
+          {
+            "name": "Karst",
+            "definition": "Terrain shaped by the dissolution of soluble rock, often featuring caves, sinkholes or limestone towers."
+          },
+          {
+            "name": "Stalactite",
+            "definition": "A mineral deposit that hangs down from a cave ceiling, often formed by dripping water."
+          },
+          {
+            "name": "Stalagmite",
+            "definition": "Minerals deposited by dripping water build a mound or column upward from a cave floor."
+          },
+          {
+            "name": "Doline",
+            "definition": "A closed depression forms in karst terrain through dissolution of soluble rock or collapse."
+          },
+          {
+            "name": "Solution Flute",
+            "definition": "Water dissolving exposed rock carves a narrow channel along the direction of runoff."
+          },
+          {
+            "name": "Sea Cave",
+            "definition": "Wave action enlarges a weakness in a coastal cliff into a cavity open to the sea."
+          },
+          {
+            "name": "Flowstone",
+            "definition": "Mineral-rich water flowing over cave surfaces leaves layered sheets of deposit."
+          }
+        ],
+        "Mountains & Glaciers": [
+          {
+            "name": "U-Shaped Valley",
+            "definition": "A broad trough with steep walls and a rounded or flat bottom shaped by glacier erosion."
+          },
+          {
+            "name": "Moraine",
+            "definition": "A ridge or deposit of debris transported by glacial ice."
+          },
+          {
+            "name": "Cirque",
+            "definition": "A glacier hollows a steep-sided bowl near the head of a mountain valley."
+          },
+          {
+            "name": "Ar\u00eate",
+            "definition": "A narrow sharp ridge separates adjacent glacial valleys or basins."
+          },
+          {
+            "name": "Hanging Valley",
+            "definition": "A side valley meets a deeper main valley high above its floor."
+          },
+          {
+            "name": "Crevasse",
+            "definition": "Stress fractures a glacier's surface into a deep open crack."
+          },
+          {
+            "name": "Drumlin",
+            "definition": "An elongated hill shaped beneath glacial ice has a rounded end and a tapered end."
+          }
+        ],
+        "Coasts & Deserts": [
+          {
+            "name": "Sea Stack",
+            "definition": "An isolated rock tower rises from the sea near a coast."
+          }
+        ]
+      }
+    },
+    "materials-science": {
+      "name": "Materials Science",
+      "total_terms": 50,
+      "categories": {
+        "Structure & Strength": [
+          {
+            "name": "Anisotropy",
+            "definition": "A property of a material that differs depending on the direction in which it is measured."
+          },
+          {
+            "name": "Tensile Strength",
+            "definition": "The maximum tensile stress a material withstands in a pulling test."
+          },
+          {
+            "name": "Porosity",
+            "definition": "The fraction of a material's volume occupied by voids."
+          },
+          {
+            "name": "Brittle Fracture",
+            "definition": "A break with little permanent deformation before failure."
+          },
+          {
+            "name": "Ductility",
+            "definition": "A material can undergo permanent tensile deformation before breaking."
+          },
+          {
+            "name": "Laminate",
+            "definition": "A composite built by bonding two or more layers together."
+          },
+          {
+            "name": "Honeycomb Core",
+            "definition": "A cellular structure separates the skins of a lightweight panel."
+          },
+          {
+            "name": "Carbon Fiber Weave",
+            "definition": "Interlaced bundles of carbon fibers create a directional fabric pattern."
+          }
+        ],
+        "Layers & Weaves": [
+          {
+            "name": "Twill Weave",
+            "definition": "A weave with staggered crossings that form diagonal ribs across a fabric."
+          },
+          {
+            "name": "Brushed Pile",
+            "definition": "Raised textile fibers lie in a chosen direction after brushing."
+          },
+          {
+            "name": "Closed-Cell Foam",
+            "definition": "Individual gas pockets are separated by solid walls."
+          }
+        ],
+        "Surface & Light": [
+          {
+            "name": "Patina",
+            "definition": "A surface layer or appearance that develops through age, exposure or use."
+          },
+          {
+            "name": "Translucency",
+            "definition": "The transmission of light through a material with enough scattering to obscure clear detail."
+          },
+          {
+            "name": "Brushed Finish",
+            "definition": "A surface finish with fine directional lines made by abrasion."
+          },
+          {
+            "name": "Anodizing",
+            "definition": "An electrochemical process thickens a metal's oxide surface layer."
+          },
+          {
+            "name": "Opalescence",
+            "definition": "Light scattering gives a material a milky luminous appearance."
+          },
+          {
+            "name": "Verdigris",
+            "definition": "A blue-green surface develops on copper or its alloys as they react with their surroundings."
+          },
+          {
+            "name": "Hammered Finish",
+            "definition": "Repeated hammer blows leave shallow facets that scatter highlights."
+          },
+          {
+            "name": "Birefringence",
+            "definition": "Light passing through some crystals splits into two rays with different refractive indices."
+          },
+          {
+            "name": "Frosted Finish",
+            "definition": "A roughened transparent surface scatters light and obscures fine detail."
+          },
+          {
+            "name": "Bead-Blasted Finish",
+            "definition": "Fine bead impacts create a uniform matte texture on a surface."
+          }
+        ],
+        "Aging & Corrosion": [
+          {
+            "name": "Oxidation",
+            "definition": "A chemical process involving loss of electrons."
+          },
+          {
+            "name": "Pitting Corrosion",
+            "definition": "Localized corrosion creates small cavities in a surface."
+          },
+          {
+            "name": "Craquelure",
+            "definition": "A network of fine cracks develops in a surface layer."
+          },
+          {
+            "name": "Galvanic Corrosion",
+            "definition": "Two dissimilar metals in electrical contact through a shared electrolyte can cause one to corrode faster."
+          },
+          {
+            "name": "Efflorescence",
+            "definition": "Dissolved salts crystallize on a porous surface as moisture evaporates."
+          },
+          {
+            "name": "UV Fading",
+            "definition": "Ultraviolet exposure can break down colorants and leave exposed areas paler."
+          }
+        ],
+        "Material Failure & Wear": [
+          {
+            "name": "Delamination",
+            "definition": "Bonded layers separate within a composite."
+          },
+          {
+            "name": "Fretting Wear",
+            "definition": "Repeated tiny movements between contacting surfaces wear away material and produce fine debris."
+          },
+          {
+            "name": "Stress Cracking",
+            "definition": "Fine cracks develop where sustained stress concentrates in a material."
+          }
+        ]
+      }
+    },
+    "visual-aesthetics": {
+      "name": "Visual Aesthetics",
+      "total_terms": 95,
+      "categories": {
+        "Digital Nostalgia": [
+          {
+            "name": "Y2K Aesthetic",
+            "definition": "Turn-of-the-millennium futurism favors chrome, translucent plastics and playful technology."
+          },
+          {
+            "name": "Frutiger Aero",
+            "definition": "Glossy digital surfaces meet idealized nature, blue skies and clean water."
+          },
+          {
+            "name": "Vaporwave",
+            "definition": "Nostalgic digital imagery blends surreal consumer spaces with classical sculpture and synthetic colors."
+          },
+          {
+            "name": "Synthwave",
+            "definition": "Retro electronic music imagery favors luminous grids, vivid sunsets and sleek vehicles."
+          },
+          {
+            "name": "Retrofuturism",
+            "definition": "An earlier era's imagined future guides shapes, materials and technology."
+          }
+        ],
+        "Imagined Futures": [
+          {
+            "name": "Solarpunk",
+            "definition": "Optimistic ecological futures combine thriving communities, natural systems and clean technology."
+          },
+          {
+            "name": "Cyberpunk",
+            "definition": "Dense urban technology contrasts with gritty lived-in surroundings."
+          },
+          {
+            "name": "Steampunk",
+            "definition": "Victorian design meets imagined steam machinery, often in brass, leather and iron."
+          },
+          {
+            "name": "DieselPunk",
+            "definition": "Interwar industrial motifs and heavy machinery shape an alternate mechanical future."
+          }
+        ],
+        "Lifestyle Aesthetics": [
+          {
+            "name": "Dark Academia",
+            "definition": "Old libraries, scholarly objects and deep earth colors evoke a romantic academic setting."
+          },
+          {
+            "name": "Light Academia",
+            "definition": "Airy scholarly interiors pair classical references with pale warm neutrals."
+          },
+          {
+            "name": "Cottagecore",
+            "definition": "An idealized rural domestic style centers on handmade objects and gentle natural textures."
+          },
+          {
+            "name": "Coastal Grandma",
+            "definition": "Relaxed seaside interiors feature natural linen, soft neutrals and weathered wood."
+          },
+          {
+            "name": "Goblincore",
+            "definition": "An earthy collecting aesthetic celebrates overlooked woodland textures and small curiosities."
+          }
+        ],
+        "Dreamlike Spaces": [
+          {
+            "name": "Dreamcore",
+            "definition": "Familiar spaces acquire an uncanny dream logic through impossible scale or placement."
+          },
+          {
+            "name": "Liminal Space",
+            "definition": "An unoccupied transitional setting feels suspended between uses."
+          },
+          {
+            "name": "Weirdcore",
+            "definition": "Rough digital collage and mismatched imagery create a deliberately disorienting internet aesthetic."
+          }
+        ],
+        "Bold Design Styles": [
+          {
+            "name": "Neo-Brutalism",
+            "definition": "Bold borders, flat saturated fills and offset shadows give digital layouts a deliberately raw look."
+          },
+          {
+            "name": "Memphis Style",
+            "definition": "Playful geometric collisions pair bright colors with squiggles and patterned surfaces."
+          },
+          {
+            "name": "Maximalism",
+            "definition": "Dense combinations of color, pattern and objects create abundant visual interest."
+          },
+          {
+            "name": "Constructivist Graphics",
+            "definition": "Bold diagonals, blocks of color and cutout photographs turn a poster into a visual call to action."
+          },
+          {
+            "name": "Acid Graphics",
+            "definition": "Acid graphics pair distorted lettering with clashing fluorescent colors and warped digital textures."
+          },
+          {
+            "name": "Supergraphics",
+            "definition": "Supergraphics are oversized shapes, letters or symbols that use walls, floors and other architectural surfaces as one canvas."
+          },
+          {
+            "name": "Swiss Punk",
+            "definition": "Swiss Punk takes the precise grid and plain lettering of Swiss typography and experiments with angle, spacing and overlap."
+          }
+        ]
+      }
+    },
+    "art-history": {
+      "name": "Art History",
+      "total_terms": 50,
+      "categories": {
+        "Light & Technique": [
+          {
+            "name": "Chiaroscuro",
+            "definition": "The use of contrasts between light and shadow to model volume and guide attention."
+          },
+          {
+            "name": "Tenebrism",
+            "definition": "A dramatic lighting style in which a few sharply lit forms emerge from dominant darkness."
+          },
+          {
+            "name": "Pointillism",
+            "definition": "A painting technique that places individual dots of color side by side to mix visually at a distance."
+          },
+          {
+            "name": "Sfumato",
+            "definition": "Soft tonal transitions blur the boundary between neighboring forms."
+          },
+          {
+            "name": "Impasto",
+            "definition": "Thick paint retains ridges from the brush or palette knife."
+          },
+          {
+            "name": "Grisaille",
+            "definition": "A monochrome painting technique builds form from shades of gray and can imitate stone relief."
+          },
+          {
+            "name": "Fresco",
+            "definition": "In true fresco, pigment is applied to wet plaster."
+          }
+        ],
+        "Historical Styles": [
+          {
+            "name": "Baroque",
+            "definition": "Dramatic light, movement and theatrical compositions characterize much seventeenth-century European art."
+          },
+          {
+            "name": "Rococo",
+            "definition": "An ornate eighteenth-century style featuring playful curves and delicate colors."
+          },
+          {
+            "name": "Neoclassicism",
+            "definition": "A revival of classical art emphasizing order and clear outlines."
+          },
+          {
+            "name": "Romanticism",
+            "definition": "A movement emphasizing emotion, imagination and the power of nature."
+          },
+          {
+            "name": "Gothic Art",
+            "definition": "An artistic tradition known for elongated figures, pointed arches and intricate ornament in medieval Europe."
+          },
+          {
+            "name": "Mannerism",
+            "definition": "A style that heightens tension with elongated proportions, complex poses and unexpected spatial relationships."
+          },
+          {
+            "name": "Renaissance Art",
+            "definition": "European Renaissance artists used perspective and modeled light to construct convincing bodies and spaces."
+          },
+          {
+            "name": "Byzantine Mosaic",
+            "definition": "Small pieces of stone or glass form images associated with Byzantine art."
+          }
+        ],
+        "Modern Art": [
+          {
+            "name": "Impressionism",
+            "definition": "A movement concerned with fleeting light and perception, often using broken brushwork."
+          },
+          {
+            "name": "Cubism",
+            "definition": "An approach that breaks subjects into planes and can combine several viewpoints in one picture."
+          },
+          {
+            "name": "Surrealism",
+            "definition": "A movement that explored dreams and the unconscious through unexpected associations."
+          },
+          {
+            "name": "Fauvism",
+            "definition": "A movement that used intense, often non-naturalistic color and direct brushwork."
+          },
+          {
+            "name": "Expressionism",
+            "definition": "Distortion and intense color communicate subjective feeling."
+          },
+          {
+            "name": "Minimalism",
+            "definition": "An approach reducing art to essential forms and materials."
+          },
+          {
+            "name": "Pop Art",
+            "definition": "Everyday consumer imagery becomes the subject of bold graphic art."
+          },
+          {
+            "name": "Futurism",
+            "definition": "An early modern movement interested in speed, machines and motion."
+          },
+          {
+            "name": "Pre-Raphaelite Art",
+            "definition": "A movement whose paintings combine close observation of nature with saturated color and literary themes."
+          }
+        ],
+        "Art of the Ancient World": [
+          {
+            "name": "Ukiyo-e",
+            "definition": "A Japanese genre of prints and paintings portraying urban life, performers, landscapes and other subjects."
+          }
+        ],
+        "Decorative Styles": [
+          {
+            "name": "Art Nouveau",
+            "definition": "A decorative movement noted for flowing curves, plant forms and integrated ornament."
+          },
+          {
+            "name": "Art Deco",
+            "definition": "A decorative style associated with streamlined geometry, luxury finishes and stylized motifs."
+          }
+        ]
+      }
+    },
+    "graphic-design": {
+      "name": "Graphic Design",
+      "total_terms": 73,
+      "categories": {
+        "Grids & Layouts": [
+          {
+            "name": "Swiss Style",
+            "definition": "A design tradition using grids, clear sans serif typography and often asymmetric layouts."
+          },
+          {
+            "name": "Modular Grid",
+            "definition": "A layout framework divided into repeatable units by both columns and rows."
+          },
+          {
+            "name": "Column Grid",
+            "definition": "Vertical divisions guide the widths and alignment of content."
+          },
+          {
+            "name": "Manuscript Grid",
+            "definition": "One dominant text area sits inside a consistent margin."
+          },
+          {
+            "name": "Gutter",
+            "definition": "The channel between columns separates neighboring content."
+          },
+          {
+            "name": "Page Margin",
+            "definition": "Clear space between content and page edge frames a layout."
+          },
+          {
+            "name": "Golden Section",
+            "definition": "A split near 1 to 1.618 creates unequal but related areas."
+          },
+          {
+            "name": "Equal Split Layout",
+            "definition": "Two equally weighted regions divide a design in half."
+          },
+          {
+            "name": "Asymmetric Grid",
+            "definition": "Unequal column widths give different roles to adjacent regions."
+          },
+          {
+            "name": "Broken Grid",
+            "definition": "A deliberate crossing of regular alignments interrupts the underlying structure."
+          },
+          {
+            "name": "Diagonal Grid",
+            "definition": "Sloping parallel guides organize the elements."
+          },
+          {
+            "name": "Diagonal Split",
+            "definition": "A slanted boundary divides two contrasting areas."
+          },
+          {
+            "name": "Pinwheel Layout",
+            "definition": "Rectangular panels turn around a central space."
+          }
+        ],
+        "Composition & Balance": [
+          {
+            "name": "Visual Hierarchy",
+            "definition": "The order in which a design draws attention to information."
+          },
+          {
+            "name": "Asymmetrical Balance",
+            "definition": "Balancing unlike visual elements without placing mirrored copies on either side."
+          },
+          {
+            "name": "Radial Balance",
+            "definition": "Elements distribute visual weight around a common center."
+          },
+          {
+            "name": "Alignment",
+            "definition": "Elements share a visual edge or axis."
+          },
+          {
+            "name": "Scale Contrast",
+            "definition": "A size difference makes one element command attention."
+          },
+          {
+            "name": "Proximity",
+            "definition": "Spacing makes nearby elements read as a group."
+          },
+          {
+            "name": "Repetition",
+            "definition": "Reusing a visual element to establish rhythm and unity."
+          }
+        ],
+        "Patterns & Motifs": [
+          {
+            "name": "Checkerboard Pattern",
+            "definition": "Two fills alternate across a surface in a regular grid."
+          }
+        ],
+        "Visual Perception": [
+          {
+            "name": "Figure\u2013Ground Reversal",
+            "definition": "A composition in which the surrounding space can also be perceived as a distinct subject."
+          },
+          {
+            "name": "Gestalt Closure",
+            "definition": "A viewer mentally completes a form from partial cues."
+          }
+        ],
+        "Color & Graphic Effects": [
+          {
+            "name": "Duotone",
+            "definition": "An image treatment that builds a tonal range from two inks or base colors."
+          },
+          {
+            "name": "Complementary Colors",
+            "definition": "Hues opposite each other on a color wheel create strong contrast."
+          },
+          {
+            "name": "Gradient",
+            "definition": "Color changes continuously across an area."
+          },
+          {
+            "name": "Drop Shadow",
+            "definition": "An offset shadow makes an element appear above its background."
+          }
+        ],
+        "Print Production": [
+          {
+            "name": "Knockout Type",
+            "definition": "Letterforms formed by removing an area from a foreground shape to reveal the layer underneath."
+          },
+          {
+            "name": "Full Bleed",
+            "definition": "An image or color area that reaches the trimmed edges of a printed design."
+          },
+          {
+            "name": "Overprint",
+            "definition": "Printing one ink over another so that their shared area can produce a third color."
+          },
+          {
+            "name": "Clipping Mask",
+            "definition": "A boundary limits which portions of another graphic appear."
+          }
+        ]
+      }
+    },
+    "typography": {
+      "name": "Typography",
+      "total_terms": 74,
+      "categories": {
+        "Typeface Styles": [
+          {
+            "name": "Serif",
+            "definition": "A small finishing stroke attached to the end of a main letter stroke."
+          },
+          {
+            "name": "Sans Serif",
+            "definition": "Letters have clean terminals without projecting serifs."
+          },
+          {
+            "name": "Monospaced Type",
+            "definition": "A typeface in which each character occupies the same horizontal advance."
+          },
+          {
+            "name": "Condensed Type",
+            "definition": "A narrow letter design fits more characters into a line."
+          },
+          {
+            "name": "Expanded Type",
+            "definition": "Wide letterforms give a short word a horizontal presence."
+          },
+          {
+            "name": "Italic Type",
+            "definition": "A slanted companion style that often has distinct, more handwritten letterforms."
+          },
+          {
+            "name": "Oblique Type",
+            "definition": "Slanted roman forms lean without a full cursive redesign."
+          }
+        ],
+        "Letter Anatomy & Spacing": [
+          {
+            "name": "Kerning",
+            "definition": "Adjusting the spacing between a particular pair of characters."
+          },
+          {
+            "name": "Tracking",
+            "definition": "A uniform adjustment to the space between letters across a run of text."
+          },
+          {
+            "name": "Leading",
+            "definition": "The distance from one line of type's baseline to the next."
+          },
+          {
+            "name": "Ligature",
+            "definition": "A single glyph combining two or more characters, often to resolve awkward collisions."
+          },
+          {
+            "name": "X-Height",
+            "definition": "The height of a lowercase x relative to the baseline, a useful measure of the apparent size of lowercase letters."
+          },
+          {
+            "name": "Font Weight",
+            "definition": "The relative thickness of strokes in a typeface."
+          },
+          {
+            "name": "Baseline",
+            "definition": "An invisible reference line supports most letters."
+          },
+          {
+            "name": "Ascender",
+            "definition": "A lowercase stroke rises above the main body of short letters."
+          },
+          {
+            "name": "Descender",
+            "definition": "A letter stroke extends below the baseline."
+          }
+        ],
+        "Display Lettering": [
+          {
+            "name": "Drop Cap",
+            "definition": "An enlarged opening letter that extends down through several lines of a paragraph."
+          },
+          {
+            "name": "Outline Type",
+            "definition": "Only the strokes around the letter shapes remain visible."
+          },
+          {
+            "name": "Shadow Type",
+            "definition": "Offset copies of letters create an impression of depth."
+          },
+          {
+            "name": "Extruded Type",
+            "definition": "Visible side faces make letters look like solid objects."
+          },
+          {
+            "name": "Long Shadow Type",
+            "definition": "Long parallel shadows extend from letter edges in a common direction."
+          },
+          {
+            "name": "Inline Type",
+            "definition": "A fine line runs inside a heavier letter stroke."
+          },
+          {
+            "name": "Reverse Type",
+            "definition": "Light text is set out of a dark surrounding field."
+          }
+        ],
+        "Paragraphs & Alignment": [
+          {
+            "name": "Small Caps",
+            "definition": "Lowercase letters take the shape of shorter capitals."
+          },
+          {
+            "name": "Superscript",
+            "definition": "A small character sits above the normal line of type."
+          },
+          {
+            "name": "Subscript",
+            "definition": "A smaller character sits below the normal line of type."
+          },
+          {
+            "name": "Strikethrough",
+            "definition": "A horizontal line crosses the middle of text."
+          },
+          {
+            "name": "Stacked Type",
+            "definition": "Words or parts of a phrase occupy separate lines."
+          },
+          {
+            "name": "Curved Baseline",
+            "definition": "Letter positions follow a curve."
+          }
+        ],
+        "Case & Emphasis": [
+          {
+            "name": "Split Color Type",
+            "definition": "Two colors divide the same letterforms along a clean boundary."
+          },
+          {
+            "name": "Gradient Type",
+            "definition": "A smooth color transition runs through the letter interiors."
+          },
+          {
+            "name": "Striped Type",
+            "definition": "Repeated bands cut across a letter's filled area."
+          },
+          {
+            "name": "Layered Type",
+            "definition": "Multiple type layers overlap as a deliberate composition."
+          },
+          {
+            "name": "Overlapping Letters",
+            "definition": "Parts of adjacent glyphs occupy the same space."
+          }
+        ]
+      }
+    },
+    "data-visualization": {
+      "name": "Data Visualization",
+      "total_terms": 54,
+      "categories": {
+        "Comparisons & Rankings": [
+          {
+            "name": "Bar Chart",
+            "definition": "Bar length from a common baseline compares amounts across categories."
+          },
+          {
+            "name": "Grouped Bar Chart",
+            "definition": "Side-by-side bars compare multiple series within each category."
+          },
+          {
+            "name": "Ranked Bar Chart",
+            "definition": "Bars are sorted by their measured values to expose order."
+          },
+          {
+            "name": "Diverging Bar Chart",
+            "definition": "Bars extend in opposite directions from a shared reference."
+          },
+          {
+            "name": "Population Pyramid",
+            "definition": "Mirrored horizontal bars compare two groups across ordered age bands."
+          },
+          {
+            "name": "Pareto Chart",
+            "definition": "Descending bars pair with a cumulative percentage line."
+          }
+        ],
+        "Trends & Timelines": [
+          {
+            "name": "Line Chart",
+            "definition": "Connected values trace a change across an ordered axis."
+          },
+          {
+            "name": "Area Chart",
+            "definition": "A filled region between a line and its baseline emphasizes magnitude."
+          },
+          {
+            "name": "Bump Chart",
+            "definition": "Lines track changes in rank across periods."
+          },
+          {
+            "name": "Slope Chart",
+            "definition": "Lines link paired values at two positions to expose change."
+          },
+          {
+            "name": "Sparkline",
+            "definition": "A tiny chart embeds a trend beside the value it explains."
+          },
+          {
+            "name": "Gantt Chart",
+            "definition": "Horizontal intervals place tasks against a project calendar."
+          }
+        ],
+        "Parts & Flows": [
+          {
+            "name": "Stacked Bar Chart",
+            "definition": "Segments within each bar show how categories contribute to a total."
+          },
+          {
+            "name": "100% Stacked Bar Chart",
+            "definition": "Every bar fills the same length and its segments show proportions."
+          },
+          {
+            "name": "Donut Chart",
+            "definition": "Segments of a ring show shares of a whole with space for a central label."
+          },
+          {
+            "name": "Treemap",
+            "definition": "Nested rectangles allocate area in proportion to values within groups."
+          },
+          {
+            "name": "Sankey Diagram",
+            "definition": "Band width represents the amount flowing between stages."
+          },
+          {
+            "name": "Waterfall Chart",
+            "definition": "Floating bars show how sequential gains and losses connect two totals."
+          },
+          {
+            "name": "Waffle Chart",
+            "definition": "Equal cells represent fractions of a fixed whole."
+          }
+        ],
+        "Distributions & Relationships": [
+          {
+            "name": "Scatter Plot",
+            "definition": "Points locate observations by two numeric variables."
+          },
+          {
+            "name": "Bubble Chart",
+            "definition": "Point area adds a third magnitude to a two-axis plot."
+          },
+          {
+            "name": "Histogram",
+            "definition": "Adjacent bars count observations falling into numeric intervals."
+          },
+          {
+            "name": "Box Plot",
+            "definition": "A box spans the middle half of observations and a line marks the median."
+          },
+          {
+            "name": "Ridgeline Plot",
+            "definition": "Offset distribution curves compare the shapes of several groups."
+          },
+          {
+            "name": "Dumbbell Plot",
+            "definition": "A line joining two points per category emphasizes the gap between paired values."
+          },
+          {
+            "name": "Dot Plot",
+            "definition": "Position along a shared scale lets dots compare categories."
+          }
+        ],
+        "Chart Details & Tables": [
+          {
+            "name": "Heatmap",
+            "definition": "Color intensity encodes the values of a grid."
+          },
+          {
+            "name": "Small Multiples",
+            "definition": "Repeated mini charts show related subsets using a common visual scale."
+          },
+          {
+            "name": "Lollipop Chart",
+            "definition": "Dots at the ends of thin stems encode values relative to a baseline."
+          },
+          {
+            "name": "Floating Bar Chart",
+            "definition": "Both endpoints of a bar encode values on the same axis."
+          },
+          {
+            "name": "Bullet Chart",
+            "definition": "A bar is compared with a target mark against performance ranges."
+          },
+          {
+            "name": "Pictogram Chart",
+            "definition": "Repeated icons represent values in a visual count."
+          }
+        ]
+      }
+    },
+    "sound-design": {
+      "name": "Sound Design",
+      "total_terms": 60,
+      "categories": {
+        "Space & Echo": [
+          {
+            "name": "Reverb",
+            "definition": "The wash of reflected sound that lingers after the original sound stops."
+          },
+          {
+            "name": "Delay",
+            "definition": "An audio effect that repeats a sound after a set interval."
+          },
+          {
+            "name": "Slapback Echo",
+            "definition": "One short distinct repeat follows a sound."
+          },
+          {
+            "name": "Stereo Panning",
+            "definition": "Positioning a sound between the left and right channels of a stereo mix."
+          }
+        ],
+        "Pitch & Harmony": [
+          {
+            "name": "Vibrato",
+            "definition": "A small, regular variation in pitch around a central note."
+          },
+          {
+            "name": "Detuning",
+            "definition": "Moving pitch slightly away from a reference pitch, often to thicken a layered sound."
+          },
+          {
+            "name": "Harmonization",
+            "definition": "Adding one or more pitched voices that follow a melody at chosen intervals."
+          },
+          {
+            "name": "Octave Shift",
+            "definition": "Moving a sound up or down twelve semitones, doubling or halving its fundamental frequency."
+          },
+          {
+            "name": "Pitch Bend",
+            "definition": "A continuous glide in pitch during a note."
+          },
+          {
+            "name": "Subharmonic",
+            "definition": "An added frequency is an integer fraction of the fundamental."
+          }
+        ],
+        "Filters & Distortion": [
+          {
+            "name": "Low-Pass Filter",
+            "definition": "A filter that reduces frequencies above a chosen cutoff, softening bright sounds."
+          },
+          {
+            "name": "High-Pass Filter",
+            "definition": "A filter that attenuates frequencies below a chosen cutoff and lets higher ones through."
+          },
+          {
+            "name": "Band-Pass Filter",
+            "definition": "A filter that lets a selected frequency band through while reducing frequencies above and below it."
+          },
+          {
+            "name": "Distortion",
+            "definition": "A change to the waveform that can introduce new harmonics and a rougher tone."
+          },
+          {
+            "name": "Bit Crushing",
+            "definition": "Reducing the number of amplitude levels available to represent a digital signal."
+          },
+          {
+            "name": "Ring Modulation",
+            "definition": "Multiplying two signals to produce tones at the sums and differences of their frequencies."
+          },
+          {
+            "name": "Filter Sweep",
+            "definition": "Moving a filter's cutoff or center frequency over time to change the tone."
+          },
+          {
+            "name": "Flanging",
+            "definition": "A short changing delay mixes with the source to create a sweeping comb filter."
+          },
+          {
+            "name": "Downsampling",
+            "definition": "Reducing sample rate can introduce rough aliased tones."
+          },
+          {
+            "name": "Hard Clipping",
+            "definition": "Peaks beyond a threshold are abruptly flattened."
+          }
+        ],
+        "Synthesis & Modulation": [
+          {
+            "name": "Tremolo",
+            "definition": "A repeating change in volume that gives a sustained sound a pulse."
+          },
+          {
+            "name": "Chorus",
+            "definition": "An effect that combines a sound with slightly delayed, continuously varying copies of itself."
+          },
+          {
+            "name": "Frequency Modulation",
+            "definition": "One oscillator changes another's instantaneous frequency."
+          },
+          {
+            "name": "Sine Wave Oscillator",
+            "definition": "A basic sound generator produces a single pure frequency."
+          },
+          {
+            "name": "Pulse Wave",
+            "definition": "A repeating waveform switches between two levels."
+          },
+          {
+            "name": "Sawtooth Wave",
+            "definition": "A sawtooth wave ramps in one direction and resets abruptly, giving it a bright buzz rich in harmonics."
+          },
+          {
+            "name": "White Noise",
+            "definition": "Random sound has equal average power per unit of frequency."
+          }
+        ],
+        "Volume & Playback": [
+          {
+            "name": "Attack",
+            "definition": "The initial part of a sound's envelope as it rises toward its peak level."
+          },
+          {
+            "name": "Decay",
+            "definition": "The drop in level after a sound reaches its initial peak."
+          },
+          {
+            "name": "Amplitude Envelope",
+            "definition": "The level of a sound follows a defined curve over time."
+          },
+          {
+            "name": "Reverse Playback",
+            "definition": "Playing recorded sound backward so its end becomes its beginning."
+          }
+        ]
+      }
+    },
+    "music-composition": {
+      "name": "Music Composition",
+      "total_terms": 60,
+      "categories": {
+        "Rhythm & Tempo": [
+          {
+            "name": "Ostinato",
+            "definition": "A short musical pattern that repeats persistently beneath or within a piece."
+          },
+          {
+            "name": "Syncopation",
+            "definition": "Accenting normally weak positions or carrying notes across expected strong beats."
+          },
+          {
+            "name": "Accelerando",
+            "definition": "A gradual increase in tempo."
+          },
+          {
+            "name": "Ritardando",
+            "definition": "The tempo gradually slows."
+          },
+          {
+            "name": "Swing",
+            "definition": "Even subdivisions become alternating longer and shorter notes."
+          },
+          {
+            "name": "Dotted Rhythm",
+            "definition": "A dot extends a note by half its original value."
+          },
+          {
+            "name": "Walking Bass",
+            "definition": "A moving bass line marks a steady pulse beneath the harmony."
+          }
+        ],
+        "Chords & Bass": [
+          {
+            "name": "Arpeggio",
+            "definition": "Playing the notes of a chord in succession."
+          },
+          {
+            "name": "Minor Triad",
+            "definition": "A chord built from a root, a minor third and a perfect fifth."
+          },
+          {
+            "name": "Major Triad",
+            "definition": "A root, a major third and a perfect fifth form this three-note chord."
+          },
+          {
+            "name": "Dominant Seventh",
+            "definition": "This chord adds a minor seventh above the root of a major triad, creating tension that invites resolution."
+          },
+          {
+            "name": "Suspended Chord",
+            "definition": "A suspended chord replaces the third with a second or fourth, leaving its major or minor quality open."
+          },
+          {
+            "name": "Pedal Point",
+            "definition": "A sustained or repeated pitch that continues while harmonies around it change."
+          },
+          {
+            "name": "Alberti Bass",
+            "definition": "A broken-chord accompaniment cycles through the lowest, highest, middle and highest notes."
+          }
+        ],
+        "Melody & Counterpoint": [
+          {
+            "name": "Canon",
+            "definition": "A musical line is imitated by another voice after a delay according to a fixed rule."
+          },
+          {
+            "name": "Countermelody",
+            "definition": "A secondary tune sounds alongside the main one."
+          },
+          {
+            "name": "Retrograde",
+            "definition": "A melody's notes appear in reverse order."
+          },
+          {
+            "name": "Inversion",
+            "definition": "A melodic inversion reverses the direction of each interval."
+          },
+          {
+            "name": "Melodic Sequence",
+            "definition": "A melodic sequence repeats a short figure starting on a different pitch."
+          },
+          {
+            "name": "Contrary Motion",
+            "definition": "Two musical lines move in opposite directions, one rising as the other falls."
+          }
+        ],
+        "Expression & Ornamentation": [
+          {
+            "name": "Crescendo",
+            "definition": "A gradual increase in loudness over a passage."
+          },
+          {
+            "name": "Diminuendo",
+            "definition": "Loudness gradually decreases."
+          },
+          {
+            "name": "Staccato",
+            "definition": "An articulation that makes notes short and detached."
+          },
+          {
+            "name": "Legato",
+            "definition": "Successive notes connect into one continuous line without audible gaps."
+          },
+          {
+            "name": "Tenuto",
+            "definition": "A tenuto mark asks for a note to be held to its full value, often with a little extra weight."
+          },
+          {
+            "name": "Sforzando",
+            "definition": "A sforzando gives one note or chord a sudden forceful attack."
+          },
+          {
+            "name": "Grace Note",
+            "definition": "A brief ornamental pitch leads into a main note."
+          },
+          {
+            "name": "Trill",
+            "definition": "Rapid alternation between a note and its upper neighbor."
+          },
+          {
+            "name": "Mordent",
+            "definition": "A mordent is a quick excursion to a neighboring pitch and back to the main note."
+          },
+          {
+            "name": "Glissando",
+            "definition": "A glissando sweeps through the pitches between two notes."
+          }
+        ],
+        "Form & Arrangement": [
+          {
+            "name": "Authentic Cadence",
+            "definition": "A harmonic close in which the dominant chord resolves to the tonic."
+          },
+          {
+            "name": "Deceptive Cadence",
+            "definition": "A dominant chord leads somewhere unexpected, often to the sixth scale degree instead of the tonic."
+          },
+          {
+            "name": "Augmentation",
+            "definition": "Rhythmic augmentation lengthens a motif's note values by a common factor."
+          }
+        ],
+        "Scoring Suspense": [
+          {
+            "name": "Pedal Point",
+            "definition": "A sustained or repeated pitch that continues while harmonies around it change, creating tension."
+          }
+        ]
+      }
+    },
+    "landscape-design": {
+      "name": "Landscape Design",
+      "total_terms": 50,
+      "categories": {
+        "Boundaries & Focal Points": [
+          {
+            "name": "Dry Stone Wall",
+            "definition": "Carefully fitted stones form a wall without mortar."
+          },
+          {
+            "name": "Gabion Wall",
+            "definition": "A retaining or boundary wall uses wire baskets packed with rock."
+          },
+          {
+            "name": "Ha-Ha",
+            "definition": "A steep-sided ditch creates a boundary below the sightline across a landscape."
+          },
+          {
+            "name": "Wattle Fence",
+            "definition": "Flexible branches weave around upright stakes to form a rustic barrier."
+          },
+          {
+            "name": "Trellis Screen",
+            "definition": "An open lattice supports climbing plants while screening a view."
+          },
+          {
+            "name": "Garden Arbor",
+            "definition": "A small overhead garden frame marks a passage and often supports vines."
+          },
+          {
+            "name": "Moon Gate",
+            "definition": "A circular opening in a garden wall frames the next view."
+          },
+          {
+            "name": "Garden Folly",
+            "definition": "An ornamental building acts as a scenic surprise in the landscape."
+          },
+          {
+            "name": "Sculpture Plinth",
+            "definition": "A raised base separates a sculpture from its surroundings."
+          }
+        ],
+        "Garden Layouts": [
+          {
+            "name": "Sunken Fire Pit",
+            "definition": "A recessed fire area gathers seating below the surrounding ground level."
+          },
+          {
+            "name": "Parterre",
+            "definition": "Formal beds make a symmetrical ground pattern divided by paths."
+          },
+          {
+            "name": "Knot Garden",
+            "definition": "Low contrasting hedges form the appearance of interwoven ribbons."
+          },
+          {
+            "name": "Sunken Garden",
+            "definition": "A garden floor sits below its surroundings within defined retaining edges."
+          },
+          {
+            "name": "Courtyard Garden",
+            "definition": "Planting occupies an outdoor room enclosed by buildings or walls."
+          },
+          {
+            "name": "Rock Garden",
+            "definition": "Exposed rocks and pockets of low planting evoke a rocky habitat."
+          },
+          {
+            "name": "Rain Garden",
+            "definition": "A shallow planted basin temporarily receives runoff from surrounding surfaces."
+          },
+          {
+            "name": "Woodland Garden",
+            "definition": "Garden planting follows the layered shade beneath a canopy of trees."
+          },
+          {
+            "name": "Walled Garden",
+            "definition": "Substantial walls enclose a garden and create a sheltered interior."
+          },
+          {
+            "name": "Kitchen Garden",
+            "definition": "Edible crops occupy accessible garden beds close to the home."
+          },
+          {
+            "name": "Dry Landscape Garden",
+            "definition": "Rocks and raked gravel suggest mountains, islands or flowing water."
+          }
+        ],
+        "Paths & Paving": [
+          {
+            "name": "Stepping Stone Path",
+            "definition": "Separated flat stones form a route across a softer surface."
+          },
+          {
+            "name": "Gravel Walk",
+            "definition": "Loose small stones form a textured walking surface."
+          },
+          {
+            "name": "Flagstone Path",
+            "definition": "Broad flat stone slabs form a walkway with visible joints."
+          },
+          {
+            "name": "Brick Herringbone Paving",
+            "definition": "Rectangular bricks meet at right angles in a repeating zigzag."
+          },
+          {
+            "name": "Boardwalk",
+            "definition": "A raised plank walkway carries foot traffic above soft or wet terrain."
+          },
+          {
+            "name": "Garden Steps",
+            "definition": "Outdoor steps divide a change in elevation into walkable levels."
+          },
+          {
+            "name": "Grass Joint Paving",
+            "definition": "Green strips of grass occupy the joints between paving units."
+          },
+          {
+            "name": "Pebble Mosaic",
+            "definition": "Small selected stones form a decorative image within the paving."
+          },
+          {
+            "name": "Decomposed Granite Path",
+            "definition": "Fine weathered granite compacts into a granular earth-toned path."
+          },
+          {
+            "name": "Mown Path",
+            "definition": "A strip of short-cut grass makes a way through taller growth."
+          }
+        ],
+        "Planting Schemes": [
+          {
+            "name": "Drift Planting",
+            "definition": "Repeated elongated groups of one plant flow across a border."
+          },
+          {
+            "name": "Mass Planting",
+            "definition": "A dense group of the same plant creates a single broad visual field."
+          },
+          {
+            "name": "Layered Planting",
+            "definition": "Plants of different heights occupy overlapping vertical levels."
+          },
+          {
+            "name": "Mixed Border",
+            "definition": "A border combines several kinds of plants in one continuous bed."
+          },
+          {
+            "name": "Naturalistic Planting",
+            "definition": "Irregular plant communities imitate the patterns of spontaneous growth."
+          },
+          {
+            "name": "Meadow Planting",
+            "definition": "A meadow combines grasses with flowering plants across an open area."
+          },
+          {
+            "name": "Specimen Tree",
+            "definition": "One tree stands alone as a focal point for its distinctive form."
+          },
+          {
+            "name": "Groundcover Carpet",
+            "definition": "Low spreading foliage covers soil as a nearly continuous surface."
+          },
+          {
+            "name": "Clipped Hedge",
+            "definition": "Dense shrubs are trimmed into a controlled geometric boundary."
+          },
+          {
+            "name": "Pleached Trees",
+            "definition": "Trained branches from a row of trees create an elevated screen above bare trunks."
+          }
+        ],
+        "Water & Drainage": [
+          {
+            "name": "Reflecting Pool",
+            "definition": "A still water surface mirrors a nearby building or landscape."
+          },
+          {
+            "name": "Garden Rill",
+            "definition": "A narrow constructed channel carries water through a garden."
+          },
+          {
+            "name": "Wildlife Pond",
+            "definition": "A pond with varied depths and planted edges supports small wildlife."
+          },
+          {
+            "name": "Pondless Waterfall",
+            "definition": "A waterfall disappears into a concealed reservoir beneath stones."
+          },
+          {
+            "name": "Bubbling Boulder",
+            "definition": "Water wells from a hole near the top of a boulder and runs over its face."
+          },
+          {
+            "name": "Dry Creek Bed",
+            "definition": "A shallow stone-lined course suggests a stream even when dry."
+          },
+          {
+            "name": "Bioswale",
+            "definition": "A planted channel slows and filters stormwater as it travels across a site."
+          },
+          {
+            "name": "Rain Chain",
+            "definition": "A hanging chain guides rainwater from a gutter to a planted basin."
+          }
+        ]
+      }
+    }
+  }
+}

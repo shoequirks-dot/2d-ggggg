@@ -1,0 +1,48 @@
+{
+  "field": "Geology",
+  "source": "https://promptingatlas.com/fields/geology",
+  "total_terms": 50,
+  "categories": {
+    "Rocks & Volcanoes": [
+      {"name": "Columnar Basalt", "definition": "Basalt divided into polygonal columns by fractures that form as lava cools and contracts."},
+      {"name": "Geode", "definition": "A rock cavity lined with minerals, often forming a hollow shell of inward-facing crystals."},
+      {"name": "Obsidian", "definition": "Volcanic glass formed when lava cools too rapidly for substantial crystal growth."},
+      {"name": "Talus", "definition": "Loose angular rock accumulates below a steep slope."},
+      {"name": "Caldera", "definition": "A large volcanic depression commonly formed by collapse."},
+      {"name": "Basalt Flow", "definition": "Cooling basaltic lava can form a dark continuous rock sheet."},
+      {"name": "Natural Arch", "definition": "An opening passes through a body of rock."},
+      {"name": "Hoodoo", "definition": "A tall irregular rock spire remains when softer material around it erodes away."}
+    ],
+    "Rivers & Sediments": [
+      {"name": "Sedimentary Strata", "definition": "Distinct layers of sediment or sedimentary rock representing successive deposits."},
+      {"name": "Rock Folds", "definition": "Bends in originally flatter rock layers formed by deformation."},
+      {"name": "Alluvial Fan", "definition": "A fan-shaped deposit of sediment where a stream spreads out onto flatter ground."},
+      {"name": "River Delta", "definition": "A sediment deposit formed where a river enters a lake or sea and slows down."},
+      {"name": "Meander", "definition": "A sweeping bend in a river channel."},
+      {"name": "Oxbow Lake", "definition": "A former river bend becomes an isolated curved lake."},
+      {"name": "Ripple Marks", "definition": "Small sediment ridges record moving water or wind."},
+      {"name": "Mud Cracks", "definition": "Shrinking wet sediment develops a polygonal fracture pattern as it dries."}
+    ],
+    "Erosion & Caves": [
+      {"name": "Karst", "definition": "Terrain shaped by the dissolution of soluble rock, often featuring caves, sinkholes or limestone towers."},
+      {"name": "Stalactite", "definition": "A mineral deposit that hangs down from a cave ceiling, often formed by dripping water."},
+      {"name": "Stalagmite", "definition": "Minerals deposited by dripping water build a mound or column upward from a cave floor."},
+      {"name": "Doline", "definition": "A closed depression forms in karst terrain through dissolution of soluble rock or collapse."},
+      {"name": "Solution Flute", "definition": "Water dissolving exposed rock carves a narrow channel along the direction of runoff."},
+      {"name": "Sea Cave", "definition": "Wave action enlarges a weakness in a coastal cliff into a cavity open to the sea."},
+      {"name": "Flowstone", "definition": "Mineral-rich water flowing over cave surfaces leaves layered sheets of deposit."}
+    ],
+    "Mountains & Glaciers": [
+      {"name": "U-Shaped Valley", "definition": "A broad trough with steep walls and a rounded or flat bottom shaped by glacier erosion."},
+      {"name": "Moraine", "definition": "A ridge or deposit of debris transported by glacial ice."},
+      {"name": "Cirque", "definition": "A glacier hollows a steep-sided bowl near the head of a mountain valley."},
+      {"name": "Arête", "definition": "A narrow sharp ridge separates adjacent glacial valleys or basins."},
+      {"name": "Hanging Valley", "definition": "A side valley meets a deeper main valley high above its floor."},
+      {"name": "Crevasse", "definition": "Stress fractures a glacier's surface into a deep open crack."},
+      {"name": "Drumlin", "definition": "An elongated hill shaped beneath glacial ice has a rounded end and a tapered end."}
+    ],
+    "Coasts & Deserts": [
+      {"name": "Sea Stack", "definition": "An isolated rock tower rises from the sea near a coast."}
+    ]
+  }
+}

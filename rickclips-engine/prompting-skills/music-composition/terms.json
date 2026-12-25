@@ -1,0 +1,53 @@
+{
+  "field": "Music Composition",
+  "source": "https://promptingatlas.com/fields/music-composition",
+  "total_terms": 60,
+  "categories": {
+    "Rhythm & Tempo": [
+      {"name": "Ostinato", "definition": "A short musical pattern that repeats persistently beneath or within a piece."},
+      {"name": "Syncopation", "definition": "Accenting normally weak positions or carrying notes across expected strong beats."},
+      {"name": "Accelerando", "definition": "A gradual increase in tempo."},
+      {"name": "Ritardando", "definition": "The tempo gradually slows."},
+      {"name": "Swing", "definition": "Even subdivisions become alternating longer and shorter notes."},
+      {"name": "Dotted Rhythm", "definition": "A dot extends a note by half its original value."},
+      {"name": "Walking Bass", "definition": "A moving bass line marks a steady pulse beneath the harmony."}
+    ],
+    "Chords & Bass": [
+      {"name": "Arpeggio", "definition": "Playing the notes of a chord in succession."},
+      {"name": "Minor Triad", "definition": "A chord built from a root, a minor third and a perfect fifth."},
+      {"name": "Major Triad", "definition": "A root, a major third and a perfect fifth form this three-note chord."},
+      {"name": "Dominant Seventh", "definition": "This chord adds a minor seventh above the root of a major triad, creating tension that invites resolution."},
+      {"name": "Suspended Chord", "definition": "A suspended chord replaces the third with a second or fourth, leaving its major or minor quality open."},
+      {"name": "Pedal Point", "definition": "A sustained or repeated pitch that continues while harmonies around it change."},
+      {"name": "Alberti Bass", "definition": "A broken-chord accompaniment cycles through the lowest, highest, middle and highest notes."}
+    ],
+    "Melody & Counterpoint": [
+      {"name": "Canon", "definition": "A musical line is imitated by another voice after a delay according to a fixed rule."},
+      {"name": "Countermelody", "definition": "A secondary tune sounds alongside the main one."},
+      {"name": "Retrograde", "definition": "A melody's notes appear in reverse order."},
+      {"name": "Inversion", "definition": "A melodic inversion reverses the direction of each interval."},
+      {"name": "Melodic Sequence", "definition": "A melodic sequence repeats a short figure starting on a different pitch."},
+      {"name": "Contrary Motion", "definition": "Two musical lines move in opposite directions, one rising as the other falls."}
+    ],
+    "Expression & Ornamentation": [
+      {"name": "Crescendo", "definition": "A gradual increase in loudness over a passage."},
+      {"name": "Diminuendo", "definition": "Loudness gradually decreases."},
+      {"name": "Staccato", "definition": "An articulation that makes notes short and detached."},
+      {"name": "Legato", "definition": "Successive notes connect into one continuous line without audible gaps."},
+      {"name": "Tenuto", "definition": "A tenuto mark asks for a note to be held to its full value, often with a little extra weight."},
+      {"name": "Sforzando", "definition": "A sforzando gives one note or chord a sudden forceful attack."},
+      {"name": "Grace Note", "definition": "A brief ornamental pitch leads into a main note."},
+      {"name": "Trill", "definition": "Rapid alternation between a note and its upper neighbor."},
+      {"name": "Mordent", "definition": "A mordent is a quick excursion to a neighboring pitch and back to the main note."},
+      {"name": "Glissando", "definition": "A glissando sweeps through the pitches between two notes."}
+    ],
+    "Form & Arrangement": [
+      {"name": "Authentic Cadence", "definition": "A harmonic close in which the dominant chord resolves to the tonic."},
+      {"name": "Deceptive Cadence", "definition": "A dominant chord leads somewhere unexpected, often to the sixth scale degree instead of the tonic."},
+      {"name": "Augmentation", "definition": "Rhythmic augmentation lengthens a motif's note values by a common factor."}
+    ],
+    "Scoring Suspense": [
+      {"name": "Pedal Point", "definition": "A sustained or repeated pitch that continues while harmonies around it change, creating tension."}
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "field": "Animation",
+  "source": "https://promptingatlas.com/fields/animation",
+  "total_terms": 60,
+  "categories": {
+    "Principles of Motion": [
+      {"name": "Squash and Stretch", "definition": "Changing a shape's proportions to show impact, speed or elasticity."},
+      {"name": "Anticipation", "definition": "A preparatory movement that helps viewers predict the main action."},
+      {"name": "Follow Through", "definition": "Parts of a moving object continue beyond the point where its main mass stops."},
+      {"name": "Overlapping Action", "definition": "Different parts of an action start or finish at slightly different times."},
+      {"name": "Arcs", "definition": "Curved motion paths that often make movement feel more natural."},
+      {"name": "Staging", "definition": "Arranging motion, contrast and placement to make the main action unmistakable."}
+    ],
+    "Timing & Easing": [
+      {"name": "Easing", "definition": "Varying the rate of change between two animation states."},
+      {"name": "Ease In", "definition": "Motion starts slowly and picks up speed."},
+      {"name": "Ease Out", "definition": "Motion starts quickly and decelerates toward its destination."},
+      {"name": "Ease In and Out", "definition": "A move gradually accelerates away from the start and decelerates toward the finish."},
+      {"name": "Overshoot", "definition": "A movement that passes its target and then returns to settle on it."},
+      {"name": "Staggered Timing", "definition": "Starting similar motions at different times to produce a sequence."},
+      {"name": "Linear Interpolation", "definition": "A value changes by equal amounts in equal time intervals between keys."}
+    ],
+    "Paths & Loops": [
+      {"name": "Path Animation", "definition": "An object follows a defined spatial curve."},
+      {"name": "Looping Cycle", "definition": "The final movement flows back into the starting pose."},
+      {"name": "Ping-Pong Loop", "definition": "A motion plays forward and then reverses to return to its start."},
+      {"name": "Orbit Motion", "definition": "A subject travels around a fixed center in a repeating circular or elliptical path."},
+      {"name": "Pendulum Motion", "definition": "A subject swings around a point above it, slowing near the extremes and speeding through the bottom."},
+      {"name": "Spiral Path", "definition": "A moving subject turns around a center while its distance from that center changes."},
+      {"name": "Figure-Eight Path", "definition": "A looping path crosses its center to form two connected lobes."}
+    ],
+    "Motion Effects": [
+      {"name": "Motion Trail", "definition": "Fading marks show where an object has just been."},
+      {"name": "Smear Frame", "definition": "A fleeting stretched drawing connects distant poses in a fast action."},
+      {"name": "Stretch Blur", "definition": "A moving form elongates and softens along its direction of travel."},
+      {"name": "Animated Motion Lines", "definition": "Streaks appearing behind a moving object emphasize direction and speed."},
+      {"name": "Multiple Exposure Smear", "definition": "Several positions of a moving subject appear in one frame to bridge a rapid action."},
+      {"name": "Camera Shake", "definition": "Brief irregular shifts of the entire view suggest a jolt to the camera."}
+    ],
+    "Acting & Facial Motion": [
+      {"name": "Hold", "definition": "A pose stays unchanged for a deliberate interval."},
+      {"name": "Moving Hold", "definition": "Small continued movements keep a sustained pose from looking frozen."},
+      {"name": "Eye Dart", "definition": "A quick change of gaze redirects attention while the head stays nearly still."},
+      {"name": "Delayed Blink", "definition": "A blink follows a reaction a few frames later, adding a separate acting beat."},
+      {"name": "Lip Sync", "definition": "Mouth shapes are timed to speech sounds or a planned vocal rhythm."},
+      {"name": "Jaw Drop", "definition": "A sudden downward opening of the jaw signals surprise or disbelief."},
+      {"name": "Double Take", "definition": "A character looks away after a first glance, then snaps back when the meaning registers."},
+      {"name": "Head Turn", "definition": "A head rotates toward a new direction through intermediate facial angles."},
+      {"name": "Breathing Cycle", "definition": "A repeating rise and fall of the chest and shoulders suggests inhaling and exhaling."},
+      {"name": "Shoulder Shrug", "definition": "Both shoulders lift toward the ears and settle, often expressing uncertainty."}
+    ],
+    "Character Locomotion": [
+      {"name": "Straight Ahead Action", "definition": "The animator builds a movement drawing by drawing from the preceding pose."},
+      {"name": "Pose to Pose", "definition": "The animator establishes key poses first and fills the gaps with intermediate drawings."},
+      {"name": "Animation on Twos", "definition": "Each drawing lasts two frames, often giving twelve distinct poses per second at 24 frames per second."},
+      {"name": "Stepped Interpolation", "definition": "Holding each keyed value until the next one arrives, producing discrete jumps."},
+      {"name": "Secondary Action", "definition": "A supporting action that reinforces the main movement without taking over."}
+    ]
+  }
+}

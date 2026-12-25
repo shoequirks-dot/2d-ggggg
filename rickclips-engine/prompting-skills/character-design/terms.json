@@ -1,0 +1,262 @@
+{
+  "field": "Character Design",
+  "source": "https://promptingatlas.com/fields/character-design",
+  "total_terms": 121,
+  "categories": {
+    "Silhouette & Build": [
+      {
+        "name": "Shape Language",
+        "definition": "Repeated geometric forms suggest personality before facial details appear.",
+        "example_prompt": "Give a friendly baker round shape language with circular glasses, puffed sleeves and a domed hat.",
+        "subcategory": "Silhouette & Build"
+      },
+      {
+        "name": "Silhouette Readability",
+        "definition": "The outer contour communicates who a character is and what they are doing.",
+        "example_prompt": "Make a birdwatcher's black silhouette readable with binoculars raised clear of the face and an angled hat brim.",
+        "subcategory": "Silhouette & Build"
+      },
+      {
+        "name": "Chibi",
+        "definition": "Extreme head-to-body proportions and simplified limbs create a compact expressive figure.",
+        "subcategory": "Silhouette & Build"
+      },
+      {
+        "name": "Exaggerated Proportions",
+        "definition": "Selected body parts are enlarged or reduced to emphasize a character trait.",
+        "subcategory": "Silhouette & Build"
+      },
+      {
+        "name": "Asymmetric Design",
+        "definition": "Unequal features on opposite sides make a character more distinctive.",
+        "subcategory": "Silhouette & Build"
+      },
+      {
+        "name": "Stocky Build",
+        "definition": "A deliberately compressed build emphasizes mass and stability.",
+        "subcategory": "Silhouette & Build"
+      },
+      {
+        "name": "Pear-Shaped Silhouette",
+        "definition": "A narrow upper body widens into a fuller lower half, creating a pear-like outline.",
+        "subcategory": "Silhouette & Build"
+      },
+      {
+        "name": "Lanky Proportions",
+        "definition": "Long slender limbs and a narrow build make a character appear stretched and tall.",
+        "subcategory": "Silhouette & Build"
+      },
+      {
+        "name": "Broad-Shouldered Silhouette",
+        "definition": "The shoulder line extends well beyond the waist, creating a wide upper outline.",
+        "subcategory": "Silhouette & Build"
+      },
+      {
+        "name": "Tapered Torso",
+        "definition": "The trunk narrows gradually from the chest toward the waist.",
+        "subcategory": "Silhouette & Build"
+      }
+    ],
+    "Personality & Role": [
+      {
+        "name": "Character Archetype",
+        "definition": "A familiar narrative role provides recognizable design cues.",
+        "example_prompt": "Turn an ordinary traveler into a wise mentor archetype with a silver beard, walking stick and patient gaze.",
+        "subcategory": "Personality & Role"
+      },
+      {
+        "name": "Anthropomorphism",
+        "definition": "Human traits, clothing or behavior are assigned to a nonhuman subject.",
+        "subcategory": "Personality & Role"
+      },
+      {
+        "name": "Character Foil",
+        "definition": "A contrasting companion makes another character's traits more apparent.",
+        "subcategory": "Personality & Role"
+      },
+      {
+        "name": "Antihero",
+        "definition": "A central character pursues a goal without the moral certainty or ideals of a conventional hero.",
+        "subcategory": "Personality & Role"
+      },
+      {
+        "name": "Trickster",
+        "definition": "A character uses wit, deception or mischief to upset expectations and challenge authority.",
+        "subcategory": "Personality & Role"
+      },
+      {
+        "name": "Reluctant Hero",
+        "definition": "A protagonist resists taking responsibility before stepping into a dangerous or difficult role.",
+        "subcategory": "Personality & Role"
+      },
+      {
+        "name": "Mentor Figure",
+        "definition": "An experienced character helps another develop skill, judgment or courage.",
+        "subcategory": "Personality & Role"
+      },
+      {
+        "name": "Comic Relief",
+        "definition": "A character or action briefly eases tension through humor.",
+        "subcategory": "Personality & Role"
+      }
+    ],
+    "Costume & Props": [
+      {
+        "name": "Costume Silhouette",
+        "definition": "The outline of clothing establishes identity and social role at a distance.",
+        "subcategory": "Costume & Props"
+      },
+      {
+        "name": "Signature Prop",
+        "definition": "A recurring object ties a character to an occupation, habit or history.",
+        "subcategory": "Costume & Props"
+      },
+      {
+        "name": "Oversized Accessory",
+        "definition": "One accessory exceeds its expected proportions and becomes a focal point of the silhouette.",
+        "subcategory": "Costume & Props"
+      },
+      {
+        "name": "Costume Layering",
+        "definition": "Overlapping garments build depth and reveal how an outfit is assembled.",
+        "subcategory": "Costume & Props"
+      },
+      {
+        "name": "Costume Weathering",
+        "definition": "Scuffs, repairs and fading suggest a history of use.",
+        "subcategory": "Costume & Props"
+      },
+      {
+        "name": "Utility Belt",
+        "definition": "A waist belt carries equipment in fitted pouches, loops or clips.",
+        "subcategory": "Costume & Props"
+      },
+      {
+        "name": "Modular Armor",
+        "definition": "Interchangeable protective pieces attach to a common base garment or frame.",
+        "subcategory": "Costume & Props"
+      },
+      {
+        "name": "Heirloom Prop",
+        "definition": "A personal object passed between generations connects a character's appearance to family history.",
+        "subcategory": "Costume & Props"
+      },
+      {
+        "name": "Faction Insignia",
+        "definition": "A shared emblem identifies members of a group across different uniforms or equipment.",
+        "subcategory": "Costume & Props"
+      }
+    ],
+    "Expression & Face": [
+      {
+        "name": "Expression Sheet",
+        "definition": "Several faces show how one character conveys different emotions.",
+        "subcategory": "Expression & Face"
+      },
+      {
+        "name": "Resting Expression",
+        "definition": "A character's habitual face when no deliberate emotion or reaction is being performed.",
+        "subcategory": "Expression & Face"
+      },
+      {
+        "name": "Asymmetric Smile",
+        "definition": "One corner of the mouth rises more than the other.",
+        "subcategory": "Expression & Face"
+      },
+      {
+        "name": "Furrowed Brow",
+        "definition": "Eyebrows draw inward and downward, creating vertical creases above the nose.",
+        "subcategory": "Expression & Face"
+      },
+      {
+        "name": "Pursed Lips",
+        "definition": "The lips press together and project slightly into a small rounded shape.",
+        "subcategory": "Expression & Face"
+      },
+      {
+        "name": "Side-Eye",
+        "definition": "The eyes glance sideways while the head stays mostly forward, often suggesting skepticism.",
+        "subcategory": "Expression & Face"
+      },
+      {
+        "name": "Nose Wrinkle",
+        "definition": "A lifted upper lip and compressed bridge produce short creases across the nose.",
+        "subcategory": "Expression & Face"
+      },
+      {
+        "name": "Squint",
+        "definition": "Partly closed eyelids narrow the visible opening of the eye.",
+        "subcategory": "Expression & Face"
+      },
+      {
+        "name": "Wide-Eyed Surprise",
+        "definition": "Raised upper lids and lifted eyebrows expose more of the eyes in a startled reaction.",
+        "subcategory": "Expression & Face"
+      }
+    ],
+    "Reference Sheets": [
+      {
+        "name": "Model Sheet",
+        "definition": "A reference page records repeatable character proportions, details and construction.",
+        "subcategory": "Reference Sheets"
+      },
+      {
+        "name": "Pose Sheet",
+        "definition": "Multiple full-body poses explore the physical personality of one design.",
+        "subcategory": "Reference Sheets"
+      },
+      {
+        "name": "Character Lineup",
+        "definition": "Several designs stand on a common baseline to compare height and proportions.",
+        "subcategory": "Reference Sheets"
+      },
+      {
+        "name": "Costume Sheet",
+        "definition": "A design sheet presents clothing options for the same character.",
+        "subcategory": "Reference Sheets"
+      },
+      {
+        "name": "Scale Chart",
+        "definition": "A shared baseline and scale show how tall characters are relative to one another.",
+        "subcategory": "Reference Sheets"
+      },
+      {
+        "name": "Hand Pose Sheet",
+        "definition": "A reference page shows a character's hands in several expressive or functional poses.",
+        "subcategory": "Reference Sheets"
+      },
+      {
+        "name": "Prop Callout Sheet",
+        "definition": "A design page isolates an object and enlarges details needed to draw or build it consistently.",
+        "subcategory": "Reference Sheets"
+      }
+    ],
+    "Construction": [
+      {
+        "name": "Shape Breakdown",
+        "definition": "Simple underlying volumes explain how to reconstruct a character.",
+        "subcategory": "Construction"
+      },
+      {
+        "name": "Appeal",
+        "definition": "Clear, engaging features make a design enjoyable to look at and easy to recognize.",
+        "subcategory": "Construction"
+      },
+      {
+        "name": "Character Color Coding",
+        "definition": "Distinct recurring hues help viewers identify individuals in a group.",
+        "subcategory": "Construction"
+      },
+      {
+        "name": "Color Variants",
+        "definition": "Repeated copies of a design show alternative palette choices while preserving its forms.",
+        "subcategory": "Construction"
+      },
+      {
+        "name": "Anthropomorphic Object",
+        "definition": "An everyday object gains a character identity through expressive features or posture.",
+        "subcategory": "Construction"
+      }
+    ]
+  }
+}

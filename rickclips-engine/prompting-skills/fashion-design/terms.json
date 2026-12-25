@@ -1,0 +1,30 @@
+{
+  "field": "Fashion Design",
+  "source": "https://promptingatlas.com/fields/fashion-design",
+  "total_terms": 95,
+  "categories": {
+    "Cut & Silhouette": [
+      {"name": "A-Line Silhouette", "definition": "An outline that fits closely at the top and widens gradually toward the hem."},
+      {"name": "Empire Waist", "definition": "A high waist seam sits just below the bust."},
+      {"name": "Peplum", "definition": "A short flared section attached at the waist of a top or jacket."},
+      {"name": "Bias Cut", "definition": "Fabric cut diagonally across the grain for fluid drape."}
+    ],
+    "Sleeves & Details": [
+      {"name": "Raglan Sleeve", "definition": "A sleeve extending up to the neckline with a diagonal seam from the underarm."},
+      {"name": "Bell Sleeve", "definition": "A sleeve flares toward the wrist."},
+      {"name": "Accordion Pleats", "definition": "A sequence of narrow alternating folds that opens like a fan."}
+    ],
+    "Fabric & Pattern": [
+      {"name": "Draping", "definition": "Shaping fabric directly on a body or dress form to explore how it hangs."},
+      {"name": "Smocking", "definition": "Decorative stitching that secures fine gathers in cloth, often allowing the panel to stretch."},
+      {"name": "Piping", "definition": "A narrow strip of fabric, often wrapped around cord, sewn into a seam as a raised trim."},
+      {"name": "Ombré", "definition": "A gradual transition from one color or tone to another across a garment."},
+      {"name": "Brocade", "definition": "A patterned woven fabric with designs that appear raised against the ground."},
+      {"name": "Appliqué", "definition": "Fabric shapes attached to the surface of another textile to form a design."}
+    ],
+    "Necklines & Collars": [
+      {"name": "Peter Pan Collar", "definition": "A flat collar with rounded front ends."},
+      {"name": "Cowl Neck", "definition": "Loose fabric falls in folds around the neckline."}
+    ]
+  }
+}

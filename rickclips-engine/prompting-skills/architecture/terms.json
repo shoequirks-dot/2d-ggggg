@@ -1,0 +1,37 @@
+{
+  "field": "Architecture",
+  "source": "https://promptingatlas.com/fields/architecture",
+  "total_terms": 90,
+  "categories": {
+    "Structure & Massing": [
+      {"name": "Brutalism", "definition": "A form of modern architecture known for bold masses, exposed structure and materials such as raw concrete."},
+      {"name": "Cantilever", "definition": "A projecting element supported at one end and free at the other."},
+      {"name": "Pilotis", "definition": "Columns that elevate a building above the ground and leave space open below."},
+      {"name": "Buttress", "definition": "A projecting support that braces a wall."},
+      {"name": "Flying Buttress", "definition": "An external arch carries lateral thrust from a wall or roof to a distant pier."},
+      {"name": "Corbel", "definition": "A block or bracket that projects from a wall to carry a load above."}
+    ],
+    "Roofs & Openings": [
+      {"name": "Clerestory", "definition": "A band of high windows that admits daylight above eye level."},
+      {"name": "Gable Roof", "definition": "Two sloping roof planes meet at a ridge and form triangular end walls."},
+      {"name": "Sawtooth Roof", "definition": "Repeating asymmetric roof sections form a serrated profile."},
+      {"name": "Barrel Vault", "definition": "A continuous curved ceiling shaped like an arch extended along a path."},
+      {"name": "Barrel Roof", "definition": "A continuous curved roof with a cylindrical profile."},
+      {"name": "Dormer", "definition": "A roof projection containing a vertical window."},
+      {"name": "Oculus", "definition": "A round opening in a wall or roof, often at the crown of a dome."}
+    ],
+    "Walkways & Courtyards": [
+      {"name": "Arcade", "definition": "A succession of arches supported by columns or piers."},
+      {"name": "Atrium", "definition": "A central open space inside a building, often extending through several floors."},
+      {"name": "Courtyard", "definition": "An outdoor space enclosed by surrounding walls or buildings."},
+      {"name": "Colonnade", "definition": "A row of columns supporting a horizontal structure."},
+      {"name": "Portico", "definition": "A roofed entrance supported by columns."},
+      {"name": "Pergola", "definition": "Posts support an open overhead framework."}
+    ],
+    "Facades & Cladding": [
+      {"name": "Brise-Soleil", "definition": "An exterior shading system that intercepts sunlight before it reaches the glazing."},
+      {"name": "Balustrade", "definition": "A railing supported by a row of short posts."},
+      {"name": "Bay Window", "definition": "A window projects outward to form an interior recess."}
+    ]
+  }
+}

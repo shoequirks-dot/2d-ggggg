@@ -1,0 +1,62 @@
+{
+  "rules": {
+    "no_vague_adjectives": {
+      "banned": ["nice", "cool", "detailed", "cinematic", "beautiful", "amazing", "awesome", "good", "great"],
+      "action": "Replace with precise Atlas terminology from prompting-atlas-skill.md"
+    },
+    "editorial_style_guide": {
+      "ink_outline": {
+        "description": "Uniform dark ink outline on all characters and key props",
+        "color": "#1a1a1a",
+        "width_px": 3
+      },
+      "shadow_tones": {
+        "description": "1-2 shadow tones maximum (cel-shaded look)",
+        "max_count": 2
+      },
+      "safe_zone": {
+        "description": "Keep key action within safe zone for 9:16 vertical",
+        "x_min_percent": 15,
+        "x_max_percent": 85,
+        "y_min_percent": 20,
+        "y_max_percent": 75
+      },
+      "caption_band": {
+        "description": "Narration captions in lower third",
+        "y_min_percent": 70,
+        "y_max_percent": 100
+      },
+      "color_palette": {
+        "description": "Max 5 dominant colors per scene",
+        "max_colors": 5
+      }
+    },
+    "counterexample": {
+      "description": "Explicitly avoid these visual errors",
+      "banned_visuals": [
+        "mirrored floor tiles",
+        "detached accessories",
+        "edge-cropped heads",
+        "static holds > 2 seconds",
+        "zero-velocity camera",
+        "muddy sepia washes",
+        "raw stick figures",
+        "stiff 3D diorama boxes"
+      ]
+    },
+    "glossary_constraint": {
+      "description": "Lock recurring entity names and terminology",
+      "locked_terms": {}
+    }
+  },
+  "atlas_fields_available": [
+    "character-design", "worldbuilding", "animation", "architecture",
+    "illustration", "color-theory", "fashion-design", "interior-design",
+    "urban-design", "geology", "materials-science", "visual-aesthetics",
+    "art-history", "graphic-design", "typography", "data-visualization",
+    "sound-design", "music-composition", "landscape-design"
+  ],
+  "atlas_fields_pending": [
+    "human-anatomy", "hair-makeup", "stage-set-design"
+  ]
+}

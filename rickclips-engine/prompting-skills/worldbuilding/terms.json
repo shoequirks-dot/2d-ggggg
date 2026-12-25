@@ -1,0 +1,259 @@
+{
+  "field": "Worldbuilding",
+  "source": "https://promptingatlas.com/fields/worldbuilding",
+  "total_terms": 175,
+  "categories": {
+    "Customs & Beliefs": [
+      {
+        "name": "Creation Myth",
+        "definition": "A traditional story explains how a world, a people or some part of nature first came to be.",
+        "example_prompt": "Invent a creation myth in which the first islands grew from a seamstress's work. Give sailors a custom that recalls it.",
+        "subcategory": "Customs & Beliefs"
+      },
+      {
+        "name": "Rite of Passage",
+        "definition": "A ceremony marks someone's move from one recognized social role to another.",
+        "subcategory": "Customs & Beliefs"
+      },
+      {
+        "name": "Ancestor Worship",
+        "definition": "Living people honor deceased relatives as a continuing presence in family or community life.",
+        "subcategory": "Customs & Beliefs"
+      },
+      {
+        "name": "Pilgrimage",
+        "definition": "A journey to a sacred place serves a spiritual purpose for the traveler.",
+        "subcategory": "Customs & Beliefs"
+      },
+      {
+        "name": "Sacred Calendar",
+        "definition": "A cycle of observances tells a community when to celebrate, abstain or perform rituals.",
+        "subcategory": "Customs & Beliefs"
+      },
+      {
+        "name": "Naming Tradition",
+        "definition": "A community's rules for giving or changing names reveal what it values about identity.",
+        "subcategory": "Customs & Beliefs"
+      },
+      {
+        "name": "Hospitality Code",
+        "definition": "A society's rules of welcome establish what hosts and visitors owe each other.",
+        "subcategory": "Customs & Beliefs"
+      },
+      {
+        "name": "Funerary Rite",
+        "definition": "A customary act honors the dead and helps survivors process loss.",
+        "subcategory": "Customs & Beliefs"
+      },
+      {
+        "name": "Harvest Festival",
+        "definition": "A communal celebration marks the gathering of a crop and the end of a season's labor.",
+        "subcategory": "Customs & Beliefs"
+      },
+      {
+        "name": "Dietary Taboo",
+        "definition": "A cultural prohibition sets certain foods or ways of eating outside acceptable practice.",
+        "subcategory": "Customs & Beliefs"
+      }
+    ],
+    "History & Lore": [
+      {
+        "name": "Founding Legend",
+        "definition": "A community tells a story about its beginnings that helps explain its present identity.",
+        "subcategory": "History & Lore"
+      },
+      {
+        "name": "Lost Civilization",
+        "definition": "A society has disappeared or become unreachable, leaving material traces of how it once lived.",
+        "example_prompt": "Imply a lost civilization through one functioning machine in an empty valley.",
+        "subcategory": "History & Lore"
+      },
+      {
+        "name": "Golden Age",
+        "definition": "A later generation remembers an earlier period as unusually prosperous, creative or peaceful.",
+        "subcategory": "History & Lore"
+      },
+      {
+        "name": "Cataclysm",
+        "definition": "A disaster changes the physical or social order so profoundly that history divides around it.",
+        "subcategory": "History & Lore"
+      },
+      {
+        "name": "Diaspora",
+        "definition": "A people dispersed beyond a homeland maintain ties across the places where they now live.",
+        "subcategory": "History & Lore"
+      },
+      {
+        "name": "Oral Tradition",
+        "definition": "A community passes knowledge between generations through speech, song or performance.",
+        "subcategory": "History & Lore"
+      },
+      {
+        "name": "Forbidden History",
+        "definition": "A power or custom prevents people from openly recording, studying or teaching part of the past.",
+        "subcategory": "History & Lore"
+      },
+      {
+        "name": "Unreliable Chronicle",
+        "definition": "A written record offers a version of events that bias, error or deliberate invention makes doubtful.",
+        "subcategory": "History & Lore"
+      },
+      {
+        "name": "Prophecy",
+        "definition": "A prediction presented as a revelation that shapes what people expect to happen.",
+        "subcategory": "History & Lore"
+      }
+    ],
+    "Magic Systems": [
+      {
+        "name": "Hard Magic System",
+        "definition": "The story makes the rules and limits of magic clear enough for readers to predict what a spell can do.",
+        "subcategory": "Magic Systems"
+      },
+      {
+        "name": "Soft Magic System",
+        "definition": "The story leaves much of magical ability or its mechanics unexplained, preserving mystery.",
+        "subcategory": "Magic Systems"
+      },
+      {
+        "name": "Magic Cost",
+        "definition": "A price paid for using magic makes casting a spell a consequential choice.",
+        "subcategory": "Magic Systems"
+      },
+      {
+        "name": "Spell Component",
+        "definition": "An ingredient, object or other preparatory element makes a particular spell possible.",
+        "subcategory": "Magic Systems"
+      },
+      {
+        "name": "Ritual Magic",
+        "definition": "A spell requires a prescribed sequence of acts, words or offerings.",
+        "subcategory": "Magic Systems"
+      },
+      {
+        "name": "Sympathetic Magic",
+        "definition": "A spell works through a likeness or contact between the caster and the target.",
+        "subcategory": "Magic Systems"
+      },
+      {
+        "name": "Innate Magic",
+        "definition": "Some people are born with magical ability rather than learning it.",
+        "subcategory": "Magic Systems"
+      },
+      {
+        "name": "Magic Taboo",
+        "definition": "A community forbids certain magical practices as dangerous or sacred.",
+        "subcategory": "Magic Systems"
+      },
+      {
+        "name": "Antimagic Zone",
+        "definition": "A bounded area suppresses or cancels magical effects.",
+        "subcategory": "Magic Systems"
+      },
+      {
+        "name": "Magical Contract",
+        "definition": "A binding agreement with a supernatural entity defines what magic can and cannot do.",
+        "subcategory": "Magic Systems"
+      }
+    ],
+    "Political Systems": [
+      {
+        "name": "City-State",
+        "definition": "A self-governing city and its surrounding territory form an independent political unit.",
+        "subcategory": "Political Systems"
+      },
+      {
+        "name": "Merchant Guild",
+        "definition": "An association of merchants holds political and economic power in a settlement.",
+        "subcategory": "Political Systems"
+      },
+      {
+        "name": "Theocracy",
+        "definition": "Religious authorities govern in the name of a deity or sacred law.",
+        "subcategory": "Political Systems"
+      },
+      {
+        "name": "Hereditary Monarchy",
+        "definition": "A royal family passes the throne down through bloodline.",
+        "subcategory": "Political Systems"
+      },
+      {
+        "name": "Elective Monarchy",
+        "definition": "A ruler is chosen by nobles, elders or a electoral college.",
+        "subcategory": "Political Systems"
+      },
+      {
+        "name": "Tribal Confederation",
+        "definition": "Separate tribes cooperate through a loose alliance with shared councils.",
+        "subcategory": "Political Systems"
+      },
+      {
+        "name": "Vassal State",
+        "definition": "A subordinate polity owes allegiance and tribute to a stronger power.",
+        "subcategory": "Political Systems"
+      },
+      {
+        "name": "Regency",
+        "definition": "Someone rules on behalf of a monarch who is absent, underage or incapacitated.",
+        "subcategory": "Political Systems"
+      },
+      {
+        "name": "Secret Society",
+        "definition": "A hidden organization influences events from behind the scenes.",
+        "subcategory": "Political Systems"
+      },
+      {
+        "name": "Succession Crisis",
+        "definition": "Competing claims to power create instability after a ruler's death.",
+        "subcategory": "Political Systems"
+      }
+    ],
+    "Economics": [
+      {
+        "name": "Resource Monopoly",
+        "definition": "One supplier controls the availability of a critical material.",
+        "subcategory": "Economics"
+      },
+      {
+        "name": "Trade Route",
+        "definition": "A recurring path links markets, ports or settlements for exchange.",
+        "subcategory": "Economics"
+      },
+      {
+        "name": "Barter Economy",
+        "definition": "Goods and services are exchanged directly without standardized currency.",
+        "subcategory": "Economics"
+      },
+      {
+        "name": "Commodity Money",
+        "definition": "A widely valued material such as salt, grain or metal serves as currency.",
+        "subcategory": "Economics"
+      },
+      {
+        "name": "Guild Charter",
+        "definition": "A formal grant gives a group exclusive rights to produce or sell something.",
+        "subcategory": "Economics"
+      },
+      {
+        "name": "Smuggling Network",
+        "definition": "A hidden system moves goods past legal restrictions or tariffs.",
+        "subcategory": "Economics"
+      },
+      {
+        "name": "Trade Embargo",
+        "definition": "An authority prohibits specified trade with another place or group.",
+        "subcategory": "Economics"
+      },
+      {
+        "name": "Tribute System",
+        "definition": "Subordinate communities owe regular payments or goods to a superior power.",
+        "subcategory": "Economics"
+      },
+      {
+        "name": "Contested Border",
+        "definition": "Two or more powers claim incompatible rights over the same territory.",
+        "subcategory": "Economics"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0}</style></head><body>
+<script type="module">
+import * as THREE from '/node_modules/three/build/three.module.js';
+const canvas = document.createElement('canvas');
+canvas.width = 540; canvas.height = 960;
+document.body.appendChild(canvas);
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: false });
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x87b5e0);
+const cam = new THREE.PerspectiveCamera(40, 540/960, .1, 100);
+cam.position.set(0, 1.4, 4); cam.lookAt(0, 1, 0);
+const mat = new THREE.MeshToonMaterial({ color: 0xffffff });
+const g = new THREE.SphereGeometry(0.6, 32, 24);
+const head = new THREE.Mesh(g, mat); head.position.y = 1.6; scene.add(head);
+const body = new THREE.Mesh(new THREE.CapsuleGeometry(0.06, 0.7, 4, 12), new THREE.MeshToonMaterial({ color: 0x222222 }));
+body.position.y = 0.7; scene.add(body);
+const floor = new THREE.Mesh(new THREE.CircleGeometry(20, 32), new THREE.MeshToonMaterial({ color: 0x4a7c3f }));
+floor.rotation.x = -Math.PI/2; scene.add(floor);
+scene.add(new THREE.AmbientLight(0xffffff, 1.2));
+const dl = new THREE.DirectionalLight(0xfff2d9, 2.2); dl.position.set(3, 6, 4); scene.add(dl);
+window.ready = true;
+window.snap = () => renderer.render(scene, cam) || canvas.toDataURL('image/jpeg', .9);
+</script></body></html>

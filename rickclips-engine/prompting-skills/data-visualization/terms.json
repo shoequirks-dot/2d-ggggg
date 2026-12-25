@@ -1,0 +1,49 @@
+{
+  "field": "Data Visualization",
+  "source": "https://promptingatlas.com/fields/data-visualization",
+  "total_terms": 54,
+  "categories": {
+    "Comparisons & Rankings": [
+      {"name": "Bar Chart", "definition": "Bar length from a common baseline compares amounts across categories."},
+      {"name": "Grouped Bar Chart", "definition": "Side-by-side bars compare multiple series within each category."},
+      {"name": "Ranked Bar Chart", "definition": "Bars are sorted by their measured values to expose order."},
+      {"name": "Diverging Bar Chart", "definition": "Bars extend in opposite directions from a shared reference."},
+      {"name": "Population Pyramid", "definition": "Mirrored horizontal bars compare two groups across ordered age bands."},
+      {"name": "Pareto Chart", "definition": "Descending bars pair with a cumulative percentage line."}
+    ],
+    "Trends & Timelines": [
+      {"name": "Line Chart", "definition": "Connected values trace a change across an ordered axis."},
+      {"name": "Area Chart", "definition": "A filled region between a line and its baseline emphasizes magnitude."},
+      {"name": "Bump Chart", "definition": "Lines track changes in rank across periods."},
+      {"name": "Slope Chart", "definition": "Lines link paired values at two positions to expose change."},
+      {"name": "Sparkline", "definition": "A tiny chart embeds a trend beside the value it explains."},
+      {"name": "Gantt Chart", "definition": "Horizontal intervals place tasks against a project calendar."}
+    ],
+    "Parts & Flows": [
+      {"name": "Stacked Bar Chart", "definition": "Segments within each bar show how categories contribute to a total."},
+      {"name": "100% Stacked Bar Chart", "definition": "Every bar fills the same length and its segments show proportions."},
+      {"name": "Donut Chart", "definition": "Segments of a ring show shares of a whole with space for a central label."},
+      {"name": "Treemap", "definition": "Nested rectangles allocate area in proportion to values within groups."},
+      {"name": "Sankey Diagram", "definition": "Band width represents the amount flowing between stages."},
+      {"name": "Waterfall Chart", "definition": "Floating bars show how sequential gains and losses connect two totals."},
+      {"name": "Waffle Chart", "definition": "Equal cells represent fractions of a fixed whole."}
+    ],
+    "Distributions & Relationships": [
+      {"name": "Scatter Plot", "definition": "Points locate observations by two numeric variables."},
+      {"name": "Bubble Chart", "definition": "Point area adds a third magnitude to a two-axis plot."},
+      {"name": "Histogram", "definition": "Adjacent bars count observations falling into numeric intervals."},
+      {"name": "Box Plot", "definition": "A box spans the middle half of observations and a line marks the median."},
+      {"name": "Ridgeline Plot", "definition": "Offset distribution curves compare the shapes of several groups."},
+      {"name": "Dumbbell Plot", "definition": "A line joining two points per category emphasizes the gap between paired values."},
+      {"name": "Dot Plot", "definition": "Position along a shared scale lets dots compare categories."}
+    ],
+    "Chart Details & Tables": [
+      {"name": "Heatmap", "definition": "Color intensity encodes the values of a grid."},
+      {"name": "Small Multiples", "definition": "Repeated mini charts show related subsets using a common visual scale."},
+      {"name": "Lollipop Chart", "definition": "Dots at the ends of thin stems encode values relative to a baseline."},
+      {"name": "Floating Bar Chart", "definition": "Both endpoints of a bar encode values on the same axis."},
+      {"name": "Bullet Chart", "definition": "A bar is compared with a target mark against performance ranges."},
+      {"name": "Pictogram Chart", "definition": "Repeated icons represent values in a visual count."}
+    ]
+  }
+}

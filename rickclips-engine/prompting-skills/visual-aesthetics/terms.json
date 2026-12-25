@@ -1,0 +1,41 @@
+{
+  "field": "Visual Aesthetics",
+  "source": "https://promptingatlas.com/fields/visual-aesthetics",
+  "total_terms": 95,
+  "categories": {
+    "Digital Nostalgia": [
+      {"name": "Y2K Aesthetic", "definition": "Turn-of-the-millennium futurism favors chrome, translucent plastics and playful technology."},
+      {"name": "Frutiger Aero", "definition": "Glossy digital surfaces meet idealized nature, blue skies and clean water."},
+      {"name": "Vaporwave", "definition": "Nostalgic digital imagery blends surreal consumer spaces with classical sculpture and synthetic colors."},
+      {"name": "Synthwave", "definition": "Retro electronic music imagery favors luminous grids, vivid sunsets and sleek vehicles."},
+      {"name": "Retrofuturism", "definition": "An earlier era's imagined future guides shapes, materials and technology."}
+    ],
+    "Imagined Futures": [
+      {"name": "Solarpunk", "definition": "Optimistic ecological futures combine thriving communities, natural systems and clean technology."},
+      {"name": "Cyberpunk", "definition": "Dense urban technology contrasts with gritty lived-in surroundings."},
+      {"name": "Steampunk", "definition": "Victorian design meets imagined steam machinery, often in brass, leather and iron."},
+      {"name": "DieselPunk", "definition": "Interwar industrial motifs and heavy machinery shape an alternate mechanical future."}
+    ],
+    "Lifestyle Aesthetics": [
+      {"name": "Dark Academia", "definition": "Old libraries, scholarly objects and deep earth colors evoke a romantic academic setting."},
+      {"name": "Light Academia", "definition": "Airy scholarly interiors pair classical references with pale warm neutrals."},
+      {"name": "Cottagecore", "definition": "An idealized rural domestic style centers on handmade objects and gentle natural textures."},
+      {"name": "Coastal Grandma", "definition": "Relaxed seaside interiors feature natural linen, soft neutrals and weathered wood."},
+      {"name": "Goblincore", "definition": "An earthy collecting aesthetic celebrates overlooked woodland textures and small curiosities."}
+    ],
+    "Dreamlike Spaces": [
+      {"name": "Dreamcore", "definition": "Familiar spaces acquire an uncanny dream logic through impossible scale or placement."},
+      {"name": "Liminal Space", "definition": "An unoccupied transitional setting feels suspended between uses."},
+      {"name": "Weirdcore", "definition": "Rough digital collage and mismatched imagery create a deliberately disorienting internet aesthetic."}
+    ],
+    "Bold Design Styles": [
+      {"name": "Neo-Brutalism", "definition": "Bold borders, flat saturated fills and offset shadows give digital layouts a deliberately raw look."},
+      {"name": "Memphis Style", "definition": "Playful geometric collisions pair bright colors with squiggles and patterned surfaces."},
+      {"name": "Maximalism", "definition": "Dense combinations of color, pattern and objects create abundant visual interest."},
+      {"name": "Constructivist Graphics", "definition": "Bold diagonals, blocks of color and cutout photographs turn a poster into a visual call to action."},
+      {"name": "Acid Graphics", "definition": "Acid graphics pair distorted lettering with clashing fluorescent colors and warped digital textures."},
+      {"name": "Supergraphics", "definition": "Supergraphics are oversized shapes, letters or symbols that use walls, floors and other architectural surfaces as one canvas."},
+      {"name": "Swiss Punk", "definition": "Swiss Punk takes the precise grid and plain lettering of Swiss typography and experiments with angle, spacing and overlap."}
+    ]
+  }
+}

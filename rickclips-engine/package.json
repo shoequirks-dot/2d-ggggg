@@ -1,0 +1,20 @@
+{
+  "name": "rickclips-engine",
+  "version": "1.0.0",
+  "description": "Rick's Clips-inspired 3D stickman Shorts production engine (Three.js + FFmpeg)",
+  "main": "index.js",
+  "scripts": {
+    "create-short": "node scripts/create_short.mjs",
+    "render": "node scripts/render.mjs",
+    "align": "python3 scripts/align.py",
+    "plan": "node scripts/plan.mjs",
+    "qc": "python3 scripts/qc.py"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.66.0",
+    "three": "^0.180.0"
+  }
+}

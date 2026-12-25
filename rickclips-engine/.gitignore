@@ -1,0 +1,5 @@
+node_modules/
+output/frames/
+assets/voices/*.onnx
+output/render.log
+__pycache__/

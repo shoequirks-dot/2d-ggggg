@@ -1,0 +1,51 @@
+{
+  "field": "Typography",
+  "source": "https://promptingatlas.com/fields/typography",
+  "total_terms": 74,
+  "categories": {
+    "Typeface Styles": [
+      {"name": "Serif", "definition": "A small finishing stroke attached to the end of a main letter stroke."},
+      {"name": "Sans Serif", "definition": "Letters have clean terminals without projecting serifs."},
+      {"name": "Monospaced Type", "definition": "A typeface in which each character occupies the same horizontal advance."},
+      {"name": "Condensed Type", "definition": "A narrow letter design fits more characters into a line."},
+      {"name": "Expanded Type", "definition": "Wide letterforms give a short word a horizontal presence."},
+      {"name": "Italic Type", "definition": "A slanted companion style that often has distinct, more handwritten letterforms."},
+      {"name": "Oblique Type", "definition": "Slanted roman forms lean without a full cursive redesign."}
+    ],
+    "Letter Anatomy & Spacing": [
+      {"name": "Kerning", "definition": "Adjusting the spacing between a particular pair of characters."},
+      {"name": "Tracking", "definition": "A uniform adjustment to the space between letters across a run of text."},
+      {"name": "Leading", "definition": "The distance from one line of type's baseline to the next."},
+      {"name": "Ligature", "definition": "A single glyph combining two or more characters, often to resolve awkward collisions."},
+      {"name": "X-Height", "definition": "The height of a lowercase x relative to the baseline, a useful measure of the apparent size of lowercase letters."},
+      {"name": "Font Weight", "definition": "The relative thickness of strokes in a typeface."},
+      {"name": "Baseline", "definition": "An invisible reference line supports most letters."},
+      {"name": "Ascender", "definition": "A lowercase stroke rises above the main body of short letters."},
+      {"name": "Descender", "definition": "A letter stroke extends below the baseline."}
+    ],
+    "Display Lettering": [
+      {"name": "Drop Cap", "definition": "An enlarged opening letter that extends down through several lines of a paragraph."},
+      {"name": "Outline Type", "definition": "Only the strokes around the letter shapes remain visible."},
+      {"name": "Shadow Type", "definition": "Offset copies of letters create an impression of depth."},
+      {"name": "Extruded Type", "definition": "Visible side faces make letters look like solid objects."},
+      {"name": "Long Shadow Type", "definition": "Long parallel shadows extend from letter edges in a common direction."},
+      {"name": "Inline Type", "definition": "A fine line runs inside a heavier letter stroke."},
+      {"name": "Reverse Type", "definition": "Light text is set out of a dark surrounding field."}
+    ],
+    "Paragraphs & Alignment": [
+      {"name": "Small Caps", "definition": "Lowercase letters take the shape of shorter capitals."},
+      {"name": "Superscript", "definition": "A small character sits above the normal line of type."},
+      {"name": "Subscript", "definition": "A smaller character sits below the normal line of type."},
+      {"name": "Strikethrough", "definition": "A horizontal line crosses the middle of text."},
+      {"name": "Stacked Type", "definition": "Words or parts of a phrase occupy separate lines."},
+      {"name": "Curved Baseline", "definition": "Letter positions follow a curve."}
+    ],
+    "Case & Emphasis": [
+      {"name": "Split Color Type", "definition": "Two colors divide the same letterforms along a clean boundary."},
+      {"name": "Gradient Type", "definition": "A smooth color transition runs through the letter interiors."},
+      {"name": "Striped Type", "definition": "Repeated bands cut across a letter's filled area."},
+      {"name": "Layered Type", "definition": "Multiple type layers overlap as a deliberate composition."},
+      {"name": "Overlapping Letters", "definition": "Parts of adjacent glyphs occupy the same space."}
+    ]
+  }
+}

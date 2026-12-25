@@ -1,0 +1,50 @@
+{
+  "field": "Graphic Design",
+  "source": "https://promptingatlas.com/fields/graphic-design",
+  "total_terms": 73,
+  "categories": {
+    "Grids & Layouts": [
+      {"name": "Swiss Style", "definition": "A design tradition using grids, clear sans serif typography and often asymmetric layouts."},
+      {"name": "Modular Grid", "definition": "A layout framework divided into repeatable units by both columns and rows."},
+      {"name": "Column Grid", "definition": "Vertical divisions guide the widths and alignment of content."},
+      {"name": "Manuscript Grid", "definition": "One dominant text area sits inside a consistent margin."},
+      {"name": "Gutter", "definition": "The channel between columns separates neighboring content."},
+      {"name": "Page Margin", "definition": "Clear space between content and page edge frames a layout."},
+      {"name": "Golden Section", "definition": "A split near 1 to 1.618 creates unequal but related areas."},
+      {"name": "Equal Split Layout", "definition": "Two equally weighted regions divide a design in half."},
+      {"name": "Asymmetric Grid", "definition": "Unequal column widths give different roles to adjacent regions."},
+      {"name": "Broken Grid", "definition": "A deliberate crossing of regular alignments interrupts the underlying structure."},
+      {"name": "Diagonal Grid", "definition": "Sloping parallel guides organize the elements."},
+      {"name": "Diagonal Split", "definition": "A slanted boundary divides two contrasting areas."},
+      {"name": "Pinwheel Layout", "definition": "Rectangular panels turn around a central space."}
+    ],
+    "Composition & Balance": [
+      {"name": "Visual Hierarchy", "definition": "The order in which a design draws attention to information."},
+      {"name": "Asymmetrical Balance", "definition": "Balancing unlike visual elements without placing mirrored copies on either side."},
+      {"name": "Radial Balance", "definition": "Elements distribute visual weight around a common center."},
+      {"name": "Alignment", "definition": "Elements share a visual edge or axis."},
+      {"name": "Scale Contrast", "definition": "A size difference makes one element command attention."},
+      {"name": "Proximity", "definition": "Spacing makes nearby elements read as a group."},
+      {"name": "Repetition", "definition": "Reusing a visual element to establish rhythm and unity."}
+    ],
+    "Patterns & Motifs": [
+      {"name": "Checkerboard Pattern", "definition": "Two fills alternate across a surface in a regular grid."}
+    ],
+    "Visual Perception": [
+      {"name": "Figure–Ground Reversal", "definition": "A composition in which the surrounding space can also be perceived as a distinct subject."},
+      {"name": "Gestalt Closure", "definition": "A viewer mentally completes a form from partial cues."}
+    ],
+    "Color & Graphic Effects": [
+      {"name": "Duotone", "definition": "An image treatment that builds a tonal range from two inks or base colors."},
+      {"name": "Complementary Colors", "definition": "Hues opposite each other on a color wheel create strong contrast."},
+      {"name": "Gradient", "definition": "Color changes continuously across an area."},
+      {"name": "Drop Shadow", "definition": "An offset shadow makes an element appear above its background."}
+    ],
+    "Print Production": [
+      {"name": "Knockout Type", "definition": "Letterforms formed by removing an area from a foreground shape to reveal the layer underneath."},
+      {"name": "Full Bleed", "definition": "An image or color area that reaches the trimmed edges of a printed design."},
+      {"name": "Overprint", "definition": "Printing one ink over another so that their shared area can produce a third color."},
+      {"name": "Clipping Mask", "definition": "A boundary limits which portions of another graphic appear."}
+    ]
+  }
+}
