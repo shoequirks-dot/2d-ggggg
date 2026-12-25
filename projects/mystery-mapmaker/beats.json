@@ -1,0 +1,311 @@
+{
+  "title": "The Mapmaker of Impossible Places",
+  "duration_seconds": 18.9,
+  "fps": 30,
+  "resolution": "1080x1920",
+  "aspect_ratio": "9:16",
+  "style": {
+    "visual_aesthetic": "Dark Academia meets Liminal Space",
+    "illustration_style": "Line Art with Hatching shadows",
+    "color_harmony": "Analogous Colors (deep blues and purples) with Warm Palette accents",
+    "art_movement": "Surrealism with Tenebrism lighting",
+    "architecture": "Gothic Art influenced study",
+    "ink_outline": "#1a1a1a 3px uniform",
+    "shadow_tones": 2
+  },
+  "characters": [
+    {
+      "id": "mapmaker",
+      "name": "Elias Vane",
+      "archetype": "Mentor Figure",
+      "shape_language": "Lanky Proportions",
+      "silhouette": "Tall, narrow build with oversized coat and a satchel of rolled maps",
+      "signature_prop": "Brass compass that points to impossible directions",
+      "resting_expression": "Side-Eye (skeptical but curious)",
+      "costume": "A-Line Silhouette long coat, Raglan Sleeve shirt, Bell Sleeve cuffs"
+    }
+  ],
+  "beats": [
+    {
+      "id": "beat_001",
+      "start_frame": 0,
+      "end_frame": 90,
+      "spoken_line": "In the quiet corners of forgotten atlases...",
+      "carried_subject": "An old map on a wooden desk",
+      "character_beat": "Elias enters frame, places map down",
+      "environment_zone": "Dark Academia study with Clerestory windows",
+      "camera_delta": "Slow push-in from wide to medium shot",
+      "atlas_terms": {
+        "environment": [
+          "Dark Academia",
+          "Clerestory",
+          "Wainscoting",
+          "Ambient Lighting"
+        ],
+        "character": [
+          "Lanky Proportions",
+          "Mentor Figure",
+          "Side-Eye"
+        ],
+        "animation": [
+          "Anticipation",
+          "Ease In and Out"
+        ],
+        "color": "Cool Palette with Warm Palette accents",
+        "illustration": "Line Art with Hatching"
+      },
+      "sfx": "Paper rustle, quiet room tone",
+      "start_seconds": 0.0,
+      "end_seconds": 3.0,
+      "first_word_start": 0.3,
+      "last_word_end": 2.85
+    },
+    {
+      "id": "beat_002",
+      "start_frame": 90,
+      "end_frame": 154,
+      "spoken_line": "...he mapped places that were never there.",
+      "carried_subject": "The map lines glowing with impossible geography",
+      "character_beat": "Elias traces a line with his finger, eyes wide",
+      "environment_zone": "Same study, closer on the map",
+      "camera_delta": "Lateral track following his hand",
+      "atlas_terms": {
+        "environment": [
+          "Gallery Wall",
+          "Picture Rail",
+          "Exposed Beams"
+        ],
+        "character": [
+          "Wide-Eyed Surprise",
+          "Signature Prop - brass compass"
+        ],
+        "animation": [
+          "Eye Dart",
+          "Delayed Blink",
+          "Head Turn"
+        ],
+        "color": "Monochromatic Palette (deep blues)",
+        "illustration": "Cross-Hatching for shadows"
+      },
+      "sfx": "Soft chime as lines glow",
+      "start_seconds": 3.0,
+      "end_seconds": 5.133333333333334,
+      "first_word_start": 3.05,
+      "last_word_end": 5.075
+    },
+    {
+      "id": "beat_003",
+      "start_frame": 154,
+      "end_frame": 215,
+      "spoken_line": "A city built on a creation myth...",
+      "carried_subject": "Map transforms into impossible cityscape",
+      "character_beat": "Elias leans in, furrowed brow",
+      "environment_zone": "Map surface becomes 3D city with Perimeter Blocks",
+      "camera_delta": "Push-in through the map surface",
+      "atlas_terms": {
+        "environment": [
+          "Perimeter Block",
+          "Civic Plaza",
+          "Gable Roof",
+          "Arcade"
+        ],
+        "character": [
+          "Furrowed Brow",
+          "Breathing Cycle"
+        ],
+        "animation": [
+          "Arcs",
+          "Staging"
+        ],
+        "color": "Analogous Colors (blues and purples)",
+        "illustration": "Continuous Line for city outlines"
+      },
+      "sfx": "Low rumble, wind",
+      "start_seconds": 5.133333333333334,
+      "end_seconds": 7.166666666666667,
+      "first_word_start": 5.1875,
+      "last_word_end": 7.1
+    },
+    {
+      "id": "beat_004",
+      "start_frame": 215,
+      "end_frame": 280,
+      "spoken_line": "Streets that loop back on themselves...",
+      "carried_subject": "Infinite street looping in a cul-de-sac",
+      "character_beat": "Elias takes a step forward, then stops",
+      "environment_zone": "Gridiron Plan streets creating impossible loops",
+      "camera_delta": "Orbit motion around the impossible intersection",
+      "atlas_terms": {
+        "environment": [
+          "Gridiron Plan",
+          "Cul-de-Sac",
+          "Street Wall",
+          "Active Frontage"
+        ],
+        "character": [
+          "Anticipation",
+          "Hold"
+        ],
+        "animation": [
+          "Orbit Motion",
+          "Moving Hold"
+        ],
+        "color": "Triadic Harmony",
+        "illustration": "Stippling for texture"
+      },
+      "sfx": "Footsteps echoing",
+      "start_seconds": 7.166666666666667,
+      "end_seconds": 9.333333333333334,
+      "first_word_start": 7.2375,
+      "last_word_end": 9.275
+    },
+    {
+      "id": "beat_005",
+      "start_frame": 280,
+      "end_frame": 350,
+      "spoken_line": "And a horizon that shouldn't exist.",
+      "carried_subject": "U-Shaped Valley with impossible glacial features",
+      "character_beat": "Elias points at the horizon, jaw drop",
+      "environment_zone": "Landscape with Cirque, Ar\u00eate, and Hanging Valley",
+      "camera_delta": "Crane up to reveal vast landscape",
+      "atlas_terms": {
+        "environment": [
+          "U-Shaped Valley",
+          "Cirque",
+          "Ar\u00eate",
+          "Hanging Valley",
+          "Sea Stack"
+        ],
+        "character": [
+          "Jaw Drop",
+          "Wide-Eyed Surprise"
+        ],
+        "animation": [
+          "Overshoot",
+          "Squash and Stretch"
+        ],
+        "color": "Warm Palette (sunset over mountains)",
+        "illustration": "Dry Brush for landscape texture"
+      },
+      "sfx": "Wind howling, distant thunder",
+      "start_seconds": 9.333333333333334,
+      "end_seconds": 11.666666666666666,
+      "first_word_start": 9.4,
+      "last_word_end": 11.6
+    },
+    {
+      "id": "beat_006",
+      "start_frame": 350,
+      "end_frame": 426,
+      "spoken_line": "The mapmaker knew: some places...",
+      "carried_subject": "Elias looking at camera directly",
+      "character_beat": "Elias turns to camera, asymmetric smile",
+      "environment_zone": "Back to the study, warmer lighting",
+      "camera_delta": "Slow push-in to close-up",
+      "atlas_terms": {
+        "environment": [
+          "Cove Lighting",
+          "Accent Wall",
+          "Terrazzo"
+        ],
+        "character": [
+          "Asymmetric Smile",
+          "Direct Address",
+          "Resting Expression"
+        ],
+        "animation": [
+          "Head Turn",
+          "Breathing Cycle"
+        ],
+        "color": "Warm Palette",
+        "illustration": "Gouache for rich color"
+      },
+      "sfx": "Music swell",
+      "start_seconds": 11.666666666666666,
+      "end_seconds": 14.2,
+      "first_word_start": 11.7375,
+      "last_word_end": 14.075
+    },
+    {
+      "id": "beat_007",
+      "start_frame": 426,
+      "end_frame": 486,
+      "spoken_line": "...are real, if you know where to look.",
+      "carried_subject": "The compass glowing, pointing impossible directions",
+      "character_beat": "Elias raises the brass compass",
+      "environment_zone": "Study with magical glow from compass",
+      "camera_delta": "Pull back to reveal full scene",
+      "atlas_terms": {
+        "environment": [
+          "Cove Lighting",
+          "Wall Niche",
+          "Built-In Shelving"
+        ],
+        "character": [
+          "Signature Prop",
+          "Mentor Figure",
+          "Oversized Accessory"
+        ],
+        "animation": [
+          "Follow Through",
+          "Secondary Action"
+        ],
+        "color": "Complementary (warm against cool)",
+        "illustration": "Impasto for textured highlights"
+      },
+      "sfx": "Magical hum, paper flutter",
+      "start_seconds": 14.2,
+      "end_seconds": 16.2,
+      "first_word_start": 14.25,
+      "last_word_end": 16.175
+    },
+    {
+      "id": "beat_008",
+      "start_frame": 486,
+      "end_frame": 567,
+      "spoken_line": "The Mapmaker of Impossible Places.",
+      "carried_subject": "Title card over the map",
+      "character_beat": "Elias steps back, satisfied nod",
+      "environment_zone": "Full study visible, map glowing on desk",
+      "camera_delta": "Final pull-back, settle",
+      "atlas_terms": {
+        "environment": [
+          "Atrium",
+          "Coffered Ceiling",
+          "Fluted Paneling"
+        ],
+        "character": [
+          "Character Archetype - Mentor",
+          "Staging"
+        ],
+        "animation": [
+          "Ease Out",
+          "Hold"
+        ],
+        "color": "Monochromatic with warm accent",
+        "illustration": "Line Art with Gouache fills"
+      },
+      "sfx": "Music resolve, paper close",
+      "start_seconds": 16.2,
+      "end_seconds": 18.9,
+      "first_word_start": 16.275,
+      "last_word_end": 18.65
+    }
+  ],
+  "glossary": {
+    "mapmaker": "Elias Vane - lanky mentor figure with brass compass",
+    "map": "Glowing impossiblgeography on aged paper",
+    "compass": "Brass instrument pointing to impossible directions",
+    "study": "Dark Academia room with clerestory windows"
+  },
+  "total_frames": 567,
+  "voice": {
+    "engine": "Kokoro-82M",
+    "repo": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "language": "a",
+    "speed": 1.0,
+    "continuous_take": true,
+    "sample_rate": 24000
+  }
+}
