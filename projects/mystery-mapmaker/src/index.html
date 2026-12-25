@@ -68,7 +68,9 @@
             <button id="playBtn">▶ Play</button>
             <button id="pauseBtn">⏸ Pause</button>
             <button id="resetBtn">↺ Reset</button>
+            <button id="audioBtn">🔊 Audio: Off</button>
         </div>
+        <audio id="audioPlayer" src="../output/audio/final_mix.wav" preload="auto"></audio>
     </div>
 
     <script>
@@ -83,6 +85,8 @@
         let isPlaying = false;
         let animationId = null;
         let lastTime = 0;
+        let audioEnabled = false;
+        const audioPlayer = document.getElementById('audioPlayer');
         
         // Atlas Terms translated to code parameters
         const ATLAS = {
@@ -497,6 +501,13 @@
             if (delta >= 1000 / FPS) {
                 currentFrame = (currentFrame + 1) % TOTAL_FRAMES;
                 renderFrame(currentFrame);
+                // Sync audio with animation
+                if (audioEnabled && !audioPlayer.paused) {
+                    const audioTime = currentFrame / FPS;
+                    if (Math.abs(audioPlayer.currentTime - audioTime) > 0.1) {
+                        audioPlayer.currentTime = audioTime;
+                    }
+                }
                 lastTime = timestamp;
             }
             
@@ -508,20 +519,38 @@
             if (!isPlaying) {
                 isPlaying = true;
                 lastTime = 0;
+                if (audioEnabled) {
+                    audioPlayer.currentTime = (currentFrame / FPS);
+                    audioPlayer.play();
+                }
                 animationId = requestAnimationFrame(animate);
             }
         });
         
         document.getElementById('pauseBtn').addEventListener('click', () => {
             isPlaying = false;
+            audioPlayer.pause();
             if (animationId) cancelAnimationFrame(animationId);
         });
         
         document.getElementById('resetBtn').addEventListener('click', () => {
             isPlaying = false;
+            audioPlayer.pause();
+            audioPlayer.currentTime = 0;
             if (animationId) cancelAnimationFrame(animationId);
             currentFrame = 0;
             renderFrame(0);
+        });
+        
+        document.getElementById('audioBtn').addEventListener('click', () => {
+            audioEnabled = !audioEnabled;
+            document.getElementById('audioBtn').textContent = audioEnabled ? '🔊 Audio: On' : '🔇 Audio: Off';
+            if (!audioEnabled) {
+                audioPlayer.pause();
+            } else if (isPlaying) {
+                audioPlayer.currentTime = (currentFrame / FPS);
+                audioPlayer.play();
+            }
         });
         
         // Initial render

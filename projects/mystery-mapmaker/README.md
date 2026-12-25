@@ -23,8 +23,10 @@ Every visual element maps to PromptingAtlas terminology:
 - `_brain/prompting-atlas-skill.md` — Atlas term library
 - `_brain/atlas-rules.json` — Enforcement rules
 - `beats.json` — Shot-by-shot plan with Atlas terms
-- `src/index.html` — Canvas animation (open in browser)
+- `src/index.html` — Canvas animation with audio (open in browser)
+- `audio.py` — Audio generation script (numpy synthesis)
 - `serve.py` — Local HTTP server
+- `output/audio/` — Generated audio files (music, sfx, narration, mix)
 
 ## Run
 
@@ -35,9 +37,19 @@ python3 serve.py
 
 ## Controls
 
-- **Play** — Start animation
-- **Pause** — Pause animation
+- **Play** — Start animation (with audio if enabled)
+- **Pause** — Pause animation and audio
 - **Reset** — Return to frame 0
+- **Audio On/Off** — Toggle synthesized soundtrack
+
+## Audio
+
+Generated with numpy synthesis (`audio.py`):
+- **Music**: Dark Academia ambient — C minor pedal point, ostinato arpeggios, shimmer notes
+- **SFX**: Paper rustle, chimes, low rumble, echoing footsteps, wind, magical hum
+- **Narration**: Syllabic tone patterns following spoken line rhythm (not TTS)
+
+Audio files: `output/audio/{music,sfx,narration,final_mix}.wav` (44.1kHz, 24s)
 
 ## Technical Notes
 
@@ -50,7 +62,7 @@ python3 serve.py
 
 ## Limitations
 
-- No audio (no TTS/ffmpeg in sandbox)
-- No video encoding (browser-only playback)
+- Narration is synthesized tones, not TTS speech (no TTS engine in sandbox)
+- No video encoding (browser-only playback, no ffmpeg)
 - Simplified character rig (basic shapes, not full skeletal)
 - No YouTube reference analysis (network restricted)
