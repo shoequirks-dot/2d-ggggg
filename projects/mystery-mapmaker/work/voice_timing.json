@@ -1,0 +1,360 @@
+{
+  "voice": "Kokoro-82M / af_heart",
+  "sample_rate": 24000,
+  "duration_seconds": 18.9,
+  "total_frames": 567,
+  "script": "In the quiet corners of forgotten atlases... ...he mapped places that were never there. A city built on a creation myth... Streets that loop back on themselves... And a horizon that shouldn't exist. The mapmaker knew: some places... ...are real, if you know where to look. The Mapmaker of Impossible Places.",
+  "segments": [
+    {
+      "id": "beat_001",
+      "text": "In the quiet corners of forgotten atlases...",
+      "first_word_start": 0.3,
+      "last_word_end": 2.85,
+      "tokens": [
+        {
+          "text": "In",
+          "start": 0.3,
+          "end": 0.3875
+        },
+        {
+          "text": "the",
+          "start": 0.3875,
+          "end": 0.4875
+        },
+        {
+          "text": "quiet",
+          "start": 0.4875,
+          "end": 0.925
+        },
+        {
+          "text": "corners",
+          "start": 0.925,
+          "end": 1.3875
+        },
+        {
+          "text": "of",
+          "start": 1.3875,
+          "end": 1.475
+        },
+        {
+          "text": "forgotten",
+          "start": 1.475,
+          "end": 1.875
+        },
+        {
+          "text": "atlases",
+          "start": 1.875,
+          "end": 2.85
+        }
+      ],
+      "start_frame": 0,
+      "end_frame": 90,
+      "start_seconds": 0.0,
+      "end_seconds": 3.0
+    },
+    {
+      "id": "beat_002",
+      "text": "...he mapped places that were never there.",
+      "first_word_start": 3.05,
+      "last_word_end": 5.075,
+      "tokens": [
+        {
+          "text": "he",
+          "start": 3.05,
+          "end": 3.1625
+        },
+        {
+          "text": "mapped",
+          "start": 3.1625,
+          "end": 3.5
+        },
+        {
+          "text": "places",
+          "start": 3.5,
+          "end": 3.975
+        },
+        {
+          "text": "that",
+          "start": 3.975,
+          "end": 4.0875
+        },
+        {
+          "text": "were",
+          "start": 4.0875,
+          "end": 4.225
+        },
+        {
+          "text": "never",
+          "start": 4.225,
+          "end": 4.55
+        },
+        {
+          "text": "there",
+          "start": 4.55,
+          "end": 5.075
+        }
+      ],
+      "start_frame": 90,
+      "end_frame": 154,
+      "start_seconds": 3.0,
+      "end_seconds": 5.133333333333334
+    },
+    {
+      "id": "beat_003",
+      "text": "A city built on a creation myth...",
+      "first_word_start": 5.1875,
+      "last_word_end": 7.1,
+      "tokens": [
+        {
+          "text": "A",
+          "start": 5.1875,
+          "end": 5.325
+        },
+        {
+          "text": "city",
+          "start": 5.325,
+          "end": 5.675
+        },
+        {
+          "text": "built",
+          "start": 5.675,
+          "end": 5.9125
+        },
+        {
+          "text": "on",
+          "start": 5.9125,
+          "end": 6.0125
+        },
+        {
+          "text": "a",
+          "start": 6.0125,
+          "end": 6.075
+        },
+        {
+          "text": "creation",
+          "start": 6.075,
+          "end": 6.625
+        },
+        {
+          "text": "myth",
+          "start": 6.625,
+          "end": 7.1
+        }
+      ],
+      "start_frame": 154,
+      "end_frame": 215,
+      "start_seconds": 5.133333333333334,
+      "end_seconds": 7.166666666666667
+    },
+    {
+      "id": "beat_004",
+      "text": "Streets that loop back on themselves...",
+      "first_word_start": 7.2375,
+      "last_word_end": 9.275,
+      "tokens": [
+        {
+          "text": "Streets",
+          "start": 7.2375,
+          "end": 7.65
+        },
+        {
+          "text": "that",
+          "start": 7.65,
+          "end": 7.8625
+        },
+        {
+          "text": "loop",
+          "start": 7.8625,
+          "end": 8.1
+        },
+        {
+          "text": "back",
+          "start": 8.1,
+          "end": 8.3375
+        },
+        {
+          "text": "on",
+          "start": 8.3375,
+          "end": 8.4375
+        },
+        {
+          "text": "themselves",
+          "start": 8.4375,
+          "end": 9.275
+        }
+      ],
+      "start_frame": 215,
+      "end_frame": 280,
+      "start_seconds": 7.166666666666667,
+      "end_seconds": 9.333333333333334
+    },
+    {
+      "id": "beat_005",
+      "text": "And a horizon that shouldn't exist.",
+      "first_word_start": 9.4,
+      "last_word_end": 11.6,
+      "tokens": [
+        {
+          "text": "And",
+          "start": 9.4,
+          "end": 9.5625
+        },
+        {
+          "text": "a",
+          "start": 9.5625,
+          "end": 9.625
+        },
+        {
+          "text": "horizon",
+          "start": 9.625,
+          "end": 10.25
+        },
+        {
+          "text": "that",
+          "start": 10.25,
+          "end": 10.4625
+        },
+        {
+          "text": "shouldn't",
+          "start": 10.4625,
+          "end": 10.7
+        },
+        {
+          "text": "exist",
+          "start": 10.7,
+          "end": 11.6
+        }
+      ],
+      "start_frame": 280,
+      "end_frame": 350,
+      "start_seconds": 9.333333333333334,
+      "end_seconds": 11.666666666666666
+    },
+    {
+      "id": "beat_006",
+      "text": "The mapmaker knew: some places...",
+      "first_word_start": 11.7375,
+      "last_word_end": 14.075,
+      "tokens": [
+        {
+          "text": "The",
+          "start": 11.7375,
+          "end": 11.875
+        },
+        {
+          "text": "mapmaker",
+          "start": 11.875,
+          "end": 12.475
+        },
+        {
+          "text": "knew",
+          "start": 12.475,
+          "end": 12.85
+        },
+        {
+          "text": "some",
+          "start": 12.9875,
+          "end": 13.225
+        },
+        {
+          "text": "places",
+          "start": 13.225,
+          "end": 14.075
+        }
+      ],
+      "start_frame": 350,
+      "end_frame": 426,
+      "start_seconds": 11.666666666666666,
+      "end_seconds": 14.2
+    },
+    {
+      "id": "beat_007",
+      "text": "...are real, if you know where to look.",
+      "first_word_start": 14.25,
+      "last_word_end": 16.175,
+      "tokens": [
+        {
+          "text": "are",
+          "start": 14.25,
+          "end": 14.3875
+        },
+        {
+          "text": "real",
+          "start": 14.3875,
+          "end": 14.825
+        },
+        {
+          "text": "if",
+          "start": 14.9,
+          "end": 15.025
+        },
+        {
+          "text": "you",
+          "start": 15.025,
+          "end": 15.125
+        },
+        {
+          "text": "know",
+          "start": 15.125,
+          "end": 15.3
+        },
+        {
+          "text": "where",
+          "start": 15.3,
+          "end": 15.525
+        },
+        {
+          "text": "to",
+          "start": 15.525,
+          "end": 15.65
+        },
+        {
+          "text": "look",
+          "start": 15.65,
+          "end": 16.175
+        }
+      ],
+      "start_frame": 426,
+      "end_frame": 486,
+      "start_seconds": 14.2,
+      "end_seconds": 16.2
+    },
+    {
+      "id": "beat_008",
+      "text": "The Mapmaker of Impossible Places.",
+      "first_word_start": 16.275,
+      "last_word_end": 18.65,
+      "tokens": [
+        {
+          "text": "The",
+          "start": 16.275,
+          "end": 16.4
+        },
+        {
+          "text": "Mapmaker",
+          "start": 16.4,
+          "end": 17.075
+        },
+        {
+          "text": "of",
+          "start": 17.075,
+          "end": 17.175
+        },
+        {
+          "text": "Impossible",
+          "start": 17.175,
+          "end": 17.8
+        },
+        {
+          "text": "Places",
+          "start": 17.8,
+          "end": 18.65
+        }
+      ],
+      "start_frame": 486,
+      "end_frame": 567,
+      "start_seconds": 16.2,
+      "end_seconds": 18.9
+    }
+  ]
+}
