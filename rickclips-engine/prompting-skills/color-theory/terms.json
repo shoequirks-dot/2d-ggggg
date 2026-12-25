@@ -1,0 +1,28 @@
+{
+  "field": "Color Theory",
+  "source": "https://promptingatlas.com/fields/color-theory",
+  "total_terms": 74,
+  "categories": {
+    "Color Harmonies": [
+      {"name": "Analogous Colors", "definition": "Neighboring hues on a color wheel create a closely related palette."},
+      {"name": "Triadic Harmony", "definition": "Three hues spaced equally around a color wheel create a balanced contrast."},
+      {"name": "Split Complementary", "definition": "One base color pairs with the two neighbors of its opposite."},
+      {"name": "Tetradic Harmony", "definition": "Two complementary pairs form a four-hue palette."},
+      {"name": "Square Harmony", "definition": "Four hues sit at quarter turns around the color wheel."},
+      {"name": "Monochromatic Palette", "definition": "One hue varies in lightness and saturation to create a family of colors."},
+      {"name": "Achromatic Palette", "definition": "Black, white and neutral grays carry the design without hue."}
+    ],
+    "Hue, Value & Mixing": [
+      {"name": "Hue Shift", "definition": "A color moves toward a different position around the color wheel."},
+      {"name": "Saturation", "definition": "Saturation describes how colorful a hue looks relative to its brightness."},
+      {"name": "Color Value", "definition": "Value describes how light or dark a color appears."},
+      {"name": "Tint", "definition": "Adding white to a base color creates a lighter version."},
+      {"name": "Shade", "definition": "Adding black to a base color produces a darker variation."},
+      {"name": "Tone", "definition": "Mixing gray into a hue moderates its intensity."}
+    ],
+    "Seasonal & Themed Palettes": [
+      {"name": "Warm Palette", "definition": "Reds, oranges and yellows dominate a scheme associated with warmth."},
+      {"name": "Cool Palette", "definition": "Blues, greens and violets dominate a scheme associated with coolness."}
+    ]
+  }
+}

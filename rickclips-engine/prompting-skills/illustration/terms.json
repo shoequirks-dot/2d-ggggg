@@ -1,0 +1,28 @@
+{
+  "field": "Illustration",
+  "source": "https://promptingatlas.com/fields/illustration",
+  "total_terms": 121,
+  "categories": {
+    "Paint & Pigment": [
+      {"name": "Watercolor", "definition": "A painting technique that uses water to spread pigment in translucent washes."},
+      {"name": "Gouache", "definition": "A water-based painting medium prized for its opaque color and matte finish."},
+      {"name": "Soft Pastel", "definition": "A dry medium that deposits loose, richly colored pigment on a textured surface."},
+      {"name": "Charcoal Drawing", "definition": "Drawing with carbon-rich sticks or pencils that can make both dense darks and soft smudges."},
+      {"name": "Dry Brush", "definition": "A technique that drags a lightly loaded brush across a surface so the stroke breaks into visible streaks."}
+    ],
+    "Lines & Strokes": [
+      {"name": "Line Art", "definition": "A drawing style that describes forms primarily through outlines and strokes."},
+      {"name": "Continuous Line", "definition": "A drawing made with a single unbroken stroke that travels around and through the subject."},
+      {"name": "Gesture Drawing", "definition": "A loose drawing that captures a pose's energy, balance and direction."}
+    ],
+    "Hatching & Shading": [
+      {"name": "Stippling", "definition": "A technique that builds tone and texture from clusters of small dots."},
+      {"name": "Hatching", "definition": "Shading with groups of roughly parallel lines."},
+      {"name": "Cross-Hatching", "definition": "Building darker tones by layering sets of lines at different angles."}
+    ],
+    "Printmaking & Paper": [
+      {"name": "Linocut", "definition": "A relief print made by cutting a design into linoleum and inking the raised areas."},
+      {"name": "Halftone", "definition": "A printing technique that uses dots of varying size to create tonal images."}
+    ]
+  }
+}
