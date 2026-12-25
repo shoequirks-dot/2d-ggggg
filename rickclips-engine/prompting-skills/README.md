@@ -11,50 +11,65 @@ Whenever writing or revising `style-bible.md`, `beats.json`, `oner-beats.json`, 
 ```
 prompting-skills/
 ├── SKILL.md                           # Main specification (21 fields)
+├── README.md                          # This file
 ├── INTEGRATION.md                     # Integration with rickclips-engine
 ├── prompt-design/
 │   └── patterns.md                    # Prompt engineering control patterns
-├── character-design/terms.json        # Character Design (121 terms)
-├── worldbuilding/terms.json           # Worldbuilding (175 terms)
-├── animation/terms.json               # Animation (60 terms)
-├── architecture/terms.json            # Architecture (90 terms)
-├── illustration/terms.json            # Illustration (121 terms)
-├── color-theory/terms.json            # Color Theory (74 terms)
-├── fashion-design/terms.json          # Fashion Design (95 terms)
-└── [15 more fields]                   # Placeholders for future extraction
+├── character-design/terms.json        # ✅ Character Design (121 terms)
+├── worldbuilding/terms.json           # ✅ Worldbuilding (175 terms)
+├── animation/terms.json               # ✅ Animation (60 terms)
+├── architecture/terms.json            # ✅ Architecture (90 terms)
+├── illustration/terms.json            # ✅ Illustration (121 terms)
+├── color-theory/terms.json            # ✅ Color Theory (74 terms)
+├── fashion-design/terms.json          # ✅ Fashion Design (95 terms)
+├── interior-design/terms.json         # ✅ Interior Design (100 terms)
+├── urban-design/terms.json            # ✅ Urban Design (50 terms)
+├── geology/terms.json                 # ✅ Geology (50 terms)
+├── materials-science/terms.json       # ✅ Materials Science (50 terms)
+├── visual-aesthetics/terms.json       # ✅ Visual Aesthetics (95 terms)
+├── art-history/terms.json             # ✅ Art History (50 terms)
+├── graphic-design/terms.json          # ✅ Graphic Design (73 terms)
+├── typography/terms.json              # ✅ Typography (74 terms)
+├── data-visualization/terms.json      # ✅ Data Visualization (54 terms)
+├── sound-design/terms.json            # ✅ Sound Design (60 terms)
+├── music-composition/terms.json       # ✅ Music Composition (60 terms)
+├── landscape-design/terms.json        # ✅ Landscape Design (50 terms)
+├── human-anatomy/terms.json           # ⏳ Placeholder (network issue)
+├── hair-makeup/terms.json             # ⏳ Placeholder (network issue)
+└── stage-set-design/terms.json        # ⏳ Placeholder (network issue)
 ```
 
 ## Fields Covered
 
 ### Character Prompting Stack
-- Character Design (121 terms) — extracted
-- Human Anatomy & Posing (90 terms) — placeholder
-- Fashion Design (95 terms) — extracted
-- Hair & Makeup (60 terms) — placeholder
-- Animation (60 terms) — extracted
+- ✅ Character Design (121 terms) — Silhouette & Build, Personality & Role, Costume & Props, Expressions, Reference Sheets
+- ⏳ Human Anatomy & Posing (90 terms) — placeholder (network issue)
+- ✅ Fashion Design (95 terms) — Cut & Silhouette, Sleeves, Fabric & Pattern, Necklines
+- ⏳ Hair & Makeup (60 terms) — placeholder (network issue)
+- ✅ Animation (60 terms) — Principles of Motion, Timing & Easing, Paths & Loops, Acting
 
 ### Background Environment & World Stack
-- Architecture (90 terms) — extracted
-- Interior Design (100 terms) — placeholder
-- Stage & Set Design (60 terms) — placeholder
-- Urban Design (50 terms) — placeholder
-- Landscape Design (50 terms) — placeholder
-- Geology (50 terms) — placeholder
-- Worldbuilding (175 terms) — extracted
+- ✅ Architecture (90 terms) — Structure & Massing, Roofs & Openings, Walkways, Facades
+- ✅ Interior Design (100 terms) — Style & Atmosphere, Furniture & Layout, Surfaces, Lighting
+- ⏳ Stage & Set Design (60 terms) — placeholder (network issue)
+- ✅ Urban Design (50 terms) — Blocks & Frontages, Public Spaces, Street Networks
+- ✅ Landscape Design (50 terms) — Boundaries, Garden Layouts, Paths, Planting, Water
+- ✅ Geology (50 terms) — Rocks & Volcanoes, Rivers & Sediments, Erosion & Caves, Mountains
+- ✅ Worldbuilding (175 terms) — Customs & Beliefs, History & Lore, Magic Systems, Politics, Economics
 
 ### Texture, Surface, Line & Visual Style Stack
-- Illustration (121 terms) — extracted
-- Materials Science (50 terms) — placeholder
-- Color Theory (74 terms) — extracted
-- Visual Aesthetics (95 terms) — placeholder
-- Art History (50 terms) — placeholder
+- ✅ Illustration (121 terms) — Paint & Pigment, Lines & Strokes, Hatching & Shading, Printmaking
+- ✅ Materials Science (50 terms) — Structure & Strength, Layers & Weaves, Surface & Light, Aging
+- ✅ Color Theory (74 terms) — Color Harmonies, Hue/Value/Mixing, Seasonal Palettes
+- ✅ Visual Aesthetics (95 terms) — Digital Nostalgia, Imagined Futures, Lifestyle, Dreamlike, Bold Styles
+- ✅ Art History (50 terms) — Light & Technique, Historical Styles, Modern Art, Ancient World
 
 ### Layout, Graphics, Text & Audio Stack
-- Graphic Design (73 terms) — placeholder
-- Typography (74 terms) — placeholder
-- Data Visualization (54 terms) — placeholder
-- Sound Design (60 terms) — placeholder
-- Music Composition (60 terms) — placeholder
+- ✅ Graphic Design (73 terms) — Grids & Layouts, Composition & Balance, Patterns, Visual Perception
+- ✅ Typography (74 terms) — Typeface Styles, Letter Anatomy, Display Lettering, Paragraphs
+- ✅ Data Visualization (54 terms) — Comparisons, Trends, Parts & Flows, Distributions
+- ✅ Sound Design (60 terms) — Space & Echo, Pitch & Harmony, Filters & Distortion, Synthesis
+- ✅ Music Composition (60 terms) — Rhythm & Tempo, Chords & Bass, Melody, Expression
 
 ## Usage
 
@@ -78,3 +93,5 @@ See `INTEGRATION.md` for how terms map to:
 
 All terms extracted from [PromptingAtlas](https://promptingatlas.com/) on 2026-12-25.
 Each term includes the original definition and, where available, an example prompt.
+
+**18 of 21 fields fully extracted. 3 fields pending (network issues).**

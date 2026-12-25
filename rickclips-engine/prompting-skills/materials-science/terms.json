@@ -1,7 +1,47 @@
 {
   "field": "Materials Science",
   "source": "https://promptingatlas.com/fields/materials-science",
-  "total_terms": 0,
-  "note": "Terms to be extracted from PromptingAtlas",
-  "categories": {}
+  "total_terms": 50,
+  "categories": {
+    "Structure & Strength": [
+      {"name": "Anisotropy", "definition": "A property of a material that differs depending on the direction in which it is measured."},
+      {"name": "Tensile Strength", "definition": "The maximum tensile stress a material withstands in a pulling test."},
+      {"name": "Porosity", "definition": "The fraction of a material's volume occupied by voids."},
+      {"name": "Brittle Fracture", "definition": "A break with little permanent deformation before failure."},
+      {"name": "Ductility", "definition": "A material can undergo permanent tensile deformation before breaking."},
+      {"name": "Laminate", "definition": "A composite built by bonding two or more layers together."},
+      {"name": "Honeycomb Core", "definition": "A cellular structure separates the skins of a lightweight panel."},
+      {"name": "Carbon Fiber Weave", "definition": "Interlaced bundles of carbon fibers create a directional fabric pattern."}
+    ],
+    "Layers & Weaves": [
+      {"name": "Twill Weave", "definition": "A weave with staggered crossings that form diagonal ribs across a fabric."},
+      {"name": "Brushed Pile", "definition": "Raised textile fibers lie in a chosen direction after brushing."},
+      {"name": "Closed-Cell Foam", "definition": "Individual gas pockets are separated by solid walls."}
+    ],
+    "Surface & Light": [
+      {"name": "Patina", "definition": "A surface layer or appearance that develops through age, exposure or use."},
+      {"name": "Translucency", "definition": "The transmission of light through a material with enough scattering to obscure clear detail."},
+      {"name": "Brushed Finish", "definition": "A surface finish with fine directional lines made by abrasion."},
+      {"name": "Anodizing", "definition": "An electrochemical process thickens a metal's oxide surface layer."},
+      {"name": "Opalescence", "definition": "Light scattering gives a material a milky luminous appearance."},
+      {"name": "Verdigris", "definition": "A blue-green surface develops on copper or its alloys as they react with their surroundings."},
+      {"name": "Hammered Finish", "definition": "Repeated hammer blows leave shallow facets that scatter highlights."},
+      {"name": "Birefringence", "definition": "Light passing through some crystals splits into two rays with different refractive indices."},
+      {"name": "Frosted Finish", "definition": "A roughened transparent surface scatters light and obscures fine detail."},
+      {"name": "Bead-Blasted Finish", "definition": "Fine bead impacts create a uniform matte texture on a surface."}
+    ],
+    "Aging & Corrosion": [
+      {"name": "Oxidation", "definition": "A chemical process involving loss of electrons."},
+      {"name": "Pitting Corrosion", "definition": "Localized corrosion creates small cavities in a surface."},
+      {"name": "Craquelure", "definition": "A network of fine cracks develops in a surface layer."},
+      {"name": "Galvanic Corrosion", "definition": "Two dissimilar metals in electrical contact through a shared electrolyte can cause one to corrode faster."},
+      {"name": "Efflorescence", "definition": "Dissolved salts crystallize on a porous surface as moisture evaporates."},
+      {"name": "UV Fading", "definition": "Ultraviolet exposure can break down colorants and leave exposed areas paler."}
+    ],
+    "Material Failure & Wear": [
+      {"name": "Delamination", "definition": "Bonded layers separate within a composite."},
+      {"name": "Fretting Wear", "definition": "Repeated tiny movements between contacting surfaces wear away material and produce fine debris."},
+      {"name": "Stress Cracking", "definition": "Fine cracks develop where sustained stress concentrates in a material."}
+    ]
+  }
 }

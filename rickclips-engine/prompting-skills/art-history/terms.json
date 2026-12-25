@@ -1,7 +1,44 @@
 {
   "field": "Art History",
   "source": "https://promptingatlas.com/fields/art-history",
-  "total_terms": 0,
-  "note": "Terms to be extracted from PromptingAtlas",
-  "categories": {}
+  "total_terms": 50,
+  "categories": {
+    "Light & Technique": [
+      {"name": "Chiaroscuro", "definition": "The use of contrasts between light and shadow to model volume and guide attention."},
+      {"name": "Tenebrism", "definition": "A dramatic lighting style in which a few sharply lit forms emerge from dominant darkness."},
+      {"name": "Pointillism", "definition": "A painting technique that places individual dots of color side by side to mix visually at a distance."},
+      {"name": "Sfumato", "definition": "Soft tonal transitions blur the boundary between neighboring forms."},
+      {"name": "Impasto", "definition": "Thick paint retains ridges from the brush or palette knife."},
+      {"name": "Grisaille", "definition": "A monochrome painting technique builds form from shades of gray and can imitate stone relief."},
+      {"name": "Fresco", "definition": "In true fresco, pigment is applied to wet plaster."}
+    ],
+    "Historical Styles": [
+      {"name": "Baroque", "definition": "Dramatic light, movement and theatrical compositions characterize much seventeenth-century European art."},
+      {"name": "Rococo", "definition": "An ornate eighteenth-century style featuring playful curves and delicate colors."},
+      {"name": "Neoclassicism", "definition": "A revival of classical art emphasizing order and clear outlines."},
+      {"name": "Romanticism", "definition": "A movement emphasizing emotion, imagination and the power of nature."},
+      {"name": "Gothic Art", "definition": "An artistic tradition known for elongated figures, pointed arches and intricate ornament in medieval Europe."},
+      {"name": "Mannerism", "definition": "A style that heightens tension with elongated proportions, complex poses and unexpected spatial relationships."},
+      {"name": "Renaissance Art", "definition": "European Renaissance artists used perspective and modeled light to construct convincing bodies and spaces."},
+      {"name": "Byzantine Mosaic", "definition": "Small pieces of stone or glass form images associated with Byzantine art."}
+    ],
+    "Modern Art": [
+      {"name": "Impressionism", "definition": "A movement concerned with fleeting light and perception, often using broken brushwork."},
+      {"name": "Cubism", "definition": "An approach that breaks subjects into planes and can combine several viewpoints in one picture."},
+      {"name": "Surrealism", "definition": "A movement that explored dreams and the unconscious through unexpected associations."},
+      {"name": "Fauvism", "definition": "A movement that used intense, often non-naturalistic color and direct brushwork."},
+      {"name": "Expressionism", "definition": "Distortion and intense color communicate subjective feeling."},
+      {"name": "Minimalism", "definition": "An approach reducing art to essential forms and materials."},
+      {"name": "Pop Art", "definition": "Everyday consumer imagery becomes the subject of bold graphic art."},
+      {"name": "Futurism", "definition": "An early modern movement interested in speed, machines and motion."},
+      {"name": "Pre-Raphaelite Art", "definition": "A movement whose paintings combine close observation of nature with saturated color and literary themes."}
+    ],
+    "Art of the Ancient World": [
+      {"name": "Ukiyo-e", "definition": "A Japanese genre of prints and paintings portraying urban life, performers, landscapes and other subjects."}
+    ],
+    "Decorative Styles": [
+      {"name": "Art Nouveau", "definition": "A decorative movement noted for flowing curves, plant forms and integrated ornament."},
+      {"name": "Art Deco", "definition": "A decorative style associated with streamlined geometry, luxury finishes and stylized motifs."}
+    ]
+  }
 }

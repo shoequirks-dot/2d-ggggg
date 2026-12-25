@@ -1,7 +1,65 @@
 {
   "field": "Landscape Design",
   "source": "https://promptingatlas.com/fields/landscape-design",
-  "total_terms": 0,
-  "note": "Terms to be extracted from PromptingAtlas",
-  "categories": {}
+  "total_terms": 50,
+  "categories": {
+    "Boundaries & Focal Points": [
+      {"name": "Dry Stone Wall", "definition": "Carefully fitted stones form a wall without mortar."},
+      {"name": "Gabion Wall", "definition": "A retaining or boundary wall uses wire baskets packed with rock."},
+      {"name": "Ha-Ha", "definition": "A steep-sided ditch creates a boundary below the sightline across a landscape."},
+      {"name": "Wattle Fence", "definition": "Flexible branches weave around upright stakes to form a rustic barrier."},
+      {"name": "Trellis Screen", "definition": "An open lattice supports climbing plants while screening a view."},
+      {"name": "Garden Arbor", "definition": "A small overhead garden frame marks a passage and often supports vines."},
+      {"name": "Moon Gate", "definition": "A circular opening in a garden wall frames the next view."},
+      {"name": "Garden Folly", "definition": "An ornamental building acts as a scenic surprise in the landscape."},
+      {"name": "Sculpture Plinth", "definition": "A raised base separates a sculpture from its surroundings."}
+    ],
+    "Garden Layouts": [
+      {"name": "Sunken Fire Pit", "definition": "A recessed fire area gathers seating below the surrounding ground level."},
+      {"name": "Parterre", "definition": "Formal beds make a symmetrical ground pattern divided by paths."},
+      {"name": "Knot Garden", "definition": "Low contrasting hedges form the appearance of interwoven ribbons."},
+      {"name": "Sunken Garden", "definition": "A garden floor sits below its surroundings within defined retaining edges."},
+      {"name": "Courtyard Garden", "definition": "Planting occupies an outdoor room enclosed by buildings or walls."},
+      {"name": "Rock Garden", "definition": "Exposed rocks and pockets of low planting evoke a rocky habitat."},
+      {"name": "Rain Garden", "definition": "A shallow planted basin temporarily receives runoff from surrounding surfaces."},
+      {"name": "Woodland Garden", "definition": "Garden planting follows the layered shade beneath a canopy of trees."},
+      {"name": "Walled Garden", "definition": "Substantial walls enclose a garden and create a sheltered interior."},
+      {"name": "Kitchen Garden", "definition": "Edible crops occupy accessible garden beds close to the home."},
+      {"name": "Dry Landscape Garden", "definition": "Rocks and raked gravel suggest mountains, islands or flowing water."}
+    ],
+    "Paths & Paving": [
+      {"name": "Stepping Stone Path", "definition": "Separated flat stones form a route across a softer surface."},
+      {"name": "Gravel Walk", "definition": "Loose small stones form a textured walking surface."},
+      {"name": "Flagstone Path", "definition": "Broad flat stone slabs form a walkway with visible joints."},
+      {"name": "Brick Herringbone Paving", "definition": "Rectangular bricks meet at right angles in a repeating zigzag."},
+      {"name": "Boardwalk", "definition": "A raised plank walkway carries foot traffic above soft or wet terrain."},
+      {"name": "Garden Steps", "definition": "Outdoor steps divide a change in elevation into walkable levels."},
+      {"name": "Grass Joint Paving", "definition": "Green strips of grass occupy the joints between paving units."},
+      {"name": "Pebble Mosaic", "definition": "Small selected stones form a decorative image within the paving."},
+      {"name": "Decomposed Granite Path", "definition": "Fine weathered granite compacts into a granular earth-toned path."},
+      {"name": "Mown Path", "definition": "A strip of short-cut grass makes a way through taller growth."}
+    ],
+    "Planting Schemes": [
+      {"name": "Drift Planting", "definition": "Repeated elongated groups of one plant flow across a border."},
+      {"name": "Mass Planting", "definition": "A dense group of the same plant creates a single broad visual field."},
+      {"name": "Layered Planting", "definition": "Plants of different heights occupy overlapping vertical levels."},
+      {"name": "Mixed Border", "definition": "A border combines several kinds of plants in one continuous bed."},
+      {"name": "Naturalistic Planting", "definition": "Irregular plant communities imitate the patterns of spontaneous growth."},
+      {"name": "Meadow Planting", "definition": "A meadow combines grasses with flowering plants across an open area."},
+      {"name": "Specimen Tree", "definition": "One tree stands alone as a focal point for its distinctive form."},
+      {"name": "Groundcover Carpet", "definition": "Low spreading foliage covers soil as a nearly continuous surface."},
+      {"name": "Clipped Hedge", "definition": "Dense shrubs are trimmed into a controlled geometric boundary."},
+      {"name": "Pleached Trees", "definition": "Trained branches from a row of trees create an elevated screen above bare trunks."}
+    ],
+    "Water & Drainage": [
+      {"name": "Reflecting Pool", "definition": "A still water surface mirrors a nearby building or landscape."},
+      {"name": "Garden Rill", "definition": "A narrow constructed channel carries water through a garden."},
+      {"name": "Wildlife Pond", "definition": "A pond with varied depths and planted edges supports small wildlife."},
+      {"name": "Pondless Waterfall", "definition": "A waterfall disappears into a concealed reservoir beneath stones."},
+      {"name": "Bubbling Boulder", "definition": "Water wells from a hole near the top of a boulder and runs over its face."},
+      {"name": "Dry Creek Bed", "definition": "A shallow stone-lined course suggests a stream even when dry."},
+      {"name": "Bioswale", "definition": "A planted channel slows and filters stormwater as it travels across a site."},
+      {"name": "Rain Chain", "definition": "A hanging chain guides rainwater from a gutter to a planted basin."}
+    ]
+  }
 }

@@ -1,7 +1,45 @@
 {
   "field": "Interior Design",
   "source": "https://promptingatlas.com/fields/interior-design",
-  "total_terms": 0,
-  "note": "Terms to be extracted from PromptingAtlas",
-  "categories": {}
+  "total_terms": 100,
+  "categories": {
+    "Style & Atmosphere": [
+      {"name": "Japandi", "definition": "An interior style blending Japanese restraint and Scandinavian warmth."},
+      {"name": "Wabi-Sabi", "definition": "A Japanese aesthetic that finds beauty in imperfection, simplicity and change over time."},
+      {"name": "Biophilic Design", "definition": "A design approach that builds connections to nature through light, living elements, materials and views."},
+      {"name": "Scandinavian Interior", "definition": "Scandinavian interiors favor functional furnishings, pale woods and soft natural light."},
+      {"name": "Mid-Century Modern", "definition": "Mid-century modern interiors pair clean silhouettes with organic curves, warm wood and slender supports."},
+      {"name": "Industrial Interior", "definition": "An industrial interior leaves structural elements and building services visible as part of the design."}
+    ],
+    "Furniture & Layout": [
+      {"name": "Banquette Seating", "definition": "A built-in bench, often upholstered and fitted against a wall or corner."},
+      {"name": "Space Zoning", "definition": "Defining areas for different activities within a larger room."},
+      {"name": "Bunk Bed", "definition": "Two sleeping platforms are stacked vertically."},
+      {"name": "Floating Vanity", "definition": "A wall-mounted bathroom cabinet leaves open floor beneath."},
+      {"name": "Runner Rug", "definition": "A long narrow rug follows a circulation path."},
+      {"name": "Room Divider", "definition": "A freestanding or fixed partition separates activities."},
+      {"name": "Conversation Pit", "definition": "A sunken seating area brings a group of people together below the surrounding floor level."},
+      {"name": "Built-In Shelving", "definition": "Shelves integrate into a wall or recess as part of the room's architecture."},
+      {"name": "Sectional Sofa", "definition": "Connected upholstered sections form a larger sofa, often in an L or U shape."},
+      {"name": "Open-Plan Layout", "definition": "Several activities share a continuous space with few full-height divisions."}
+    ],
+    "Surfaces & Details": [
+      {"name": "Accent Wall", "definition": "One wall given a distinct color, finish or pattern to draw attention."},
+      {"name": "Terrazzo", "definition": "A finish made from chips of stone, glass or other materials embedded in a binder and ground smooth."},
+      {"name": "Wainscoting", "definition": "Paneling that covers the lower portion of an interior wall."},
+      {"name": "Texture Layering", "definition": "Combining surfaces with different tactile qualities to add depth to a room."},
+      {"name": "Picture Rail", "definition": "A narrow horizontal molding supports hanging artwork."},
+      {"name": "Gallery Wall", "definition": "A cluster of artworks forms a single arrangement."},
+      {"name": "Wall Niche", "definition": "A recessed pocket creates display space."},
+      {"name": "Exposed Beams", "definition": "Structural members remain visible beneath a ceiling."},
+      {"name": "Color Drenching", "definition": "One hue extends across multiple room surfaces."},
+      {"name": "Coffered Ceiling", "definition": "A coffered ceiling has a repeating grid of recessed panels framed by deeper beams."},
+      {"name": "Fluted Paneling", "definition": "A series of parallel channels gives a panel rhythmic relief."},
+      {"name": "Crown Molding", "definition": "A profiled trim covers the joint between wall and ceiling."}
+    ],
+    "Room Lighting": [
+      {"name": "Ambient Lighting", "definition": "The overall illumination that establishes a room's base light level."},
+      {"name": "Cove Lighting", "definition": "A concealed source washes light onto an adjacent surface."}
+    ]
+  }
 }

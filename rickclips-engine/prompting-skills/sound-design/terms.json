@@ -1,7 +1,48 @@
 {
   "field": "Sound Design",
   "source": "https://promptingatlas.com/fields/sound-design",
-  "total_terms": 0,
-  "note": "Terms to be extracted from PromptingAtlas",
-  "categories": {}
+  "total_terms": 60,
+  "categories": {
+    "Space & Echo": [
+      {"name": "Reverb", "definition": "The wash of reflected sound that lingers after the original sound stops."},
+      {"name": "Delay", "definition": "An audio effect that repeats a sound after a set interval."},
+      {"name": "Slapback Echo", "definition": "One short distinct repeat follows a sound."},
+      {"name": "Stereo Panning", "definition": "Positioning a sound between the left and right channels of a stereo mix."}
+    ],
+    "Pitch & Harmony": [
+      {"name": "Vibrato", "definition": "A small, regular variation in pitch around a central note."},
+      {"name": "Detuning", "definition": "Moving pitch slightly away from a reference pitch, often to thicken a layered sound."},
+      {"name": "Harmonization", "definition": "Adding one or more pitched voices that follow a melody at chosen intervals."},
+      {"name": "Octave Shift", "definition": "Moving a sound up or down twelve semitones, doubling or halving its fundamental frequency."},
+      {"name": "Pitch Bend", "definition": "A continuous glide in pitch during a note."},
+      {"name": "Subharmonic", "definition": "An added frequency is an integer fraction of the fundamental."}
+    ],
+    "Filters & Distortion": [
+      {"name": "Low-Pass Filter", "definition": "A filter that reduces frequencies above a chosen cutoff, softening bright sounds."},
+      {"name": "High-Pass Filter", "definition": "A filter that attenuates frequencies below a chosen cutoff and lets higher ones through."},
+      {"name": "Band-Pass Filter", "definition": "A filter that lets a selected frequency band through while reducing frequencies above and below it."},
+      {"name": "Distortion", "definition": "A change to the waveform that can introduce new harmonics and a rougher tone."},
+      {"name": "Bit Crushing", "definition": "Reducing the number of amplitude levels available to represent a digital signal."},
+      {"name": "Ring Modulation", "definition": "Multiplying two signals to produce tones at the sums and differences of their frequencies."},
+      {"name": "Filter Sweep", "definition": "Moving a filter's cutoff or center frequency over time to change the tone."},
+      {"name": "Flanging", "definition": "A short changing delay mixes with the source to create a sweeping comb filter."},
+      {"name": "Downsampling", "definition": "Reducing sample rate can introduce rough aliased tones."},
+      {"name": "Hard Clipping", "definition": "Peaks beyond a threshold are abruptly flattened."}
+    ],
+    "Synthesis & Modulation": [
+      {"name": "Tremolo", "definition": "A repeating change in volume that gives a sustained sound a pulse."},
+      {"name": "Chorus", "definition": "An effect that combines a sound with slightly delayed, continuously varying copies of itself."},
+      {"name": "Frequency Modulation", "definition": "One oscillator changes another's instantaneous frequency."},
+      {"name": "Sine Wave Oscillator", "definition": "A basic sound generator produces a single pure frequency."},
+      {"name": "Pulse Wave", "definition": "A repeating waveform switches between two levels."},
+      {"name": "Sawtooth Wave", "definition": "A sawtooth wave ramps in one direction and resets abruptly, giving it a bright buzz rich in harmonics."},
+      {"name": "White Noise", "definition": "Random sound has equal average power per unit of frequency."}
+    ],
+    "Volume & Playback": [
+      {"name": "Attack", "definition": "The initial part of a sound's envelope as it rises toward its peak level."},
+      {"name": "Decay", "definition": "The drop in level after a sound reaches its initial peak."},
+      {"name": "Amplitude Envelope", "definition": "The level of a sound follows a defined curve over time."},
+      {"name": "Reverse Playback", "definition": "Playing recorded sound backward so its end becomes its beginning."}
+    ]
+  }
 }

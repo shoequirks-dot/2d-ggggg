@@ -1,7 +1,43 @@
 {
   "field": "Urban Design",
   "source": "https://promptingatlas.com/fields/urban-design",
-  "total_terms": 0,
-  "note": "Terms to be extracted from PromptingAtlas",
-  "categories": {}
+  "total_terms": 50,
+  "categories": {
+    "Blocks & Frontages": [
+      {"name": "Perimeter Block", "definition": "Buildings follow the outer edges of a city block around a shared interior."},
+      {"name": "Active Frontage", "definition": "Doors, windows and occupied ground floors connect indoor activity to the sidewalk."},
+      {"name": "Street Wall", "definition": "Aligned building faces form a continuous edge to the street."},
+      {"name": "Building Setback", "definition": "A building sits a measured distance behind a site boundary or street edge."},
+      {"name": "Podium Tower", "definition": "A slender high-rise stands on a broader low-rise base."},
+      {"name": "Infill Development", "definition": "New construction fills a gap in an established neighborhood."},
+      {"name": "Mixed-Use Block", "definition": "Different activities share a block or building at different floors or addresses."},
+      {"name": "Fine-Grained Urban Fabric", "definition": "Small plots, short frontages and frequent routes break a district into many pieces."},
+      {"name": "Corner Building", "definition": "A building at an intersection addresses two meeting streets."},
+      {"name": "Mid-Block Passage", "definition": "A public route cuts through a block between surrounding streets."}
+    ],
+    "Public Spaces": [
+      {"name": "Civic Plaza", "definition": "An open square in front of a public building accommodates gatherings."},
+      {"name": "Pocket Park", "definition": "A small public garden occupies a compact urban site."},
+      {"name": "Linear Park", "definition": "A long narrow public park follows a continuous route."},
+      {"name": "Waterfront Promenade", "definition": "A broad path for strolling follows the edge of a body of water."},
+      {"name": "Market Square", "definition": "A public square accommodates groups of outdoor market stalls."},
+      {"name": "Pedestrian Mall", "definition": "A retail street gives its full width to pedestrians."},
+      {"name": "Urban Greenway", "definition": "A continuous planted corridor links neighborhoods and destinations."},
+      {"name": "Play Street", "definition": "A street temporarily or permanently gives road space to play."},
+      {"name": "Public Steps", "definition": "Broad outdoor steps serve as circulation and informal public seating."},
+      {"name": "Parklet", "definition": "A small platform takes over curbside parking space for public use."}
+    ],
+    "Street Networks": [
+      {"name": "Gridiron Plan", "definition": "Two sets of roughly perpendicular streets create repeated rectangular blocks."},
+      {"name": "Radial Street Plan", "definition": "Major routes spread outward from a shared center."},
+      {"name": "Superblock", "definition": "Several ordinary blocks form a larger unit with through traffic concentrated on its perimeter."},
+      {"name": "Cul-de-Sac", "definition": "A street ends without a continuing motor route and often has a turning area."},
+      {"name": "Shared Street", "definition": "A shared surface brings walkers and slow vehicles into the same space."},
+      {"name": "Pedestrian Street", "definition": "A street reserves its route primarily for people on foot."},
+      {"name": "One-Way Pair", "definition": "Two parallel streets carry traffic in opposite single directions."},
+      {"name": "Ring Road", "definition": "A circumferential road links approaches around a district or city."},
+      {"name": "Service Alley", "definition": "A secondary lane gives access to the rear of buildings."},
+      {"name": "Filtered Permeability", "definition": "Some travelers can continue through a connection that others cannot use."}
+    ]
+  }
 }
